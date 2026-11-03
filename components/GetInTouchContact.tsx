@@ -186,8 +186,8 @@ const contactItems: GetInTouchContactItem[] = [
   {
     id: "phone-us",
     kind: "phone",
-    label: "(786) 652-3127",
-    href: "tel:+17866523127",
+    label: "(786) 530-5254",
+    href: "tel:+17865305254",
   },
   {
     id: "email",

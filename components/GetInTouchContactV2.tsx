@@ -61,8 +61,8 @@ const socialLinks = [
 const infoCards = [
   {
     id: "phone",
-    label: "(786) 652-3127",
-    link: "tel:+17866523127",
+    label: "(786) 530-5254",
+    link: "tel:+17865305254",
     highlighted: false,
     icon: (
       <svg
