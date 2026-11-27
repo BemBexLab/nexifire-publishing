@@ -41,6 +41,9 @@ export const metadata: Metadata = {
   authors: [{ name: siteName, url: siteUrl }],
   creator: siteName,
   publisher: siteName,
+  verification: {
+    google: "8Jdc6X2som7whA3PuKYW1LWOAuljJrn1L-0UMXyYwog",
+  },
   alternates: {
     canonical: "/",
   },
