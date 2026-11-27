@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 
 export const siteUrl = (
-  configuredSiteUrl || "https://nexifirepublishing.com"
+  configuredSiteUrl || "https://www.nexifirepublishing.com"
 ).replace(/\/$/, "");
 
 export const defaultOgImage = "/image 67.png";
