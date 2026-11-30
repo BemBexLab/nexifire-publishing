@@ -1,5 +1,6 @@
 import GetInTouchContactV2 from "@/components/GetInTouchContactV2";
 import PageHero from "@/components/PageHero";
+import { PageStructuredData } from "@/components/StructuredData";
 import { createPageMetadata } from "@/lib/seo";
 import React from "react";
 
@@ -13,6 +14,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-hidden">
+      <PageStructuredData path="/contact" />
       <PageHero
         eyebrow="Contact us"
         title={`Let's Talk About Your Book`}

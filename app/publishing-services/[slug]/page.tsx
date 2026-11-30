@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
+import { PageStructuredData } from "@/components/StructuredData";
 import FAQs from "@/components/FAQs";
 import GetInTouchContact from "@/components/GetInTouchContact";
 import ImageDesc from "@/components/ImageDesc";
@@ -57,6 +58,7 @@ export default async function PublishingServicePage({
 
   return (
     <section className="overflow-hidden bg-white">
+      <PageStructuredData path={`/publishing-services/${slug}`} />
       <PageHero {...pageData.hero} />
       <Introduction {...pageData.introduction} />
       <div className="bg-[#fffaf6] py-10 sm:py-16 md:py-20 lg:py-24">

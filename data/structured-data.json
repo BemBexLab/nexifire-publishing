@@ -1,0 +1,1408 @@
+{
+  "global": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://www.nexifirepublishing.com/#organization",
+        "name": "NexiFire Publishing",
+        "alternateName": "NexiFire",
+        "url": "https://www.nexifirepublishing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://www.nexifirepublishing.com/#logo",
+          "url": "https://www.nexifirepublishing.com/Group%20427320871.webp",
+          "contentUrl": "https://www.nexifirepublishing.com/Group%20427320871.webp",
+          "caption": "NexiFire Publishing"
+        },
+        "image": "https://www.nexifirepublishing.com/image%2067.png",
+        "description": "NexiFire is a self-publishing company in the USA offering book publishing services for authors and first-time writers, from editing and design to publishing and distribution.",
+        "slogan": "Publish Your Book. Keep Your Rights. Keep Your Royalties",
+        "email": "contact@nexifirepublishing.com",
+        "telephone": "+1-786-530-5254",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1221 Brickell Ave",
+          "addressLocality": "Miami",
+          "addressRegion": "FL",
+          "postalCode": "33131",
+          "addressCountry": "US"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+1-786-530-5254",
+          "email": "contact@nexifirepublishing.com",
+          "areaServed": "US",
+          "availableLanguage": "English"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        },
+        "sameAs": [
+          "https://www.facebook.com/NexifirePublishing05",
+          "https://www.instagram.com/nexifirepublishing/"
+        ],
+        "knowsAbout": [
+          "Self-publishing",
+          "Book publishing",
+          "Ghostwriting",
+          "Book editing",
+          "Book cover design",
+          "Audiobook production",
+          "Book marketing",
+          "Book translation",
+          "ISBN and copyright registration"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Publishing Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Book Publishing Services",
+                "url": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ghostwriting Services",
+                "url": "https://www.nexifirepublishing.com/publishing-services/ghost-writing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Book Marketing Services",
+                "url": "https://www.nexifirepublishing.com/publishing-services/book-marketing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Book Editing & Proofreading Services",
+                "url": "https://www.nexifirepublishing.com/publishing-services/book-editing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Book Cover Design & Illustration",
+                "url": "https://www.nexifirepublishing.com/publishing-services/book-cover-design"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Audiobook Production",
+                "url": "https://www.nexifirepublishing.com/publishing-services/audio-book"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.nexifirepublishing.com/#website",
+        "url": "https://www.nexifirepublishing.com/",
+        "name": "NexiFire Publishing",
+        "description": "Professional self-publishing and book publishing services in the USA.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://www.nexifirepublishing.com/#organization"
+        }
+      }
+    ]
+  },
+  "pages": {
+    "/": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/#webpage",
+          "url": "https://www.nexifirepublishing.com/",
+          "name": "Self Publishing Company USA | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/#breadcrumb"
+          },
+          "description": "NexiFire is a self-publishing company in the USA offering book publishing services for authors and first-time writers, from editing and design to publishing and distribution.",
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.nexifirepublishing.com/image%2067.png",
+            "width": 920,
+            "height": 620
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.nexifirepublishing.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the best self publishing company for first-time authors?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The best self publishing company for a first-time author is one that manages the entire process, editing, formatting, illustration, cover design, ISBN/copyright, distribution, and marketing, under one team, with transparent flat-rate pricing and no royalty share. NexiFire was built specifically around that model for authors publishing their first book."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://www.nexifirepublishing.com/#portfolio",
+          "name": "Books Published Through NexiFire Publishing",
+          "numberOfItems": 29,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Book",
+                "name": "In the Arms of the Ordinary: A Journey Back to Myself",
+                "image": "https://m.media-amazon.com/images/I/71T2WaWo5JL._SY466_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Heather Pelletier"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Book",
+                "name": "The Informant’s Wife: A memoir of love and lies",
+                "image": "https://m.media-amazon.com/images/I/81S3kbKx3cL._SL1500_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Colitha Bush"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Book",
+                "name": "The Enduring Echo",
+                "image": "https://m.media-amazon.com/images/I/71JQdMlKrtL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "E. Harlod Luce"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Book",
+                "name": "Soft Boy Hard World",
+                "image": "https://m.media-amazon.com/images/I/71atDiIqjiL._SL1491_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Kerrick Montonio"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Book",
+                "name": "JOLTED BY A COMMON THREAT, WE UNITED",
+                "image": "https://m.media-amazon.com/images/I/615kVTq1xqL._SL1499_.jpg"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "Book",
+                "name": "Moments: A song without notes",
+                "image": "https://m.media-amazon.com/images/I/51jKFv1B8hL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Joseph Colao"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "Book",
+                "name": "Made for More: Because You Were Never Meant to Settle for Less",
+                "image": "https://m.media-amazon.com/images/I/71P1CKX55zL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Nonye Ejiofor"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "Book",
+                "name": "Whisker's Bedtime Adventures: Tales From the Meadow",
+                "image": "https://m.media-amazon.com/images/I/81lmnPVD4zL._SL1430_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Donna G Fowler"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "Book",
+                "name": "Word Detective: Grade 4 Ages 9-10 Word Study and Sentence Practice Workbook",
+                "image": "https://m.media-amazon.com/images/I/71JcpUKIGWL._SL1293_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Alma English"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "item": {
+                "@type": "Book",
+                "name": "Princess Kitsune: An enchanting fantasy tale inspired by Japanese folktales and legends",
+                "image": "https://m.media-amazon.com/images/I/71hUcGLKf-L._SL1500_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Hikari Miyanami"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "item": {
+                "@type": "Book",
+                "name": "Catch the Wind: A Story of Grief, Courage & Love",
+                "image": "https://m.media-amazon.com/images/I/61AQ-dfaT8L._SL1000_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Michele LaPlante"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "item": {
+                "@type": "Book",
+                "name": "The Sky Still Has Stars: A Book For Kids Who Lost A Parent",
+                "image": "https://m.media-amazon.com/images/I/61rVZEVfIUL._SL1000_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Aaron Scallen"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "item": {
+                "@type": "Book",
+                "name": "My Dear Son: A Love Letter From a Mother to Her Son",
+                "image": "https://m.media-amazon.com/images/I/7155dyCnFiL._SL1000_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Alicia Marie"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "item": {
+                "@type": "Book",
+                "name": "The Bearded Robber: One robber. Endless escapes.",
+                "image": "https://m.media-amazon.com/images/I/71-kRZspLJL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Noah Scott"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 15,
+              "item": {
+                "@type": "Book",
+                "name": "Johnny And The Little Green Dino",
+                "image": "https://m.media-amazon.com/images/I/614LZrNjxPL._SL1000_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Matthew Curtis"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 16,
+              "item": {
+                "@type": "Book",
+                "name": "Unpaved: Heartbreak, road trips, and the detours that change us",
+                "image": "https://m.media-amazon.com/images/I/71RJJ1U2wjL._SL1500_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Ashley Christine Cole"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 17,
+              "item": {
+                "@type": "Book",
+                "name": "Silence speaks more than words",
+                "image": "https://m.media-amazon.com/images/I/51+qdUixg1L._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Kenel Edouard"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 18,
+              "item": {
+                "@type": "Book",
+                "name": "Little Dorrit: A Child of the Marshalsea, a Family Buried in Debt, and the Cruelty of Wealth and Power",
+                "image": "https://m.media-amazon.com/images/I/7106jmCwIQL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Charles Dickens"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 19,
+              "item": {
+                "@type": "Book",
+                "name": "Nanomancer: The Waking System - I",
+                "image": "https://m.media-amazon.com/images/I/714mg5w-Y0L._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "R. R. Clark"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 20,
+              "item": {
+                "@type": "Book",
+                "name": "365 Catholic Hymns for the Soul: Year of Beloved Traditional, Contemporary, and Sacred Catholic Hymns with Daily Scriptures, Prayers, Reflections, and Meditations for Faith, Hope, Worship",
+                "image": "https://m.media-amazon.com/images/I/71WKCBqjiaL._SL1280_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Rev. Fr. Francis Casey"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 21,
+              "item": {
+                "@type": "Book",
+                "name": "Scars",
+                "image": "https://m.media-amazon.com/images/I/61xWR0HZMjL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Lily Ferguson"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 22,
+              "item": {
+                "@type": "Book",
+                "name": "The Science of Sauna: Essential Oils in the Sauna - A Professional Guide to Safe Aroma Use, Air Quality and Health-Oriented Aufguss Practice",
+                "image": "https://m.media-amazon.com/images/I/71lJROwFJjL._SL1413_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Dr. Karsten Gröning"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 23,
+              "item": {
+                "@type": "Book",
+                "name": "How To Thrive Without Burnout: The Mind Shift Method",
+                "image": "https://m.media-amazon.com/images/I/61Y-R3cMEFL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Dr. Bettina Marie Mrusek"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 24,
+              "item": {
+                "@type": "Book",
+                "name": "When the Body Changes, God Remains: A Christian Guide to Finding Hope, Peace, and Strength Through Perimenopause and Menopause",
+                "image": "https://m.media-amazon.com/images/I/71cG+sPgTOL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Arabella Rosewood"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 25,
+              "item": {
+                "@type": "Book",
+                "name": "What Happened in World History 1976 The Year You Were Born: Back in 1976, Major Events, Culture, Technology, Economy, Sports & Cost of Living , Famous Leaders, 70's Slangs",
+                "image": "https://m.media-amazon.com/images/I/71TMHST8q+L._SL1491_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Curious Chrony"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 26,
+              "item": {
+                "@type": "Book",
+                "name": "Denver Airport Conspiracy Machine: Denver Airport, Hidden Art, Bunkers, and the Conspiracy Theories That Captivate Conspiracy Theorists",
+                "image": "https://m.media-amazon.com/images/I/81ZFLC5NN8L._SL1500_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Rowan K. Ravenscroft"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 27,
+              "item": {
+                "@type": "Book",
+                "name": "KEWANEE, ILLINOIS: Reflections on its First Years 1854-1865",
+                "image": "https://m.media-amazon.com/images/I/61e2ZiqkkqL._SL1293_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Dean R. Karau"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 28,
+              "item": {
+                "@type": "Book",
+                "name": "Gracefully Broken: A 31-Day Devotional & Prayer Journal",
+                "image": "https://m.media-amazon.com/images/I/71UGx7w0wJL._SL1499_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "Barbara (Mimi) Seymour"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 29,
+              "item": {
+                "@type": "Book",
+                "name": "Faith and Focus: A Christian Student Guide to Thriving in College",
+                "image": "https://m.media-amazon.com/images/I/71z1jjPLt2L._SL1491_.jpg",
+                "author": {
+                  "@type": "Person",
+                  "name": "DR. S E Amenumey"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "/publishing-services/book-publishing": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-publishing#webpage",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-publishing",
+          "name": "Book Publishing Services | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-publishing#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-publishing#service"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-publishing#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Publishing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Book Publishing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-publishing#service",
+          "name": "Book Publishing Services",
+          "serviceType": "Self-publishing",
+          "description": "End-to-end self-publishing: editing, formatting, cover design, ISBN and copyright registration, print-on-demand and ebook production, and distribution to Amazon, Audible, Apple Books and 40+ platforms. Authors keep 100% of rights and royalties.",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-publishing",
+          "provider": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        }
+      ]
+    },
+    "/publishing-services/ghost-writing": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/ghost-writing#webpage",
+          "url": "https://www.nexifirepublishing.com/publishing-services/ghost-writing",
+          "name": "Ghostwriting Services | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/ghost-writing#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/ghost-writing#service"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/ghost-writing#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Publishing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Ghostwriting Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/ghost-writing"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/ghost-writing#service",
+          "name": "Ghostwriting Services",
+          "serviceType": "Ghostwriting",
+          "description": "Writers and story editors who help shape, structure or ghostwrite your book so it is ready for the next stage of publishing.",
+          "url": "https://www.nexifirepublishing.com/publishing-services/ghost-writing",
+          "provider": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        }
+      ]
+    },
+    "/publishing-services/book-marketing": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-marketing#webpage",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-marketing",
+          "name": "Book Marketing Services | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-marketing#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-marketing#service"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-marketing#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Publishing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Book Marketing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-marketing"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-marketing#service",
+          "name": "Book Marketing Services",
+          "serviceType": "Book marketing",
+          "description": "Amazon A+ Content, Amazon paid ads, social media and video content, author website design, book signing events, book fair and exhibition placement, and bookstore placement.",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-marketing",
+          "provider": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        }
+      ]
+    },
+    "/publishing-services/book-editing": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-editing#webpage",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-editing",
+          "name": "Book Editing & Proofreading Services | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-editing#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-editing#service"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-editing#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Publishing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Book Editing & Proofreading Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-editing"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-editing#service",
+          "name": "Book Editing & Proofreading Services",
+          "serviceType": "Book editing",
+          "description": "Developmental editing, line editing and a final proofread by editors who work in your genre.",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-editing",
+          "provider": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        }
+      ]
+    },
+    "/publishing-services/book-cover-design": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-cover-design#webpage",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-cover-design",
+          "name": "Book Cover Design & Illustration | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-cover-design#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/book-cover-design#service"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-cover-design#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Publishing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Book Cover Design & Illustration",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-cover-design"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/book-cover-design#service",
+          "name": "Book Cover Design & Illustration",
+          "serviceType": "Book cover design",
+          "description": "Custom book cover design and full interior illustration for children's books, built to perform in Amazon search and on shelves.",
+          "url": "https://www.nexifirepublishing.com/publishing-services/book-cover-design",
+          "provider": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        }
+      ]
+    },
+    "/publishing-services/audio-book": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/audio-book#webpage",
+          "url": "https://www.nexifirepublishing.com/publishing-services/audio-book",
+          "name": "Audiobook Production | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/audio-book#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/publishing-services/audio-book#service"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/audio-book#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Publishing Services",
+              "item": "https://www.nexifirepublishing.com/publishing-services/book-publishing"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Audiobook Production",
+              "item": "https://www.nexifirepublishing.com/publishing-services/audio-book"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://www.nexifirepublishing.com/publishing-services/audio-book#service",
+          "name": "Audiobook Production",
+          "serviceType": "Audiobook production",
+          "description": "Professional narrator matching or narration coaching, then recording, editing and mastering to Audible (ACX) standards.",
+          "url": "https://www.nexifirepublishing.com/publishing-services/audio-book",
+          "provider": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          }
+        }
+      ]
+    },
+    "/our-books": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://www.nexifirepublishing.com/our-books#webpage",
+          "url": "https://www.nexifirepublishing.com/our-books",
+          "name": "Our Books | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/our-books#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/our-books#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Our Books",
+              "item": "https://www.nexifirepublishing.com/our-books"
+            }
+          ]
+        }
+      ]
+    },
+    "/pricing-packages": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/pricing-packages#webpage",
+          "url": "https://www.nexifirepublishing.com/pricing-packages",
+          "name": "Pricing & Packages | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/pricing-packages#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/pricing-packages#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Pricing & Packages",
+              "item": "https://www.nexifirepublishing.com/pricing-packages"
+            }
+          ]
+        }
+      ]
+    },
+    "/who-we-are": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "AboutPage",
+          "@id": "https://www.nexifirepublishing.com/who-we-are#webpage",
+          "url": "https://www.nexifirepublishing.com/who-we-are",
+          "name": "Who We Are | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/who-we-are#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/who-we-are#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Who We Are",
+              "item": "https://www.nexifirepublishing.com/who-we-are"
+            }
+          ]
+        }
+      ]
+    },
+    "/contact": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ContactPage",
+          "@id": "https://www.nexifirepublishing.com/contact#webpage",
+          "url": "https://www.nexifirepublishing.com/contact",
+          "name": "Contact NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/contact#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/contact#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Contact",
+              "item": "https://www.nexifirepublishing.com/contact"
+            }
+          ]
+        }
+      ]
+    },
+    "/privacy-policy": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/privacy-policy#webpage",
+          "url": "https://www.nexifirepublishing.com/privacy-policy",
+          "name": "Privacy Policy | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/privacy-policy#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/privacy-policy#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Privacy Policy",
+              "item": "https://www.nexifirepublishing.com/privacy-policy"
+            }
+          ]
+        }
+      ]
+    },
+    "/terms-condition": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/terms-condition#webpage",
+          "url": "https://www.nexifirepublishing.com/terms-condition",
+          "name": "Terms & Conditions | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/terms-condition#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/terms-condition#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Terms & Conditions",
+              "item": "https://www.nexifirepublishing.com/terms-condition"
+            }
+          ]
+        }
+      ]
+    },
+    "/blogs": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://www.nexifirepublishing.com/blogs#webpage",
+          "url": "https://www.nexifirepublishing.com/blogs",
+          "name": "Blog | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/blogs#breadcrumb"
+          },
+          "about": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/blogs#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.nexifirepublishing.com/blogs"
+            }
+          ]
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://www.nexifirepublishing.com/blogs#blog",
+          "url": "https://www.nexifirepublishing.com/blogs",
+          "name": "NexiFire Publishing Blog",
+          "publisher": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "blogPost": [
+            {
+              "@type": "BlogPosting",
+              "headline": "How Much Does It Cost to Publish a Book in 2026? A Complete Guide for Authors",
+              "url": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors"
+            },
+            {
+              "@type": "BlogPosting",
+              "headline": "How to Turn Your Book Idea Into a Published Book: A Step-by-Step Guide for First-Time Authors",
+              "url": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book"
+            },
+            {
+              "@type": "BlogPosting",
+              "headline": "How to Self-Publish a Book in the USA: The Complete 2026 Guide",
+              "url": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa"
+            }
+          ]
+        }
+      ]
+    },
+    "/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors#webpage",
+          "url": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors",
+          "name": "How Much Does It Cost to Publish a Book in 2026? A Complete Guide for Authors | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors#breadcrumb"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.nexifirepublishing.com/image%20(5).png"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.nexifirepublishing.com/blogs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How Much Does It Cost to Publish a Book in 2026? A Complete Guide for Authors",
+              "item": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors"
+            }
+          ]
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors#article",
+          "mainEntityOfPage": {
+            "@id": "https://www.nexifirepublishing.com/blogs/how-much-does-it-cost-to-publish-a-book-in-2026-a-complete-guide-for-authors#webpage"
+          },
+          "headline": "How Much Does It Cost to Publish a Book in 2026? A Complete Guide for Authors",
+          "image": "https://www.nexifirepublishing.com/image%20(5).png",
+          "inLanguage": "en-US",
+          "author": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "publisher": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/blogs#blog"
+          }
+        }
+      ]
+    },
+    "/blogs/how-to-turn-your-book-idea-into-a-published-book": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book#webpage",
+          "url": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book",
+          "name": "How to Turn Your Book Idea Into a Published Book: A Step-by-Step Guide for First-Time Authors | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book#breadcrumb"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.nexifirepublishing.com/image%20(6).png"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.nexifirepublishing.com/blogs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to Turn Your Book Idea Into a Published Book: A Step-by-Step Guide for First-Time Authors",
+              "item": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book"
+            }
+          ]
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book#article",
+          "mainEntityOfPage": {
+            "@id": "https://www.nexifirepublishing.com/blogs/how-to-turn-your-book-idea-into-a-published-book#webpage"
+          },
+          "headline": "How to Turn Your Book Idea Into a Published Book: A Step-by-Step Guide for First-Time Authors",
+          "image": "https://www.nexifirepublishing.com/image%20(6).png",
+          "inLanguage": "en-US",
+          "author": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "publisher": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/blogs#blog"
+          }
+        }
+      ]
+    },
+    "/blogs/how-to-self-publish-a-book-in-usa": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa#webpage",
+          "url": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa",
+          "name": "How to Self-Publish a Book in the USA: The Complete 2026 Guide | NexiFire Publishing",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa#breadcrumb"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.nexifirepublishing.com/image%20(7).png"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.nexifirepublishing.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.nexifirepublishing.com/blogs"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to Self-Publish a Book in the USA: The Complete 2026 Guide",
+              "item": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa"
+            }
+          ]
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa#article",
+          "mainEntityOfPage": {
+            "@id": "https://www.nexifirepublishing.com/blogs/how-to-self-publish-a-book-in-usa#webpage"
+          },
+          "headline": "How to Self-Publish a Book in the USA: The Complete 2026 Guide",
+          "image": "https://www.nexifirepublishing.com/image%20(7).png",
+          "inLanguage": "en-US",
+          "author": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "publisher": {
+            "@id": "https://www.nexifirepublishing.com/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://www.nexifirepublishing.com/blogs#blog"
+          }
+        }
+      ]
+    }
+  }
+}

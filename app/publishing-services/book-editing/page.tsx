@@ -1,4 +1,5 @@
 import FAQs from "@/components/FAQs";
+import { PageStructuredData } from "@/components/StructuredData";
 import FooterCTA from "@/components/Footer";
 import GetInTouchContact from "@/components/GetInTouchContact";
 import ImageDesc from "@/components/ImageDesc";
@@ -24,6 +25,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-hidden bg-white">
+      <PageStructuredData path="/publishing-services/book-editing" />
       <PageHero
         eyebrow=""
         title={`Professional Book Editing Services USA`}

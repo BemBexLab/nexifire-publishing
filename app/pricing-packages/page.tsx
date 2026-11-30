@@ -1,4 +1,5 @@
 import PageHero from "@/components/PageHero";
+import { PageStructuredData } from "@/components/StructuredData";
 import PricingPackages from "@/components/PricingPackages";
 import { createPageMetadata } from "@/lib/seo";
 import React from "react";
@@ -13,6 +14,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-hidden bg-white">
+      <PageStructuredData path="/pricing-packages" />
       <PageHero
         eyebrow=""
         title={`Pricing & Packages`}

@@ -1,4 +1,5 @@
 import FAQs from "@/components/FAQs";
+import { PageStructuredData } from "@/components/StructuredData";
 import GetInTouchContact from "@/components/GetInTouchContact";
 import OurBelieves from "@/components/OurBelieves";
 import OurStory from "@/components/OurStory";
@@ -21,6 +22,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-hidden bg-white">
+      <PageStructuredData path="/who-we-are" />
       <PageHero
         eyebrow="Who We Are"
         title={`We Help Authors Become Published Authors`}

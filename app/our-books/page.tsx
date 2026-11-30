@@ -1,4 +1,5 @@
 import BooksGrid from "@/components/BooksGrid";
+import { PageStructuredData } from "@/components/StructuredData";
 import FAQs from "@/components/FAQs";
 import GetInTouchContact from "@/components/GetInTouchContact";
 import PageHero from "@/components/PageHero";
@@ -18,6 +19,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-hidden bg-white">
+      <PageStructuredData path="/our-books" />
       <PageHero
         eyebrow="Our Books"
         title={`Professionally Published Books by NexiFire Publishing`}

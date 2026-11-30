@@ -11,10 +11,12 @@ import PublishYourBook from "@/components/PublishYourBook";
 import LatestBlogs from "@/components/LatestBlogs";
 import GetInTouchContact from "@/components/GetInTouchContact";
 import FooterCTA from "@/components/Footer";
+import { PageStructuredData } from "@/components/StructuredData";
 
 export default function Home() {
   return (
     <section className="bg-white overflow-x-clip">
+      <PageStructuredData path="/" />
       <HomeHero />
       <BooksSection />
       <HomeServices />

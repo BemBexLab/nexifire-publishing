@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { blogPosts, getBlogPostBySlug } from "@/data/blogs";
+import { PageStructuredData } from "@/components/StructuredData";
 import { createPageMetadata } from "@/lib/seo";
 import styles from "./page.module.css";
 
@@ -56,6 +57,7 @@ export default async function BlogPostPage({
 
   return (
     <main className={styles.page}>
+      <PageStructuredData path={`/blogs/${slug}`} />
       <header className={styles.header}>
         <div className={styles.headlineBlock}>
           <p className={styles.kicker}>Ideas for the independent author</p>

@@ -1,5 +1,6 @@
 import CustomSection from "@/components/CustomSection";
 import FAQs from "@/components/FAQs";
+import { PageStructuredData } from "@/components/StructuredData";
 import GetInTouchContact from "@/components/GetInTouchContact";
 import ImageDesc from "@/components/ImageDesc";
 import Introduction from "@/components/Introduction";
@@ -26,6 +27,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-hidden bg-white">
+      <PageStructuredData path="/publishing-services/audio-book" />
       <PageHero
         eyebrow="NexiFire Publishing"
         title={`Audiobook Production Services in the USA`}

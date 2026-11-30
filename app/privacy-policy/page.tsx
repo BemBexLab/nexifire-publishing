@@ -1,4 +1,5 @@
 import PageHero from "@/components/PageHero";
+import { PageStructuredData } from "@/components/StructuredData";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
@@ -11,6 +12,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-x-hidden">
+      <PageStructuredData path="/privacy-policy" />
       <PageHero eyebrow="Nexifire Publishing" title="Privacy Policy" />
       <main className="relative isolate overflow-hidden bg-white px-4 py-10 sm:px-6 lg:px-8 lg:py-24">
         {/* <div

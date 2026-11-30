@@ -1,4 +1,5 @@
 import BlogGrid from "@/components/BlogGrid";
+import { PageStructuredData } from "@/components/StructuredData";
 import PageHero from "@/components/PageHero";
 import PublishYourBook from "@/components/PublishYourBook";
 import { createPageMetadata } from "@/lib/seo";
@@ -14,6 +15,7 @@ export const metadata = createPageMetadata({
 const page = () => {
   return (
     <section className="overflow-hidden bg-white">
+      <PageStructuredData path="/blogs" />
       <PageHero
         eyebrow="NexiFire Publishing Blog"
         title={`Insights, Tips &\nResources For Authors`}
