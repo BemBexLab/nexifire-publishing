@@ -169,7 +169,7 @@ export const publishingServicePageData: Record<
         {
           title: "Library Networks",
           description:
-            "Library of Congress, public library systems, OverDrive, Bibliotheca, and international library distributors.",
+            "Public library systems, OverDrive, Bibliotheca, and other library distribution partners.",
         },
         {
           title: "Digital Platforms",

@@ -32,6 +32,10 @@ const page = () => {
             />
 
             <div className="relative space-y-10 text-base leading-[1.8] text-[#625d59] sm:text-lg">
+              <p className="text-sm font-medium text-[#8a817a] sm:text-base">
+                Last revised: <time dateTime="2026-12-07">December 7, 2026</time>
+              </p>
+
               <section className="space-y-4">
                 <h2 className="text-2xl font-medium tracking-[-0.035em] text-[#2f2b28] sm:text-3xl">
                   1. Agreeing to These Terms
@@ -249,11 +253,13 @@ const page = () => {
                 <p>
                   Payments are due according to the schedule agreed at project
                   start. If a payment dispute or chargeback arises, we&apos;ll
-                  first ask that you contact us directly to work it out. If a
-                  chargeback is filed without any prior communication, rights to
-                  the delivered work revert to NexiFire Publishing until the
-                  matter is resolved. We reserve the right to pursue appropriate
-                  legal remedies in the event of unresolved payment disputes.
+                  ask that you contact us directly so we can try to resolve it.
+                  A chargeback alone does not automatically transfer ownership
+                  of delivered work back to NexiFire Publishing. Ownership of
+                  deliverables remains governed by Section 5 and any applicable
+                  written project agreement. We reserve the right to pursue
+                  remedies available under the agreement and applicable law for
+                  unresolved payment disputes.
                 </p>
               </section>
 

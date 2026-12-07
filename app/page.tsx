@@ -118,7 +118,7 @@ export default function Home() {
           ]}
         />
       </div>
-      <Portfolio />
+      {/* <Portfolio /> */}
       <div className="h-10"></div>
       <Testimonials
         badgeText="Author Stories"

@@ -32,6 +32,10 @@ const page = () => {
             />
 
             <div className="relative space-y-10 text-base leading-[1.8] text-[#625d59] sm:text-lg">
+              <p className="text-sm font-medium text-[#8a817a] sm:text-base">
+                Last revised: <time dateTime="2026-12-07">December 7, 2026</time>
+              </p>
+
               <div className="space-y-5">
                 <p>
                   At NexiFire Publishing, we handle a lot of personal and

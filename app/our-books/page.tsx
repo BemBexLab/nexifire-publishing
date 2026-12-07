@@ -101,7 +101,7 @@ const page = () => {
       <Testimonials
         badgeText="Author Stories"
         title="What American Authors Say About NexiFire"
-        description="Thousands of American authors have trusted NexiFire Publishing to bring their books to life."
+        description="Hundreds of American authors have trusted NexiFire Publishing to bring their books to life."
         buttonLabel="View All Reviews"
         buttonHref="#"
         testimonials={[

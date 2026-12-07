@@ -48,7 +48,7 @@ const page = () => {
             <p className="my-5 text-base font-light leading-[1.45] text-[#444444] sm:text-lg">
               We're not a formatting shop that hands you a file and wishes you luck. As a book publishing service for authors, fiction, nonfiction, first-time or fifth-time, here's what's on the table.
             </p>
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Writing side: book writing and ghostwriting, developmental editing and proofreading, interior formatting for print and ebook, and a proper manuscript-to-a finished book conversion service in EPUB3 and MOBI, not a rough auto-conversion. Plus copyright registration, ISBN assignment, and cover design for hardcover, paperback, and digital.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Writing side: book writing and ghostwriting, developmental editing and proofreading, interior formatting for print and ebook, and professional manuscript-to-book conversion in EPUB3 and Kindle-ready formats such as KPF and DOCX. Plus copyright registration, ISBN assignment, and cover design for hardcover, paperback, and digital editions.</p>
 
             <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Publishing side: Amazon KDP setup, distribution to Apple Books, Kobo, Google Play, Barnes & Noble Nook, and library networks, plus print-on-demand for hardcover and paperback. Real global book distribution, your title listed across 40+ countries, not one storefront.</p>
             
@@ -229,7 +229,7 @@ const page = () => {
         testimonials={[
           {
             quote:
-              "I spent three weeks trying to format my own novel and got nowhere. NexiFire had a tested, working EPUB and MOBI file back to me in four days. My Kindle listing was live within a week, and it actually looked right.",
+              "Working with NexiFire Publishing made the publishing process much easier. Their team helped me prepare my manuscript for print and digital publishing, including professional formatting and ebook conversion. The final files were well-organized, and the team was helpful throughout the process. I appreciated their attention to detail and the support they provided in getting my book ready for publication.",
             name: "Daniel Franklin",
             avatarSrc:
               "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80",
