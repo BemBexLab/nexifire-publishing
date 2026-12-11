@@ -6,10 +6,10 @@ export const defaultWhoWeServeData: WhoWeServeProps = {
   description:
     "We proudly work with authors across a wide range of genres, including:",
   stats: [
-    { value: "7+", label: "Years of experience", highlighted: true },
+    { value: "4+", label: "Years of experience", highlighted: true },
     { value: "130+", label: "Professional ghostwriters" },
-    { value: "5K+", label: "Happy Clients" },
-    { value: "2K+", label: "Books Published", highlighted: true },
+    { value: "98%", label: "Happy Clients" },
+    { value: "500+", label: "Books Published", highlighted: true },
   ],
   genres: [
     "Fiction",

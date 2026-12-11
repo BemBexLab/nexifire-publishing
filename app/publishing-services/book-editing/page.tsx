@@ -192,10 +192,10 @@ const page = () => {
             description:
               "Fiction requires a different editorial eye than a business book, and a memoir requires something different again. Our editors specialize by genre:",
             stats: [
-              { value: "7+", label: "Years of experience", highlighted: true },
+              { value: "4+", label: "Years of experience", highlighted: true },
               { value: "130+", label: "Professional ghostwriters" },
-              { value: "5K+", label: "Happy Clients" },
-              { value: "2K+", label: "Books Published", highlighted: true },
+              { value: "98%", label: "Happy Clients" },
+              { value: "500+", label: "Books Published", highlighted: true },
             ],
             genres: [
               "Fiction & Novels (line editing for voice and pacing)",

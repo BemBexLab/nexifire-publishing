@@ -50,10 +50,10 @@ const page = () => {
           description:
             "We proudly work with authors across a wide range of genres and backgrounds, including:",
           stats: [
-            { value: "10+", label: "Years of Publishing Experience", highlighted: true },
+            { value: "4+", label: "Years of Publishing Experience", highlighted: true },
             { value: "45+", label: "Editors, Designers & Ghostwriters" },
             { value: "1,200+", label: "Authors Served" },
-            { value: "1,800+", label: "Books Published", highlighted: true },
+            { value: "500+", label: "Books Published", highlighted: true },
           ],
           genres: [
             "Fiction & Novels",

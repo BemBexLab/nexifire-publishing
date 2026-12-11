@@ -50,7 +50,7 @@ const page = () => {
             </p>
             <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Writing side: book writing and ghostwriting, developmental editing and proofreading, interior formatting for print and ebook, and professional manuscript-to-book conversion in EPUB3 and Kindle-ready formats such as KPF and DOCX. Plus copyright registration, ISBN assignment, and cover design for hardcover, paperback, and digital editions.</p>
 
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Publishing side: Amazon KDP setup, distribution to Apple Books, Kobo, Google Play, Barnes & Noble Nook, and library networks, plus print-on-demand for hardcover and paperback. Real global book distribution, your title listed across 40+ countries, not one storefront.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Publishing side: Amazon KDP setup, distribution to Apple Books, Kobo, Google Play, Barnes & Noble Nook, and library networks, plus print-on-demand for hardcover and paperback. We list your title across multiple storefronts through our global distribution network.</p>
             
             <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">And after launch: metadata and SEO optimization, A+ content, social media marketing, reels and short-form video, and an author website if you want one.</p>
             

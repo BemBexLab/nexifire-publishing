@@ -105,7 +105,7 @@ export const publishingServicePageData: Record<
         <span className="text-black font-semibold">
           Your Book Is Written. Now Let's Make Sure Readers Find It.
         </span>
-        <p>Publishing your book is only half the job. NexiFire Publishing delivers real book marketing services for authors in the USA, Amazon advertising, social media campaigns, book publicity, and global print-on-demand distribution across 40+ countries. We are not here to just list your book somewhere. We are here to get it in front of readers who are already looking for something like it.</p>
+        <p>Publishing your book is only half the job. NexiFire Publishing delivers real book marketing services for authors in the USA, Amazon advertising, social media campaigns, book publicity, and global print-on-demand distribution. We are not here to just list your book somewhere. We are here to get it in front of readers who are already looking for something like it.</p>
       </div>,
       buttonLabel: "Get a Free Marketing Consultation",
       buttonHref: "/contact",
@@ -205,10 +205,10 @@ export const publishingServicePageData: Record<
       title: "Sell Physical Books Without Printing Costs or Inventory Risk",
       description: "Nobody needs to order 500 copies and stack boxes in a garage anymore. Every time a reader orders your book, it's printed and shipped directly to them; you never touch a copy, and there's no upfront cost sitting on a shelf.",
       stats: [
-        { value: "7+", label: "Years of experience", highlighted: true },
+        { value: "4+", label: "Years of experience", highlighted: true },
         { value: "130+", label: "Professional ghostwriters" },
-        { value: "5K+", label: "Happy Clients" },
-        { value: "2K+", label: "Books Published", highlighted: true },
+        { value: "98%", label: "Happy Clients" },
+        { value: "500+", label: "Books Published", highlighted: true },
       ],
       genres: [
         "Marketing That's Built Around Your Book",
@@ -264,7 +264,7 @@ export const publishingServicePageData: Record<
           question:
             "How does global book distribution actually work?",
           answer:
-            "Your book gets submitted into a distribution network reaching 39,000+ retail and library partners, plus Amazon's storefronts and every major digital platform, available in print and digital across 40+ countries from launch day.",
+            "Your book gets submitted into a distribution network reaching 39,000+ retail and library partners, plus Amazon's storefronts and every major digital platform, with print and digital editions available worldwide from launch day.",
         },
         {
           question: "Do you offer marketing for self-help and nonfiction books specifically?",
@@ -469,10 +469,10 @@ export const publishingServicePageData: Record<
       title: "Genre-Specific Book Cover Design",
       description: "Every genre has its own color palette, typography rules, and imagery that signals quality to readers browsing that category, and readers notice fast when a cover doesn't fit. This is where a lot of DIY and template covers fall apart.",
       stats: [
-        { value: "7+", label: "Years of experience", highlighted: true },
+        { value: "4+", label: "Years of experience", highlighted: true },
         { value: "130+", label: "Professional ghostwriters" },
-        { value: "5K+", label: "Happy Clients" },
-        { value: "2K+", label: "Books Published", highlighted: true },
+        { value: "98%", label: "Happy Clients" },
+        { value: "500+", label: "Books Published", highlighted: true },
       ],
       genres: [
         "Fiction & Thriller",

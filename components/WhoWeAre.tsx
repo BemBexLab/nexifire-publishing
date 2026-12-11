@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { FaGlobe } from "react-icons/fa";
 import { animate, motion, type Variants, useInView } from "motion/react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import TextFluxUnveil from "./TextFluxUnveil";
@@ -152,7 +153,10 @@ const stats = [
   { value: "500+", label: "Books Published" },
   { value: "98%", label: "Client Satisfaction" },
   { value: "50+", label: "Publishing Experts" },
-  { value: "120+", label: "Countries Reached" },
+  {
+    value: <FaGlobe aria-hidden="true" className="text-3xl text-black sm:text-4xl" />,
+    label: "Globally Reached",
+  },
 ];
 
 const imageBackdropPath =
@@ -385,7 +389,11 @@ const WhoWeAre = () => {
             >
               <div className="relative flex items-center justify-center">
                 {/* <div className="pointer-events-none absolute bottom-[-2px] h-[10px] w-[98px] rounded-full bg-black/60 blur-sm" /> */}
-                <AnimatedStatValue value={stat.value} />
+                {typeof stat.value === "string" ? (
+                  <AnimatedStatValue value={stat.value} />
+                ) : (
+                  stat.value
+                )}
               </div>
               <div className="mt-2 inline-block text-sm text-[#777777CC]">
                 {stat.label}

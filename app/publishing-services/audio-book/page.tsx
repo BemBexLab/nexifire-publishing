@@ -156,10 +156,10 @@ const page = () => {
           title="Every Genre, Every Voice"
           description="Every genre needs the right voice. We match your book with a genre-experienced narrator who understands its tone, whether that means tension for a thriller, warmth for a children’s book, authenticity for a memoir, credibility for nonfiction, or sensitivity for spiritual and faith-based titles."
           stats={[
-            { value: "7+", label: "Years of experience", highlighted: true },
+            { value: "4+", label: "Years of experience", highlighted: true },
             { value: "130+", label: "Professional ghostwriters" },
-            { value: "5K+", label: "Happy Clients" },
-            { value: "2K+", label: "Books Published", highlighted: true },
+            { value: "98%", label: "Happy Clients" },
+            { value: "500+", label: "Books Published", highlighted: true },
           ]}
           genres={[
             "Fiction & Novels",
