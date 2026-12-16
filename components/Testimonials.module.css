@@ -1,8 +1,31 @@
 .section {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
   background: #fdf7f4 url("/Frame 2147225735.webp") center / cover;
 }
 
+.frame,
+.intro,
+.cards,
+.mobileCarousel {
+  min-width: 0;
+}
+
+.badge,
+.title,
+.intro p,
+.intro a {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.intro a {
+  white-space: normal;
+}
+
 .card {
+  box-sizing: border-box;
   min-width: 0;
 }
 
@@ -13,10 +36,65 @@
 
 .quote {
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .author {
   min-width: 0;
+}
+
+.author > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.mobileCarousel {
+  width: 100%;
+}
+
+.controls button {
+  flex: none;
+}
+
+@media (max-width: 767px) {
+  .section.layered {
+    padding-inline: clamp(1rem, 4vw, 1.5rem);
+    padding-block: clamp(2.5rem, 8vw, 3.5rem);
+  }
+
+  .layered .intro {
+    margin-bottom: clamp(1.5rem, 6vw, 2rem);
+  }
+
+  .layered .title {
+    font-size: clamp(1.55rem, 7.4vw, 2.15rem);
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  .layered .mobileCarousel {
+    max-width: 36rem;
+  }
+
+  .layered .mobileCarousel .card {
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: clamp(0.9rem, 4vw, 1.25rem);
+    padding: clamp(1rem, 5vw, 1.5rem);
+  }
+
+  .layered .mobileCarousel .quoteMark svg {
+    width: clamp(2.5rem, 11vw, 2.875rem);
+    height: auto;
+  }
+
+  .layered .mobileCarousel .quote {
+    font-size: clamp(0.95rem, 4vw, 1.05rem);
+    line-height: 1.55;
+  }
+
+  .layered .mobileCarousel .author img {
+    flex: none;
+  }
 }
 
 @media (min-width: 768px) and (max-width: 1279px) {
@@ -26,6 +104,8 @@
   }
 
   .section.layered {
+    position: relative;
+    isolation: isolate;
     padding-block: clamp(3rem, 6vw, 5rem);
   }
 
@@ -41,6 +121,11 @@
     width: 100%;
     max-width: 760px;
     margin: 0 auto 2.5rem;
+  }
+
+  .layered .title {
+    line-height: 1.16;
+    text-wrap: balance;
   }
 
   .layered .cards {

@@ -231,7 +231,7 @@ const Testimonials = ({
         </motion.div>
 
         {activeItem && (
-          <div className="mx-auto max-w-xl md:hidden">
+          <div className={`mx-auto w-full max-w-xl md:hidden ${styles.mobileCarousel}`}>
             <div aria-live="polite">
               <TestimonialCard
                 item={activeItem}
@@ -241,7 +241,7 @@ const Testimonials = ({
               />
             </div>
             {count > 1 && (
-              <div className="mt-4 flex items-center justify-center gap-4">
+              <div className={`mt-4 flex items-center justify-center gap-4 ${styles.controls}`}>
                 <button type="button" aria-label="Previous testimonial"
                   onClick={() => setActiveIndex((current) => (current - 1 + count) % count)}
                   className="grid size-11 place-items-center rounded-full bg-white text-xl text-[#B24002] shadow-sm hover:bg-[#f6eee8]">
