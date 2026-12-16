@@ -10,6 +10,11 @@ export const defaultOgImage = "/image 67.png";
 
 export const siteName = "NexiFire Publishing";
 
+const siteTitleSuffixPattern = new RegExp(
+  `(?:\\s*\\|\\s*${siteName})+\\s*$`,
+  "i",
+);
+
 export const defaultDescription =
   "NexiFire is a self-publishing company in the USA offering book publishing services for authors and first-time writers, from editing and design to publishing and distribution.";
 
@@ -28,8 +33,11 @@ export function createPageMetadata({
   image = defaultOgImage,
   noIndex = false,
 }: PageMetadataOptions): Metadata {
+  // The root layout appends this suffix with its title template.
+  const pageTitle = title.replace(siteTitleSuffixPattern, "").trim();
+
   return {
-    title,
+    title: pageTitle,
     description,
     alternates: {
       canonical: path,

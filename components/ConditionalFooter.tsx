@@ -3,20 +3,13 @@
 import { usePathname } from "next/navigation";
 
 import Footer from "./Footer";
-
-// const routesWithPageFooter = new Set([
-//   "/publishing-services/book-marketing",
-//   "/publishing-services/book-cover-design",
-// ]);
+import { getFooterDataForRoute } from "@/data/footer";
 
 const ConditionalFooter = () => {
   const pathname = usePathname().replace(/\/$/, "") || "/";
+  const footerData = getFooterDataForRoute(pathname);
 
-  // if (routesWithPageFooter.has(pathname)) {
-  //   return null;
-  // }
-
-  return <Footer />;
+  return <Footer {...footerData} />;
 };
 
 export default ConditionalFooter;
