@@ -66,14 +66,24 @@ export function createPageMetadata({
 }
 
 export const serviceSeo = {
-  "book-marketing": {
-    title: "Best Book Marketing Services for Self-Published Authors ",
+  "book-editing": {
+    title: "Book Editing Services USA | NexiFire Publishing",
     description:
-      "Professional book marketing services for self-published authors designed to increase visibility, reach more readers, and help sell more books through strategic promotion.",
+      "Refine your manuscript with NexiFire’s professional book editing services, including developmental editing, copy editing, and proofreading for U.S. authors.",
+  },
+  "audio-book": {
+    title: "Audiobook Production Services USA | NexiFire Publishing",
+    description:
+      "Turn your book into an audiobook with NexiFire Publishing. Get professional narration, audio editing, mastering, and distribution support across the USA.",
+  },
+  "book-marketing": {
+    title: "Book Promotion Services for Authors | NexiFire Publishing",
+    description:
+      "NexiFire is a book marketing company offering Amazon ads, social media, publicity and book launch support for authors in the USA.",
   },
   "book-cover-design": {
-    title: "Book Cover Design Services | NexiFire Publishing",
+    title: "Book Cover Design Services in USA | NexiFire Publishing",
     description:
-      "Professional Book cover design services for authors. Get a custom book cover designed to match your genre, brand, and publishing goals.",
+      "Professional book cover design services for authors in the USA. Get custom ebook, paperback, hardcover, and KDP-ready covers from NexiFire Publishing.",
   },
 } as const;

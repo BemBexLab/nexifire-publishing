@@ -1,0 +1,230 @@
+.section {
+  background: #fdf7f4 url("/Frame 2147225735.webp") center / cover;
+}
+
+.card {
+  min-width: 0;
+}
+
+.quoteMark {
+  display: flex;
+  align-items: flex-start;
+}
+
+.quote {
+  min-width: 0;
+}
+
+.author {
+  min-width: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  .layered .frame {
+    display: block;
+    min-height: 0;
+  }
+
+  .section.layered {
+    padding-block: clamp(3rem, 6vw, 5rem);
+  }
+
+  .layered::before {
+    position: absolute;
+    z-index: -1;
+    inset: 8rem 0 3rem;
+    background: #fdf7f4 url("/Frame 2147225735.webp") center / cover no-repeat;
+    content: "";
+  }
+
+  .layered .intro {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto 2.5rem;
+  }
+
+  .layered .cards {
+    position: relative;
+    top: auto;
+    right: auto;
+    display: grid;
+    width: min(100%, 760px);
+    height: auto;
+    margin-inline: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    transform: none;
+  }
+
+  .layered .cards .card {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: 100%;
+    min-height: 300px;
+    padding: 1.5rem;
+    border-radius: 1.25rem;
+    gap: 1rem;
+    box-shadow: 0 18px 32px rgb(44 22 11 / 11%);
+  }
+
+  .layered .cards .card:nth-child(3) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 1rem) / 2);
+    min-height: 280px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section.layered {
+    position: relative;
+    isolation: isolate;
+    padding-block: 0;
+    background: #fff;
+  }
+
+  .layered::before {
+    position: absolute;
+    z-index: -1;
+    inset: 18.7% 0 15.3%;
+    background: #fdf7f4 url("/Frame 2147225735.webp") center / cover no-repeat;
+    content: "";
+  }
+
+  .layered .frame {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: min(100%, 1464px);
+    max-width: 1464px;
+    min-height: 44.5rem;
+  }
+
+  .layered .intro {
+    z-index: 5;
+    width: 45%;
+    max-width: 660px;
+    margin: 0;
+  }
+
+  .layered .badge {
+    margin-bottom: 0.8rem;
+    background: linear-gradient(90deg, rgb(178 64 2 / 13%), transparent);
+  }
+
+  .layered .title {
+    max-width: 100%;
+    font-size: clamp(2rem, 2.1vw, 2.55rem) !important;
+    line-height: 1.18;
+    word-spacing: normal;
+    text-wrap: pretty;
+  }
+
+  .layered .cards {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    z-index: 1;
+    display: block;
+    width: min(760px, 52%);
+    height: clamp(560px, 33vw, 630px);
+    transform: translateY(-50%);
+  }
+
+  .layered .cards .card {
+    position: absolute;
+    display: grid;
+    width: 47.4%;
+    height: clamp(300px, 18.3vw, 347px);
+    box-sizing: border-box;
+    grid-template-rows: 3rem minmax(0, 1fr) auto;
+    gap: 1rem;
+    padding: clamp(1.4rem, 1.9vw, 2.2rem);
+    overflow: hidden;
+    border-radius: 1.25rem;
+    box-shadow: 0 20px 34px rgb(52 33 22 / 12%);
+  }
+
+  .layered .cards .card:nth-child(1) {
+    top: 10%;
+    right: 0;
+    z-index: 3;
+    background: #f7f2ef;
+  }
+
+  .layered .cards .card:nth-child(2) {
+    bottom: 0;
+    left: 30%;
+    z-index: 2;
+    margin: 0;
+    background: #f7f2ef;
+  }
+
+  .layered .cards .card:nth-child(3) {
+    top: 0;
+    left: 0;
+    z-index: 1;
+    grid-column: auto;
+    justify-self: auto;
+    width: 47.4%;
+    margin: 0;
+    background: linear-gradient(155deg, #c94c00 0%, #ad3c00 100%);
+  }
+
+  .layered .cards .quoteMark svg {
+    width: 3rem;
+    height: 2.55rem;
+  }
+
+  .layered .cards .quote {
+    min-height: 0;
+    margin: 0;
+    padding-right: 0.35rem;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: #d99a79 transparent;
+    scrollbar-width: thin;
+    font-size: clamp(0.9rem, 0.92vw, 1.05rem);
+    line-height: 1.42;
+    text-align: left;
+    word-spacing: normal;
+  }
+
+  .layered .cards .quote::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .layered .cards .quote::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .layered .cards .quote::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: #d99a79;
+  }
+
+  .layered .cards .quote:focus-visible {
+    outline: 2px solid #e3a07d;
+    outline-offset: -2px;
+  }
+
+  .layered .cards .author {
+    gap: 0.65rem;
+  }
+
+  .layered .cards .author img {
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: none;
+  }
+
+  .layered .cards .author > div > div:first-child {
+    font-size: 1rem;
+  }
+
+  .layered .cards .author > div > div:nth-child(2) {
+    font-size: 0.7rem;
+  }
+}

@@ -271,10 +271,10 @@ const PageHero = ({
     <section className="w-full bg-white">
       <div className="relative max-w-full">
         <motion.div
-          className={`shape-section relative flex flex-col items-center overflow-hidden px-4 text-black sm:px-8 md:px-10 lg:min-h-[550px] lg:px-14 lg:pb-40 lg:pt-45 ${
+          className={`relative flex flex-col items-center overflow-hidden px-4 text-black sm:px-8 md:px-10 lg:min-h-[550px] lg:px-14 lg:pb-12 lg:pt-45 ${
             isCompactHero
-              ? "min-h-[300px] pb-20 pt-20 sm:min-h-[380px] sm:pb-24 sm:pt-24 md:min-h-[420px] md:pb-28"
-              : "min-h-[520px] pb-20 pt-24 sm:min-h-[600px] sm:pb-32 sm:pt-28 md:pb-36"
+              ? "min-h-[260px] pb-8 pt-20 sm:min-h-[310px] sm:pt-24 md:min-h-[350px]"
+              : "min-h-[460px] pb-10 pt-24 sm:min-h-[530px] sm:pt-28"
           }`}
           variants={heroContainerVariants}
           initial="hidden"
@@ -370,12 +370,12 @@ const PageHero = ({
         </motion.div>
 
         <motion.div
-          className="absolute bottom-0 left-1/2 z-50 flex w-screen -translate-x-1/2 justify-center overflow-hidden"
+          className="relative flex w-full justify-center overflow-hidden border-b border-[#f2ece8]"
           variants={logoBarVariants}
           initial="hidden"
           animate="visible"
         >
-          <div className="logo-slider-cut relative h-[58px] w-screen overflow-hidden bg-white sm:h-[70px] md:h-[84px] lg:h-[98px]">
+          <div className="relative h-[58px] w-full overflow-hidden bg-white sm:h-[70px] md:h-[84px] lg:h-[98px]">
             <div className="logo-track flex h-full w-max items-center">
               {[0, 1].map((groupIndex) => (
                 <div
@@ -408,45 +408,6 @@ const PageHero = ({
       </div>
 
       <style jsx>{`
-        .shape-section {
-          clip-path: polygon(
-            0 0,
-            100% 0,
-            100% 100%,
-            86% 100%,
-            78% 86%,
-            22% 86%,
-            14% 100%,
-            0 100%
-          );
-        }
-
-        .logo-slider-cut {
-          border: 0;
-          clip-path: polygon(
-            0 100%,
-            0 100%,
-            14% 100%,
-            22% 0,
-            78% 0,
-            86% 100%,
-            100% 100%,
-            100% 100%
-          );
-        }
-
-        .logo-slider-cut::after {
-          position: absolute;
-          right: 0;
-          bottom: -1px;
-          left: 0;
-          z-index: 20;
-          height: 4px;
-          background: #ffffff;
-          content: "";
-          pointer-events: none;
-        }
-
         .logo-track {
           animation: aboutLogoMarquee 78s linear infinite;
         }
@@ -470,89 +431,6 @@ const PageHero = ({
           }
         }
 
-        @media (max-width: 1024px) {
-          .shape-section {
-            clip-path: polygon(
-              0 0,
-              100% 0,
-              100% 100%,
-              88% 100%,
-              79% 88%,
-              21% 88%,
-              12% 100%,
-              0 100%
-            );
-          }
-
-          .logo-slider-cut {
-            clip-path: polygon(
-              0 100%,
-              0 100%,
-              12% 100%,
-              21% 0,
-              79% 0,
-              88% 100%,
-              100% 100%,
-              100% 100%
-            );
-          }
-        }
-
-        @media (max-width: 768px) {
-          .shape-section {
-            clip-path: polygon(
-              0 0,
-              100% 0,
-              100% 100%,
-              90% 100%,
-              80% 90%,
-              20% 90%,
-              10% 100%,
-              0 100%
-            );
-          }
-
-          .logo-slider-cut {
-            clip-path: polygon(
-              0 100%,
-              0 100%,
-              10% 100%,
-              20% 0,
-              80% 0,
-              90% 100%,
-              100% 100%,
-              100% 100%
-            );
-          }
-        }
-
-        @media (max-width: 640px) {
-          .shape-section {
-            clip-path: polygon(
-              0 0,
-              100% 0,
-              100% 100%,
-              92% 100%,
-              81% 92%,
-              19% 92%,
-              8% 100%,
-              0 100%
-            );
-          }
-
-          .logo-slider-cut {
-            clip-path: polygon(
-              0 100%,
-              0 100%,
-              8% 100%,
-              19% 0,
-              81% 0,
-              92% 100%,
-              100% 100%,
-              100% 100%
-            );
-          }
-        }
       `}</style>
     </section>
   );

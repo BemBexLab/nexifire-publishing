@@ -109,25 +109,27 @@ const FAQs = ({
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section className="bg-white px-4 pb-10 sm:px-6 sm:pb-16 md:px-10 lg:px-16 lg:pb-20">
+    <section className="bg-white px-4 py-10 sm:px-6 sm:py-16 md:px-10 lg:px-16 lg:py-20">
       <motion.div
         className="mx-auto w-full max-w-[1440px]"
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.16 }}
+        viewport={{ once: true, amount: "some" }}
       >
         <motion.div className="mb-8 lg:mb-7" variants={introVariants}>
-          <motion.div
-            variants={itemRevealVariants}
-            className="mb-3 flex w-fit items-center justify-center rounded-[8px] px-4 py-2 text-center text-sm text-black sm:px-5 sm:text-base"
-            style={{
-              background:
-                "linear-gradient(90deg, rgba(178, 64, 2, 0.13) 0%, rgba(178, 64, 2, 0.00) 79.96%)",
-            }}
-          >
-            <TextFluxUnveil text={badgeText} />
-          </motion.div>
+          {badgeText ? (
+            <motion.div
+              variants={itemRevealVariants}
+              className="mb-3 flex w-fit items-center justify-center rounded-[8px] px-4 py-2 text-center text-sm text-black sm:px-5 sm:text-base"
+              style={{
+                background:
+                  "linear-gradient(90deg, rgba(178, 64, 2, 0.13) 0%, rgba(178, 64, 2, 0.00) 79.96%)",
+              }}
+            >
+              <TextFluxUnveil text={badgeText} />
+            </motion.div>
+          ) : null}
 
           <motion.h2
             variants={itemRevealVariants}
@@ -150,7 +152,7 @@ const FAQs = ({
 
               return (
                 <motion.article
-                  key={faq.question}
+                  key={`${index}-${faq.question}`}
                   variants={faqCardVariants}
                   whileHover={{
                     y: -2,
@@ -268,7 +270,7 @@ const FAQs = ({
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.45 }}
               transition={{ duration: 0.6, ease: sectionEase, delay: 0.14 }}
-              className="mx-auto mt-4 max-w-[280px] text-base leading-[1.7] text-[#777777] sm:max-w-[240px] sm:text-sm lg:h-[120px] lg:overflow-y-auto lg:pr-2 lg:[scrollbar-width:thin] lg:[scrollbar-color:rgba(178,64,2,0.45)_transparent] lg:[&::-webkit-scrollbar]:w-1 lg:[&::-webkit-scrollbar-track]:bg-transparent lg:[&::-webkit-scrollbar-thumb]:rounded-full lg:[&::-webkit-scrollbar-thumb]:bg-[rgba(178,64,2,0.45)]"
+              className="mx-auto mt-4 max-w-[280px] text-base leading-[1.7] text-[#777777] sm:text-sm"
             >
               {sidebarDescription}
             </motion.div>

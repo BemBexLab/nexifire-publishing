@@ -2,7 +2,6 @@ import GetInTouchContactV2 from "@/components/GetInTouchContactV2";
 import PageHero from "@/components/PageHero";
 import { PageStructuredData } from "@/components/StructuredData";
 import { createPageMetadata } from "@/lib/seo";
-import React from "react";
 
 export const metadata = createPageMetadata({
   title: "Contact NexiFire Publishing | Author Support",
@@ -11,23 +10,30 @@ export const metadata = createPageMetadata({
   path: "/contact",
 });
 
-const page = () => {
+export default function ContactPage() {
   return (
     <section className="overflow-hidden">
       <PageStructuredData path="/contact" />
       <PageHero
-        eyebrow="Contact us"
-        title={`Let's Talk About Your Book`}
+        eyebrow="Contact Us"
+        title="EVERY GREAT BOOK STARTS WITH A CONVERSATION"
         description={
-          <div className="">
-            <p className="font-semibold">Whether you have a finished manuscript, a half-written draft, or just an idea you haven't figured out how to start, we're here to help you take the next step.</p>
-            <p className="">At NexiFire Publishing, we work with authors across the entire USA, from that very first conversation all the way through to a published, distributed book. There's no wrong stage to reach out; tell us where you are, and we'll tell you honestly what happens next.</p>
+          <div className="space-y-3">
+            <p>
+              Have a story you've always wanted to tell? A manuscript ready for publication? Or a published book that deserves greater visibility?
+            </p>
+            <p>
+              At NexiFire Publishing, our team is here to help you explore your options, understand the book publishing process, and take the next step with confidence. Wherever you are in your author journey, we'd love to hear from you.
+            </p>
           </div>
         }
       />
-      <GetInTouchContactV2 />
+      <GetInTouchContactV2
+        badgeText="Get in Touch"
+        title="LET'S TALK ABOUT YOUR BOOK AND WHAT COMES NEXT"
+        description="You don't need everything figured out before contacting us. Whether you need editing, cover design, publishing, audiobook production, or marketing support, our specialists can guide you. Share your project, goals, and needs, and we'll recommend the right services for your book."
+        socialMediaTitle="Connect With NexiFire Publishing"
+      />
     </section>
   );
-};
-
-export default page;
+}

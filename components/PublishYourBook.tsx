@@ -147,12 +147,12 @@ const PublishYourBook = ({
                 {title}
               </motion.h3>
 
-              <motion.p
+              <motion.div
                 variants={itemVariants}
                 className="mt-4 max-w-full text-sm leading-[1.55] text-white sm:mt-5 sm:text-base md:text-lg"
               >
                 {description}
-              </motion.p>
+              </motion.div>
 
               <motion.a
                 variants={itemVariants}

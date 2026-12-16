@@ -8,9 +8,7 @@ import Portfolio from "@/components/Portfolio";
 import PublishYourBook from "@/components/PublishYourBook";
 import Testimonials from "@/components/Testimonials";
 import WhoWeServe from "@/components/WhoWeServe";
-import { defaultWhoWeServeData } from "@/data/whoWeServe";
 import { createPageMetadata } from "@/lib/seo";
-import React from "react";
 
 export const metadata = createPageMetadata({
   title: "Self Publishing Company USA | Who We Are",
@@ -19,14 +17,14 @@ export const metadata = createPageMetadata({
   path: "/who-we-are",
 });
 
-const page = () => {
+export default function WhoWeArePage() {
   return (
     <section className="overflow-hidden bg-white">
       <PageStructuredData path="/who-we-are" />
       <PageHero
         eyebrow="Who We Are"
-        title={`We Help Authors Become Published Authors`}
-        description="NexiFire Publishing is a full-service self-publishing company in the USA, built to help authors turn a manuscript into a real, professionally published book, without giving up their rights or royalties along the way."
+        title="WE BELIEVE EVERY AUTHOR DESERVES A CHANCE TO BE READ"
+        description="NexiFire Publishing is a full-service USA self-publishing company helping aspiring and established authors create professionally published books through expert guidance, creative support, and comprehensive services while keeping their stories, rights, and creative decisions firmly in their hands."
         buttonLabel="Start Your Publishing Journey"
       />
       <OurStory />
@@ -35,8 +33,17 @@ const page = () => {
       <div className="h-10" />
       <PublishYourBook
         eyebrow=""
-        title="Ready to Publish Your Book?"
-        description="Tell us where you are in your journey and where you want to go. We'll design the right plan, assign the right specialists, and help you move forward with confidence."
+        title="YOUR PUBLISHING JOURNEY STARTS WITH A CONVERSATION"
+        description={
+          <div className="space-y-3">
+            <p>
+              Whether you're developing an idea, completing your manuscript, or preparing for your next release, NexiFire Publishing can help you identify the right publishing path.
+            </p>
+            <p>
+              Tell us about your story. We'll help you understand your options and take the next step.
+            </p>
+          </div>
+        }
         buttonLabel="Publish Your Book"
         buttonHref="/contact"
         backgroundImageSrc="/Frame 2147225865.webp"
@@ -49,37 +56,32 @@ const page = () => {
           title: "Who We Serve",
           description:
             "We proudly work with authors across a wide range of genres and backgrounds, including:",
-          stats: [
-            { value: "4+", label: "Years of Publishing Experience", highlighted: true },
-            { value: "45+", label: "Editors, Designers & Ghostwriters" },
-            { value: "1,200+", label: "Authors Served" },
-            { value: "500+", label: "Books Published", highlighted: true },
-          ],
           genres: [
             "Fiction & Novels",
-            "Non-Fiction",
+            "Nonfiction",
             "Business & Leadership",
             "Self-Help & Personal Development",
-            "Memoirs & Biography",
+            "Memoirs & Autobiographies",
             "Children's Books",
-            "Poetry",
+            "Poetry & Creative Writing",
             "Educational Books",
-            "Inspirational & Faith-Based Titles",
+            "Christian & Inspirational Literature",
           ],
-          footnote: ""
+          footnote: "",
         }}
       />
       <Testimonials
         badgeText="Author Stories"
-        title="What Authors Are Saying"
+        title="MEANINGFUL RELATIONSHIPS. MEMORABLE PUBLISHING JOURNEYS."
         description=""
-        buttonLabel="View All Review"
+        buttonLabel="Read All Author Reviews"
         buttonHref="#"
         testimonials={[
           {
             quote:
-              "I'd been sitting on my memoir manuscript for three years, afraid of the publishing process. NexiFire made it feel completely manageable. My editor was thoughtful, the cover exceeded my expectations, and within ten weeks my book was live on Amazon. I couldn't recommend them more.",
-            name: "Sarah Phill",
+              "“What mattered most to me was finding a publishing team that would listen. NexiFire Publishing made me feel heard throughout the process. I never felt like my ideas were being overlooked, and I appreciated how collaborative the entire experience was.”",
+            name: "Margaret Collins",
+            role: "Memoir & Nonfiction Author",
             avatarSrc:
               "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80",
             featured: false,
@@ -87,8 +89,9 @@ const page = () => {
           },
           {
             quote:
-              "As a first-time children's book author, I was nervous about finding the right publishing company. NexiFire's team understood exactly what illustrations my story needed and handled everything beautifully. My daughter's face when she held the printed book said it all.",
-            name: "James Kelvin",
+              "“As a first-time author, I had plenty of questions and very little publishing experience. NexiFire Publishing guided me through every stage, answered my questions, and helped me feel much more confident about releasing my book.”",
+            name: "Benjamin Walker",
+            role: "Independent Fiction Author",
             avatarSrc:
               "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80",
             featured: false,
@@ -96,8 +99,9 @@ const page = () => {
           },
           {
             quote:
-              "My business book needed to look credible enough to stand up next to traditionally published titles. NexiFire delivered on every front — the editing was sharp, the design was contemporary, and my book was in stores within weeks of final approval.",
-            name: "Dr. Priya Gary",
+              "“I wanted to work with people who understood both the creative and professional aspects of publishing. NexiFire Publishing provided clear communication and kept me involved in important decisions, making the entire experience especially meaningful.”",
+            name: "Olivia Hartwell",
+            role: "Self-Help & Personal Development Author",
             avatarSrc:
               "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80",
             featured: true,
@@ -106,76 +110,78 @@ const page = () => {
         ]}
       />
       <FAQs
-        badgeText="FAQs"
+        badgeText=""
         title="Frequently Asked Questions"
+        description="GET TO KNOW NEXIFIRE PUBLISHING"
         items={[
           {
-            question:
-              "What is the best self-publishing company for first-time authors?",
+            question: "01. What is NexiFire Publishing?",
             answer:
-              "The best self-publishing company for a first-time author is one that manages the entire process end to end, editing, formatting, cover design, ISBN and copyright, distribution, and marketing, under one team, with transparent pricing and no royalty share. That's the model NexiFire was built around specifically.",
+              "NexiFire Publishing is a full-service self-publishing company that supports authors through manuscript development, professional editing, cover design, formatting, audiobook production, publishing, distribution, and marketing. Our approach allows authors to retain creative independence while receiving professional publishing assistance.",
           },
           {
             question:
-              "How do I publish a book in the United States with NexiFire?",
+              "02. Is NexiFire Publishing a traditional publisher or a self-publishing company?",
             answer:
-              "The process starts with a free, no-obligation consultation. We review your manuscript, talk through your goals and budget, and recommend the right package and team for your project, no pressure, no obligation to continue.",
+              "NexiFire operates through an assisted self-publishing model. Unlike traditional publishing arrangements that may involve manuscript selection and licensing agreements, our authors pay for selected professional services while retaining their agreed publishing rights and creative control.",
           },
           {
             question:
-              "What's the difference between self-publishing and going with a traditional publishing company?",
+              "03. What makes NexiFire different from other self-publishing companies?",
             answer:
-              "Traditional publishers take a percentage of royalties and control creative decisions in exchange for their name and distribution network. Self-publishing companies like NexiFire charge a flat production fee, leave 100% of royalties and rights with the author, and give the author full creative control, while still providing professional editing, design, and distribution.",
+              "Our approach combines personalized editorial support, professional design, publishing coordination, and marketing assistance under one team. We focus on clear service agreements, transparent communication, and preserving each author's creative vision.",
           },
           {
-            question: "Does NexiFire offer children's book publishing services?",
+            question: "04. Does NexiFire work with first-time authors?",
             answer:
-              "Yes. Our children's publishing team handles everything from manuscript editing to custom illustration, formatting for picture books and early readers, and printing, so your finished book actually works the way a children's book needs to.",
-          },
-          {
-            question:
-              "Can NexiFire produce an audiobook from my manuscript?",
-            answer:
-              "Yes. We offer full audiobook production, including narrator matching or author-narrated coaching, professional recording, editing, and mastering to Audible (ACX) and platform specifications.",
+              "Yes. We support first-time authors throughout the book publishing process, from developing their initial ideas to preparing their manuscripts for publication. Our team explains the available services and helps authors choose an appropriate publishing plan.",
           },
           {
             question:
-              "How much does it cost to self-publish a book in the United States?",
+              "05. Can NexiFire help me write a book if I haven't completed my manuscript?",
             answer:
-              "Cost depends on your manuscript's length, genre, and which services you need: editing, illustration, audiobook, translation, or marketing. NexiFire uses transparent, flat-rate pricing with no hidden fees, so reach out for a free quote based on your specific project.",
+              "Absolutely. Through our book ghostwriting services, we help authors develop ideas, organize their thoughts, create chapter outlines, and complete manuscripts while preserving their authentic voice.",
           },
           {
             question:
-              "Do I retain the rights to my book when publishing with NexiFire?",
+              "06. Does NexiFire Publishing offer complete book marketing support?",
             answer:
-              "Yes, completely. NexiFire never takes ownership, royalties, or rights to your work. You retain full copyright and 100% of your earnings across every platform your book is sold on, permanently.",
+              "Yes. Our book marketing services can include Amazon advertising, social media marketing, author website development, promotional content, publicity outreach, and book launch planning according to your selected marketing package.",
+          },
+          {
+            question: "07. How much does it cost to publish a book with NexiFire?",
+            answer:
+              "Publishing costs depend on manuscript length, genre, editorial requirements, book formats, and distribution goals. Our flexible publishing packages allow authors to choose the services they need through a personalized quotation.",
           },
           {
             question:
-              "Is there a self-publishing company near me, or do I have to work in person?",
+              "08. Will I retain my copyright and author royalties?",
             answer:
-              "NexiFire works with authors across the entire USA remotely, including dedicated support for authors in Miami, Florida, and other major markets. Every consultation, review, and revision happens over video call and email, so location is never a barrier.",
+              "Yes. NexiFire Publishing's assisted publishing model allows authors to retain their copyright and agreed ownership rights. We charge for selected professional services and do not take an additional percentage of the royalties payable to authors under our service model.",
           },
           {
             question:
-              "What makes NexiFire different from other self-publishing companies?",
+              "09. Where is NexiFire Publishing located?",
             answer:
-              "Most self-publishing companies specialize in one or two services and refer you elsewhere for the rest. NexiFire manages the entire journey ghostwriting, editing, design, production, distribution, and marketing, under one roof, with one team that knows your book from the first consultation through launch day.",
+              "NexiFire Publishing lists its business address at 1221 Brickell Avenue, Miami, Florida, and provides professional publishing assistance remotely to authors across the United States.",
+          },
+          {
+            question: "10. How do I get started with NexiFire Publishing?",
+            answer:
+              "You can begin by contacting our publishing specialists and sharing information about your manuscript, book idea, and publishing objectives. We'll discuss your available options and recommend services based on your requirements.",
           },
         ]}
-        sidebarTitle="Do You Have More Questions?"
-        sidebarDescription="Speak with the NexiFire team for clear answers, tailored guidance, and help choosing the right next step for your book."
-        sidebarButtonLabel="Contact Us"
+        sidebarTitle="LET'S GET TO KNOW YOUR STORY"
+        sidebarDescription="Have questions about who we are, how we work, or what we can do for your book? Our publishing specialists are here to help."
+        sidebarButtonLabel="Meet Your Publishing Team"
         sidebarButtonHref="/contact"
       />
       <GetInTouchContact
         backgroundClassName="bg-[#FDF7F4]"
         title="Ready to Publish Your Book?"
-        description="Tell us where you are and where you want to go. As a self-publishing company built for authors, NexiFire Publishing will design the right plan, bring in the right specialists, and help you move forward with confidence, whether this is your first book or your fifth."
+        description="Your next chapter begins with a conversation. Whether you have a completed manuscript, an unfinished draft, or an idea you’ve been waiting to share, NexiFire Publishing can help you identify the right path forward. Our publishing specialists will discuss your goals, explain your options, and recommend a personalized publishing plan based on your needs."
         buttonLable="Publish Your Book"
       />
     </section>
   );
-};
-
-export default page;
+}

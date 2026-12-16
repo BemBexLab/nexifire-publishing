@@ -17,9 +17,9 @@ import { createPageMetadata } from "@/lib/seo";
 import React from "react";
 
 export const metadata = createPageMetadata({
-  title: "Book Publishing Service for Authors | NexiFire Publishing",
+  title: "Book Publishing Services in USA | NexiFire Publishing",
   description:
-    "Professional Book publishing service for authors, including formatting and Amazon publishing support. Get your book prepared, published, and ready for readers.",
+    "Professional book publishing services for U.S. authors. Get expert editing, cover design, formatting, global distribution, and full ownership of your book.",
   path: "/publishing-services/book-publishing",
 });
 
@@ -29,32 +29,32 @@ const page = () => {
       <PageStructuredData path="/publishing-services/book-publishing" />
       <PageHero
         eyebrow="Nexfire Publishing"
-        title={`Book Publishing Services for Authors in the USA`}
+        title={`Professional Book Publishing Services for Authors in the USA`}
         description={
           <>
             <span className="font-bold text-black">
-              Everything Your Book Needs, Handled by One Team
+              Your Story. Your Vision. Your Book, Published Professionally.
             </span>{" "}
-            <br /> NexiFire Publishing is a full-service book publishing company for authors in the USA one team for the whole thing. If you're trying to figure out how to publish a book on Amazon, need a book publishing service that actually includes formatting and an ISBN, or want to publish on Kindle and Apple Books at the same time, this is what we do, start to finish.
+            <br /> At NexiFire Publishing, we help aspiring and established authors turn their manuscripts into professionally published books while retaining creative control. <br /> Our full-service book publishing solutions include manuscript editing, cover design, book formatting, Amazon publishing, and global distribution. Whether it’s your first novel or your next book, we guide you every step of the way. <br /> You write the story. We bring it to the world.
           </>
         }
         buttonLabel="Get a Free Publishing Consultation"
       />
       <Introduction
         eyebrow="What's Included"
-        title="What's Actually Included"
+        title="Complete Book Publishing Services, From Manuscript to Marketplace"
         description={
           <>
             <p className="my-5 text-base font-light leading-[1.45] text-[#444444] sm:text-lg">
-              We're not a formatting shop that hands you a file and wishes you luck. As a book publishing service for authors, fiction, nonfiction, first-time or fifth-time, here's what's on the table.
+              Publishing a book should be an exciting milestone, not an overwhelming process. At NexiFire Publishing, our book publishing services bring together everything authors need to transform their manuscripts into professionally published books.
             </p>
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Writing side: book writing and ghostwriting, developmental editing and proofreading, interior formatting for print and ebook, and professional manuscript-to-book conversion in EPUB3 and Kindle-ready formats such as KPF and DOCX. Plus copyright registration, ISBN assignment, and cover design for hardcover, paperback, and digital editions.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Writing, Editing & Design: From professional ghostwriting and developmental editing to proofreading, custom cover design, book formatting, and eBook conversion, we prepare your manuscript for digital and print publication. Our team also assists with ISBN assignment, barcode generation, and copyright registration based on your publishing requirements.</p>
 
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Publishing side: Amazon KDP setup, distribution to Apple Books, Kobo, Google Play, Barnes & Noble Nook, and library networks, plus print-on-demand for hardcover and paperback. We list your title across multiple storefronts through our global distribution network.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Publishing & Distribution: Our full-service book publishing solutions help authors reach readers through Amazon KDP, Apple Books, Kobo, Google Play Books, Barnes & Noble, and eligible library networks. With print-on-demand and global distribution, your book can be made available in eBook, paperback, and hardcover formats across multiple markets.</p>
             
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">And after launch: metadata and SEO optimization, A+ content, social media marketing, reels and short-form video, and an author website if you want one.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Marketing & Author Growth: Beyond publication, our book publishing and marketing solutions can include metadata optimization, Amazon A+ Content, social media marketing, promotional videos, and author website development to strengthen your book's discoverability.</p>
             
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">One team, whole job, not one piece of it.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">From your first draft to your published book, one dedicated team supports your journey while respecting your creative vision and ownership.</p>
           </>
         }
         imageSrc="/0eee94f7-4643-4e46-8b95-cc9232497a79 1.webp"
@@ -62,62 +62,149 @@ const page = () => {
       <div className="bg-[#fffaf6] py-10 sm:py-16 md:py-20 lg:py-24">
         <OurProcess
           badgeText="How It Works"
-          title="Publish Your Book in 4 Clear Steps"
-          description="Publishing a book in the United States doesn't need to be complicated."
+          title="Publish Your Book in Four Simple Steps"
+          description="We’ve designed our publishing process to make every stage clear, manageable, and collaborative."
           steps={[
             {
               number: "01",
-              title: "Free consultation",
+              title: "Free Publishing Consultation",
               description:
-                "A real person reviews your manuscript and recommends the right package.",
+                "Share your manuscript, book idea, and publishing goals. Our team reviews your requirements and recommends a plan that suits your vision and budget.",
             },
             {
               number: "02",
-              title: "Writing, editing, and design",
+              title: "Editing, Writing & Cover Design",
               description:
-                "Ghostwriting, editing, proofreading, and cover design, done right.",
+                "We refine your manuscript through professional editing, proofreading, and creative cover design while preserving your unique authorial voice.",
             },
             {
               number: "03",
-              title: "Formatting and printing",
+              title: "Book Formatting & Print Preparation",
               description:
-                "Formatted for print and ebook, tested on real devices before launch.",
+                "Your manuscript is formatted for eBook, paperback, and hardcover editions, with quality checks before publication.",
             },
             {
               number: "04",
-              title: "Launch and distribution",
+              title: "Publication & Global Distribution",
               description:
-                "ISBN, global listing, A+ content, and a real marketing push.",
+                "We assist with ISBN requirements, platform setup, book listings, and distribution to your selected online retailers.",
             },
           ]}
         />
       </div>
 
-      <PricingPackages />
+      <PricingPackages
+        title="Flexible Book Publishing Packages for Every Author"
+        description="Every book has its own story, and every author has different publishing needs. At NexiFire Publishing, we offer affordable book publishing services tailored to different manuscripts, genres, creative goals, and budgets. \n Whether you need help publishing a completed manuscript or professional support from the writing stage onward, our flexible publishing packages are designed to bring your vision to life. \n Get a personalized quote to find the package that best fits your needs."
+        packages={[
+          {
+            name: "SILVER",
+            description:
+              "Ideal for authors who have finished writing their book and need the right professional support to polish, prepare, and publish it across leading book platforms.",
+            included: [
+              [
+                "Author profile setup on major publishing platforms",
+                "Book outline creation or revision",
+                "Manuscript review and editorial feedback",
+                "Professional line editing and proofreading",
+                "Interior formatting and layout design",
+                "Custom book cover design",
+                "Publish on 40+ platforms (Amazon, B&N, Apple Books, Kobo, etc.)",
+              ],
+              [
+                "Print-on-demand integration",
+                "Professional author biography",
+                "Book marketing consultation",
+                "Access to the NexiFire Publishing author portal",
+                "100% author copyright ownership",
+                "ISBN assignment and barcode generation",
+                "eBook, paperback, and hardcover preparation",
+              ],
+            ],
+          },
+          {
+            name: "GOLD",
+            description:
+              "For authors looking for a more guided and comprehensive publishing experience. Gold offers added editorial, design, and publishing support, helping you refine your manuscript and bring your finished book to market in both digital and print formats.",
+            included: [
+              [
+                "Amazon Author Central setup",
+                "Book outline development or revision",
+                "Comprehensive manuscript review",
+                "Line-by-line editing and proofreading",
+                "Professional interior formatting",
+                "Custom book cover design",
+                "Amazon Kindle and print publishing",
+              ],
+              [
+                "Global print-on-demand setup",
+                "Author biography writing",
+                "Personalized marketing consultation",
+                "Access to the NexiFire Publishing author portal",
+                "100% ownership and copyright rights",
+                "ISBN assignment and barcode generation",
+                "eBook, paperback, and hardcover preparation",
+              ],
+            ],
+          },
+          {
+            name: "PLATINUM",
+            description:
+              "For authors with a book idea, personal story, or unfinished manuscript who need help bringing it to life. Platinum takes you from your initial idea to a finished, published book, with professional ghostwriting, editing, design, and publishing support while keeping your voice and vision at the heart of the story.",
+            included: [
+              [
+                "One-on-one author interviews and story development",
+                "Customized book outline creation",
+                "Manuscript review",
+                "Complete professional ghostwriting in your voice",
+                "Unlimited revisions during the writing phase",
+                "Professional line editing and proofreading",
+                "Interior formatting and layout design",
+                "Custom book cover design",
+              ],
+              [
+                "Amazon Kindle and print publishing",
+                "Print-on-demand setup",
+                "Professional author biography",
+                "Marketing consultation sessions",
+                "Access to the NexiFire Publishing author portal",
+                "100% ownership and copyright rights",
+                "ISBN assignment and barcode generation",
+                "eBook, paperback, and hardcover preparation",
+              ],
+            ],
+          },
+        ]}
+      />
       <WhyChoose
         badgeText="The NexiFire Difference"
-        title="Why U.S. Authors Choose NexiFire to Publish Their Book"
-        description=""
+        title="Why U.S. Authors Choose NexiFire Publishing"
+        description="Choosing between different book publishing companies can be overwhelming, especially when you're publishing for the first time. At NexiFire Publishing, we make that decision easier by focusing on professional quality, transparent communication, and author independence."
         reasons={[
           {
-            title: "You Keep 100% of Your Royalties",
-            description: "",
+            title: "100% Author Ownership & Royalties",
+            description:
+              "Your book, your rights, your earnings. Keep your copyright and all royalties paid by your chosen publishing platforms.",
           },
           {
-            title: "Affordable Publishing Without Compromising Quality",
-            description: "",
+            title: "Affordable Publishing, Professional Standards",
+            description:
+              "Professional publishing made accessible. Get quality services, clear pricing, and a plan built around your goals.",
           },
           {
-            title: "One Team, Every Major Platform",
-            description: "",
+            title: "One Dedicated Publishing Team",
+            description:
+              "One team, every step of the way. Writers, editors, and designers work together to bring your vision to life.",
           },
           {
-            title: "Files Tested Across Popular Devices",
-            description: "",
+            title: "Quality Checks Before Publication",
+            description:
+              "Every detail matters. We check your book’s formatting, layout, and file compatibility before it goes to publication.",
           },
           {
-            title: "U.S. Market Knowledge, Global Reach",
-            description: "",
+            title: "U.S. Market Knowledge, Global Opportunities",
+            description:
+              "Take your book beyond borders. Reach readers worldwide through leading online retailers and distribution channels.",
           },
         ]}
       />
@@ -126,31 +213,68 @@ const page = () => {
         backgroundAlt="A girl reading a book"
         backgroundImageSrc="/Frame 2147225866.webp"
         buttonLabel="Start Your Book Journey"
-        description="Send us your manuscript details, length, genre, timeline, which platforms you're thinking about, and we'll have a plan back to you within 24 hours. Free, no pressure."
-        title="Ready to Publish?"
+        description={
+          <>
+            <span className="block">
+              Whether your manuscript is complete or just an idea, we're here to help take the next step. Share your book details and publishing goals, and receive a personalized recommendation within 24 hours.
+            </span>
+            <span className="mt-2 block">
+              No pressure. Just professional guidance for your next step.
+            </span>
+          </>
+        }
+        title="Your Story Deserves to Be Read"
       />
       <ImageDesc
-        title="Why Authors Actually Choose Us"
+        badgeText="Why Authors Actually Choose Us"
+        title="A Professional Publishing Company That Puts Authors First"
         paragraphs={[
-          "Most self-publishing services stop at formatting. You get a clean EPUB file, and then you're on your own for everything else, figuring out Amazon KDP, writing your own metadata, hoping people find the book.",
-          "We built NexiFire Publishing because that gap is where most first-time authors get stuck. As a book publishing company for first-time authors, and for authors on their fifth book who are just tired of managing five vendors, we cover the whole thing: writing through marketing, not writing through formatting.",
-          "You keep 100% of your royalties. We don't take a cut of your sales, ever. Files get tested on real devices, not just validated by software. And pricing is flat and upfront, no surprise invoices halfway through. It's honestly one of the more straightforward book publishing services in the USA if you've shopped around and gotten tired of vague quotes.",
+          "Publishing your book should be an exciting milestone, not a complicated series of technical decisions. As a professional publishing company, NexiFire Publishing helps authors navigate manuscript preparation, formatting requirements, publishing platforms, ISBN options, and global distribution with confidence.",
+          "Our team works closely with you to understand your manuscript, genre, audience, and publishing objectives before recommending the services you actually need.",
+          "Unlike many traditional book publishing companies, NexiFire Publishing follows an assisted self-publishing approach that allows authors to retain creative control, copyright ownership, and publishing independence while receiving professional support throughout the process.",
+          "For authors comparing affordable book publishing companies, we offer more than competitive pricing. Our approach focuses on editorial quality, transparent communication, flexible distribution options, and professional publishing standards.",
+          "Our goal is simple: to help you publish a book that reflects your vision and meets professional publishing standards.",
         ]}
         imageSrc="/Rectangle 23834 (3).webp"
         imageAlt="Publishing team"
       />
       <div className="h-20" />
       <div className="bg-[#FDF7F4]">
-        <WhoWeServe {...defaultWhoWeServeData} />
+        <WhoWeServe
+          {...defaultWhoWeServeData}
+          badgeText="Who We Serve"
+          title="Authors We Support"
+          description="At NexiFire Publishing, we proudly work with authors across a wide range of genres, including:"
+          genres={[
+            "Fiction",
+            "Non-Fiction",
+            "Business",
+            "Self-Help",
+            "Memoirs",
+            "Children's Books",
+            "Poetry",
+            "Educational Books",
+            "Inspirational Titles",
+            "Leadership & Personal Development",
+          ]}
+        />
       </div>
       <WhatsIncluded
         badgeText=""
         title="Where Your Book Ends Up"
-        description={<div className="space-y-3">
-          <p className="">Amazon Kindle. Apple Books. Kobo. Google Play. Barnes & Noble Nook. Scribd and library networks. Print-on-demand retailers for hardcover and paperback.</p>
-
-          <p className="">Want to publish a book on Kindle and Apple Books only, keep it simple? Fine. Want to self-publish your book on multiple platforms at once and not think about it again? Also fine; that's the book publishing service with global distribution most authors actually want once they realize how much easier it is than doing each platform separately.</p>
-        </div>}
+        description={
+          <div className="space-y-3">
+            <h3 className="font-semibold">
+              Get Your Book Into the Hands of Readers Worldwide
+            </h3>
+            <p>
+              Your book deserves to reach readers wherever they discover their next great read. NexiFire Publishing offers book distribution services across leading platforms, including Amazon Kindle, Apple Books, Kobo, Google Play Books, Barnes & Noble, and eligible library networks.
+            </p>
+            <p>
+              Whether you want to publish on selected platforms or expand your reach internationally, our team simplifies the process. With professional digital publishing, global distribution, and print-on-demand options for paperback and hardcover editions, we help make your book accessible to a wider audience while maintaining your creative control and ownership.
+            </p>
+          </div>
+        }
         // items={[
         //   { label: "Amazon Kindle (KDP)" },
         //   { label: "Apple Books" },
@@ -168,55 +292,58 @@ const page = () => {
         title="Frequently Asked Questions"
         items={[
           {
-            question: "How do I publish a book on Amazon?",
+            question: "1. How do I choose between book publishing companies?",
             answer:
-              "You'll need a properly formatted book file, a Kindle Direct Publishing account, and metadata that's actually optimized, not just filled in. We handle all three; this is basically what Amazon KDP publishing help for authors means in practice.",
+              "When comparing book publishing companies, consider editorial quality, publishing costs, copyright ownership, royalty arrangements, distribution options, and transparency. NexiFire Publishing brings these essential elements together through personalized publishing solutions, professional production services, and clear ownership terms, helping authors make informed decisions throughout their publishing journey.",
           },
           {
-            question:
-              "What does a book publishing service with formatting included and an ISBN actually mean?",
+            question: "2. What are the best book publishing companies for new authors?",
             answer:
-              "It means the file isn't just a raw conversion, and your book gets a properly registered ISBN as part of the process, not something you have to source separately. Chapter breaks, table of contents, image placement, device compatibility- all handled and tested on real e-readers, not just checked by a validator.",
+              "The best book publishing companies for new authors provide professional editorial assistance, transparent pricing, flexible distribution options, and personalized guidance. At NexiFire Publishing, we help first-time authors navigate every stage of publication, from manuscript preparation and cover design to distribution and book launch support.",
           },
           {
-            question:
-              "What does a book publishing service cost in the USA?",
+            question: "3. How do I publish my book on Amazon?",
             answer:
-              "Depends on manuscript length, whether you need writing or ghostwriting, and how many platforms you're going to. Flat pricing, no hidden fees, no ongoing cut of your royalties. Send us the details, and we'll quote it.",
+              "To publish a book on Amazon, you need a Kindle Direct Publishing (KDP) account, a properly formatted manuscript, a book cover, and accurate listing information. NexiFire Publishing assists with file preparation, account setup, metadata, categories, keywords, and book submission according to Amazon’s publishing requirements.",
           },
           {
-            question:
-              "Do I keep the rights to my book?",
+            question: "4. Do I need an ISBN and copyright registration for my book?",
             answer:
-              "Yes, entirely. We're a service provider, not a publisher in the traditional sense. Your copyright, your rights, your royalties, all yours.",
+              "ISBN requirements depend on the publishing platform and book format. Amazon KDP generally requires an ISBN for standard paperback and hardcover editions, but not Kindle eBooks. Copyright registration is a separate process. Our team helps authors understand their options and assists with ISBN assignment and copyright registration where included.",
           },
           {
-            question:
-              "Can I self-publish my book on multiple platforms at once?",
+            question: "5. Will I retain the copyright and royalties from my book?",
             answer:
-              "Yes, and honestly, most authors should. Amazon KDP, Apple Books, Kobo, and Google Play simultaneously is pretty standard now, rather than picking one and hoping; that's what real global book distribution looks like in practice.",
+              "Yes. With NexiFire Publishing’s assisted self-publishing model, you retain ownership of your manuscript and copyright. You also receive the royalties payable under your selected retailer’s terms without an additional royalty deduction from NexiFire Publishing. Retailer fees, printing costs, taxes, and applicable platform charges may still apply.",
           },
           {
-            question:
-              "Can I do print and ebook at the same time?",
+            question: "6. Can I publish an eBook, paperback, and hardcover at the same time?",
             answer:
-              "Yes, a lot of our authors launch a paperback or hardcover alongside the ebook. Same manuscript, handled together, so there's no gap between formats at launch.",
+              "Yes. Authors can prepare and publish multiple editions of the same book. Our team prepares separate digital and print files based on the technical requirements of each format and publishing platform.",
           },
           {
-            question:
-              "Do you work with nonfiction authors?",
+            question: "7. Can I publish my book on multiple platforms at once?",
             answer:
-              "Yes, this is a book publishing service for nonfiction just as much as fiction, including business books and memoirs. The metadata and category strategy differs depending on how your readers actually search, so we adjust for that.",
+              "Yes. NexiFire Publishing supports multi-platform distribution through Amazon, Apple Books, Kobo, Google Play Books, Barnes & Noble, and other eligible distribution channels. Available options depend on your publishing package, distribution eligibility, and any exclusivity agreements you choose.",
           },
           {
-            question:
-              "What's the best book publishing service for a first-time author?",
+            question: "8. Are there affordable publishing options for first-time authors?",
             answer:
-              "Honestly, look for one that does more than formatting: writing support if you need it, real editing, a cover that doesn't scream self-published, ISBN and copyright handled properly, and distribution across every major platform at once. That combination is what separates a decent book publishing company for first-time authors from a service that just converts your file and disappears.",
+              "Yes. NexiFire Publishing offers affordable book publishing services tailored to your manuscript, budget, and publishing goals. Our flexible packages allow first-time authors to receive professional editing, cover design, formatting, and distribution support based on their individual requirements.",
+          },
+          {
+            question: "9. How is self-publishing different from traditional publishing?",
+            answer:
+              "Traditional book publishing companies typically select manuscripts for publication and may operate under contractual arrangements involving publishing rights. NexiFire Publishing offers an assisted self-publishing model that allows authors to receive professional publishing support while retaining ownership, creative control, and greater independence over their publishing decisions.",
+          },
+          {
+            question: "10. Can I work with NexiFire if I’m looking for a book publisher near me?",
+            answer:
+              "Yes. NexiFire Publishing works with authors remotely across the United States. Consultations, manuscript submissions, editorial reviews, and publishing coordination can be completed online, allowing authors to receive professional assistance regardless of their location.",
           },
         ]}
-        sidebarTitle="Do You Have More Questions?"
-        sidebarDescription="Speak with the NexiFire team for clear answers, tailored guidance, and help choosing the right next step for your book."
+        sidebarTitle="Still Have Questions About Publishing Your Book?"
+        sidebarDescription="Talk to our publishing specialists about your manuscript, publishing options, distribution, and pricing. We're here to help you choose the right path."
         sidebarButtonLabel="Contact Us"
         sidebarButtonHref="/contact"
       />
@@ -229,8 +356,9 @@ const page = () => {
         testimonials={[
           {
             quote:
-              "Working with NexiFire Publishing made the publishing process much easier. Their team helped me prepare my manuscript for print and digital publishing, including professional formatting and ebook conversion. The final files were well-organized, and the team was helpful throughout the process. I appreciated their attention to detail and the support they provided in getting my book ready for publication.",
-            name: "Daniel Franklin",
+              "“NexiFire Publishing made my journey from manuscript to published book incredibly smooth. Their team handled the editing, cover design, formatting, and publication with professionalism. I felt supported throughout the entire process.”",
+            name: "Michael Bennett",
+            role: "Nonfiction Author & Business Consultant",
             avatarSrc:
               "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80",
             featured: false,
@@ -238,8 +366,9 @@ const page = () => {
           },
           {
             quote:
-              "I wanted Kindle, Apple Books, and Kobo all at once, without paying traditional publisher rates. They handled all three at the same time, and the cover honestly looks better than some traditionally published nonfiction I've seen.",
-            name: "Tom Gary",
+              "“As a first-time author, I had no idea where to begin. The team guided me through every stage, explained my publishing options, and helped bring my vision to life. Seeing my book finally published was an unforgettable experience.”",
+            name: "Sarah Mitchell",
+            role: "Fiction Writer & First-Time Author",
             avatarSrc:
               "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80",
             featured: false,
@@ -247,8 +376,9 @@ const page = () => {
           },
           {
             quote:
-              "Honestly, the metadata work was the most valuable part. I didn't realize how much category and keyword choice mattered until my book started showing up in browse categories it wasn't in before.",
-            name: "Christine William",
+              "“I was impressed by the quality of my book’s cover and interior formatting. NexiFire Publishing helped me publish in both print and digital formats across multiple platforms. The entire experience was straightforward and professional.”",
+            name: "Rebecca Collins",
+            role: "Children’s Book Author & Educator",
             avatarSrc:
               "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80",
             featured: true,

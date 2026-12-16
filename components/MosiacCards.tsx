@@ -7,55 +7,25 @@ import TextFluxUnveil from "./TextFluxUnveil";
 
 const checkIcon = "/Mask group.webp";
 
-const writingThatReflectsYou = [
-  "Your story, captured in your voice.",
-  "Professional ghostwriting services United States, Nexifire Publishing",
-  "Non-disclosure agreements included",
-  "Your name on the cover, always",
-  "Full intellectual property transfer",
-  "Dedicated ghostwriter assigned to your project",
-];
-
-const genreItems = [
-  "Dedicated ghostwriter assigned to your project",
-  "Discovery and strategy sessions",
-  "Chapter-by-chapter outline and planning",
-  "Professional manuscript writing",
-  "Unlimited collaboration and feedback",
-  "Editing and manuscript refinement",
-  "Full copyright and intellectual property transfer",
-  "Signed non-disclosure agreement on every project"
-];
-
 const ghostwritingServiceItems = [
-  "Ebook Ghostwriting Services",
-  "Nonfiction & Business Ghostwriting",
-  "Memoir & Personal Story Ghostwriting",
-  "Self-Help & Personal Development Ghostwriting",
-  "Ghostwriting for Coaches & Entrepreneurs",
-  "Children's Book Ghostwriting",
-  "Academic & Professional Ghostwriting",
-  "Executive & Christian Ghostwriting",
+  "Fiction ghostwriting: character development, plot, dialogue, and pacing.",
+  "Memoir ghostwriting services: bring personal experiences and autobiography projects to life with sensitivity and care.",
+  "Nonfiction book writing: work with a nonfiction ghostwriter to make complex ideas clear and engaging.",
+  "Business book writing: develop your expertise, methods, and insights into a thought leadership book.",
+  "Self-help and personal development books: practical lessons for your audience.",
+  "Children’s book ghostwriting: age-appropriate storytelling and language.",
+  "Ebook ghostwriting services: manuscripts developed for digital readership.",
+  "Executive and inspirational books: work with a Christian ghostwriter or a writer familiar with your subject, as appropriate.",
+  "Professional and educational writing: nonfiction resources and instructional books; not assessed academic work submitted as someone else’s.",
 ];
 
-const writingQualityItems = [
-  "100% original content",
-  "No plagiarism",
-  "Clear, engaging, and reader-focused writing",
-];
-
-const processItems = [
-  "Concept discussion & project planning",
-  "Outline creation & approval",
-  "Writing & content development",
-  "Client review & revisions",
-  "Final delivery (ready for editing & publishing)",
-];
-
-const audienceItems = [
-  "First-time authors",
-  "Entrepreneurs & coaches",
-  "Business owners",
+const includedItems = [
+  "Dedicated writer and discovery sessions",
+  "Author interviews and chapter-by-chapter outline for approval",
+  "Manuscript writing in agreed stages",
+  "Collaboration and editorial feedback throughout development",
+  "Manuscript revisions and refinement within the agreed scope",
+  "Signed non-disclosure agreement and contractual intellectual property transfer",
 ];
 
 const mosaicEase = [0.22, 1, 0.36, 1] as const;
@@ -181,23 +151,16 @@ const MosiacCards = () => {
                 "linear-gradient(90deg, rgba(178, 64, 2, 0.10) 0%, rgba(178, 64, 2, 0.00) 82%)",
             }}
           >
-            <TextFluxUnveil text="Your Book, Written for You" />
+            <TextFluxUnveil text="Services and inclusions" />
           </motion.div>
 
           <motion.h2
             variants={revealItemVariants}
             className="project-h2 leading-[1.04] tracking-[-0.06em]"
           >
-            Professional Ghostwriting Services in the United States
+            Book Ghostwriting Services Built Around Your Story
           </motion.h2>
 
-          {/* <p className="mx-auto mt-5 max-w-[920px] text-base leading-[1.7] text-[#8B8B8B] sm:text-lg">
-            Lorem ipsum dolor sit amet consectetur. Quis sit facilisis neque
-            habitant. Bibendum sed faucibus eget lacus etiam. Proin eget rutrum
-            sed tortor parturient nisl. Posuere ridiculus adipiscing pulvinar
-            suspendisse. Proin turpis in pharetra odio odio ullamcorper elit.
-            Massa tristique nec in commodo.
-          </p> */}
         </motion.div>
 
         <motion.div
@@ -220,7 +183,7 @@ const MosiacCards = () => {
                 variants={revealItemVariants}
                 className="text-lg font-semibold leading-tight text-[#2E2E2E] sm:text-xl"
               >
-                Ghostwriting Services for Every Kind of Author
+                Ghostwriting for every kind of author
               </motion.h3>
               <motion.ul
                 variants={listVariants}
@@ -244,22 +207,16 @@ const MosiacCards = () => {
                 variants={revealItemVariants}
                 className="text-lg font-semibold leading-tight text-[#2E2E2E] sm:text-xl"
               >
-                Confidential. Contracted. Completely Yours.
+                What’s included
               </motion.h3>
-              <motion.p
-                variants={revealItemVariants}
-                className="mt-4 text-base leading-[1.6] text-[#444444] sm:text-md"
-              >
-                Every project is covered by a signed NDA, and we never reference your work publicly without permission. When it's done, you get full IP transfer; your name is the only name on the cover.
-              </motion.p>
-              {/* <motion.ul
+              <motion.ul
                 variants={listVariants}
                 className="mt-4 grid gap-x-6 gap-y-2.5 sm:grid-cols-2"
               >
-                {writingThatReflectsYou.map((item) => (
+                {includedItems.map((item) => (
                   <CheckItem key={item}>{item}</CheckItem>
                 ))}
-              </motion.ul> */}
+              </motion.ul>
             </motion.div>
 
             <motion.div
@@ -274,19 +231,14 @@ const MosiacCards = () => {
                 variants={revealItemVariants}
                 className="text-lg font-semibold leading-tight text-[#2E2E2E] sm:text-xl"
               >
-                Transparent Ghostwriting Services Rates
+                Your Story. Your Voice. Your Ownership.
               </motion.h3>
               <motion.p
                 variants={revealItemVariants}
                 className="mt-4 text-base leading-[1.6] text-[#444444] sm:text-md"
               >
-                Pricing depends on length, genre, and research depth, not a mystery quote after three sales calls. Our flexible, flat-rate packages scale from a short book to a full-length book, so you know the cost upfront.
+                Your ideas deserve to be protected. Every project begins with a signed confidentiality agreement, ensuring your manuscript remains private. Our professional ghostwriters bring your vision to life while you retain full ownership, copyright, and creative control. Your story, your legacy, your name on the cover.
               </motion.p>
-              {/* <ul className="mt-5 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
-                {processItems.map((item) => (
-                  <CheckItem key={item}>{item}</CheckItem>
-                ))}
-              </ul> */}
             </motion.div>
           </motion.div>
 
@@ -306,26 +258,14 @@ const MosiacCards = () => {
                 variants={revealItemVariants}
                 className="text-lg font-semibold leading-tight text-[#2E2E2E] sm:text-xl"
               >
-                What's Included
+                Professional Ghostwriting at Transparent Prices
               </motion.h3>
               <motion.p
                 variants={revealItemVariants}
                 className="mt-4 text-base leading-[1.6] text-[#444444] sm:text-md"
               >
+                Great storytelling shouldn't come with unexpected costs. NexiFire Publishing offers affordable book ghostwriting services tailored to your manuscript length, genre, research requirements, and creative goals. With flexible packages, personalized quotes, and transparent pricing, we ensure you understand your investment before we begin writing.
               </motion.p>
-              <motion.ul
-                variants={listVariants}
-                className="mt-4 grid gap-x-6 gap-y-2.5 sm:grid-cols-2"
-              >
-                {genreItems.map((item) => (
-                  <CheckItem key={item}>{item}</CheckItem>
-                ))}
-              </motion.ul>
-              {/* <ul className="mt-4 space-y-2.5">
-                {writingQualityItems.map((item) => (
-                  <CheckItem key={item}>{item}</CheckItem>
-                ))}
-              </ul> */}
             </motion.div>
 
             <motion.div
@@ -340,41 +280,16 @@ const MosiacCards = () => {
                 variants={revealItemVariants}
                 className="text-lg font-semibold leading-tight text-[#2E2E2E] sm:text-xl"
               >
-                Why Authors Hire a Ghostwriter Instead of Writing It Alone
+                Why work with a ghostwriter?
               </motion.h3>
               <motion.p
                 variants={revealItemVariants}
                 className="mt-4 max-w-[500px] text-base leading-[1.6] text-[#444444] sm:text-md"
               >
-                You don't need more time; you need someone to turn what's in your head into a finished manuscript. That's why business owners, coaches, and first-time authors hire a ghostwriter instead of carving out eighteen months they don't have.
+                If you have ever wondered, “How do I hire a writer for my book?”, NexiFire Publishing can help you take the first step. Our experienced ghostwriters help authors organize years of knowledge, develop creative ideas, overcome writing challenges, and transform unfinished drafts into professionally structured manuscripts. Through personalized collaboration, we help you bring your book to life while preserving your unique perspective and creative ownership.
               </motion.p>
             </motion.div>
 
-            {/* <motion.div
-              variants={cardVariants}
-              whileHover={{
-                y: -4,
-                transition: { duration: 0.22, ease: "easeOut" },
-              }}
-              className={`${cardBaseClassName} flex flex-1 flex-col bg-white px-6 py-7 sm:px-7`}
-            >
-              <motion.h3
-                variants={revealItemVariants}
-                className="text-lg font-semibold leading-tight text-[#2E2E2E] sm:text-xl"
-              >
-                Why Ghostwriting?
-              </motion.h3>
-              <motion.p
-                variants={revealItemVariants}
-                className="mt-4 text-base leading-[1.6] text-[#444444] sm:text-md"
-              >
-                Many executives, professionals, and thought leaders use
-                ghostwriting services to share their expertise and build
-                authority. A book is one of the most effective ways to
-                establish credibility in any industry, and you don&apos;t have to
-                spend years writing it yourself.
-              </motion.p>
-            </motion.div> */}
           </motion.div>
         </motion.div>
       </motion.div>

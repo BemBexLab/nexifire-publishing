@@ -25,6 +25,16 @@ const defaultDescription =
 
 const pricingEase = [0.22, 1, 0.36, 1] as const;
 
+const renderTextWithLineBreaks = (text: string | number) =>
+  String(text)
+    .split(/\\n|\r\n|\r|\n/)
+    .map((line, index) => (
+      <React.Fragment key={index}>
+        {index > 0 && <br />}
+        {line}
+      </React.Fragment>
+    ));
+
 const sectionVariants: Variants = {
   hidden: {},
   visible: {
@@ -228,7 +238,7 @@ const PricingPackages = ({
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.14 }}
+        viewport={{ once: true, amount: "some" }}
       >
         <motion.div
           className="mx-auto max-w-[1340px] text-center"
@@ -249,7 +259,7 @@ const PricingPackages = ({
             variants={revealItemVariants}
             className="project-h2 mt-5 leading-[1.06] tracking-[-0.05em]"
           >
-            {title}
+            {renderTextWithLineBreaks(title)}
           </motion.h2>
 
           {descriptionIsText ? (
@@ -257,7 +267,7 @@ const PricingPackages = ({
               variants={revealItemVariants}
               className="mx-auto mt-5 max-w-[1320px] text-sm leading-[1.6] text-[#9A9A9A] sm:text-base"
             >
-              {description}
+              {renderTextWithLineBreaks(description)}
             </motion.p>
           ) : (
             <motion.div
@@ -307,7 +317,7 @@ const PricingPackages = ({
                       href="/contact"
                       className="mt-6 inline-flex min-h-11 items-center justify-center rounded-[10px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-5 py-2.5 text-[15px] font-medium text-white shadow-[0_10px_20px_rgba(178,64,2,0.2)] transition-transform duration-200 hover:-translate-y-0.5"
                     >
-                      Custom Quote
+                      Get a Custom Quote
                       <span className="ml-1.5 leading-none">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -334,7 +344,7 @@ const PricingPackages = ({
                     variants={revealItemVariants}
                     className="w-fit bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] bg-clip-text text-[17px] font-semibold text-transparent"
                   >
-                    Included:
+                    What's Included
                   </motion.p>
 
                   <div className="mt-4 grid gap-x-10 gap-y-4 sm:grid-cols-2 xl:gap-x-16">

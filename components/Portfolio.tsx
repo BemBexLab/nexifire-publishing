@@ -1,6 +1,5 @@
 "use client";
 
-import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { MdOutlineArrowOutward } from "react-icons/md";
@@ -287,21 +286,7 @@ const introItemVariants: Variants = {
   },
 };
 
-// Add this helper function before the Portfolio component
-const truncateText = (text: string, maxLength: number) => {
-  if (!text) return "";
-  if (text.length <= maxLength) return text;
-  // Slice to max length, remove any trailing spaces, and add "..."
-  return text.slice(0, maxLength).trim() + "...";
-};
-
 const Portfolio = () => {
-  const carouselItems = [...portfolioItems, ...portfolioItems];
-  const carouselStyle = {
-    "--portfolio-item-count": portfolioItems.length,
-    "--portfolio-duration": `${portfolioItems.length * 4}s`,
-  } as CSSProperties;
-
   return (
     <section className="overflow-hidden bg-white px-4 pt-10 sm:px-6 md:px-10 lg:px-16">
       <div className="mx-auto max-w-[1380px]">
@@ -320,135 +305,77 @@ const Portfolio = () => {
                 "linear-gradient(90deg, rgba(178, 64, 2, 0.13) 0%, rgba(178, 64, 2, 0.00) 79.96%)",
             }}
           >
-            <TextFluxUnveil text="PORTFOLIO" />
+            <TextFluxUnveil text="Our Work" />
           </motion.div>
           <motion.h2
             variants={introItemVariants}
             className="project-h2 block w-full max-w-full text-center"
           >
-            OUR PAST wORK
+            DIFFERENT VOICES. DIFFERENT GENRES. ONE SHARED PURPOSE.
           </motion.h2>
           <motion.p
             variants={introItemVariants}
             className="mx-auto mt-4 max-w-full text-base leading-6 text-[#989391] sm:text-lg"
           >
-            Explore a selection of books published through NexiFire Publishing
-            across multiple genres including business, self-development,
-            fiction, memoirs, and children's literature.
+            Explore our portfolio of professionally published books across genres, showcasing the creativity, care, and collaboration behind every unique author journey and our publishing services.
           </motion.p>
+
+          <motion.div variants={introItemVariants}>
+            <Link
+              href="/our-books"
+              className="mt-5 inline-flex w-fit items-center justify-center rounded-[8px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-4 py-[8px] text-base font-light leading-none text-white shadow-[0_8px_18px_rgba(255,91,1,0.24)] transition hover:brightness-[1.03] sm:text-lg"
+            >
+              Explore Our Published Books
+              <span className="ml-1.5 text-lg leading-none">
+                <MdOutlineArrowOutward aria-hidden="true" />
+              </span>
+            </Link>
+          </motion.div>
         </motion.div>
 
-        <div className="relative left-1/2 w-screen -translate-x-1/2 overflow-hidden pb-4">
-          <div
-            className="portfolio-carousel-track flex w-max px-6 sm:px-8 lg:px-10"
-            style={carouselStyle}
-          >
-            {carouselItems.map((item, index) => (
-              <article
-                key={`${item.title}-${index}`}
-                className="portfolio-carousel-card group flex shrink-0 flex-col items-center text-center"
-                style={{ width: "var(--portfolio-card-width)" }}
-                aria-hidden={index >= portfolioItems.length}
-              >
-                <div className="relative mb-10 w-full pt-3 sm:mb-11 sm:pt-4 lg:mb-12">
-                  <div className="pointer-events-none absolute left-1/2 top-[5.25rem] flex w-[118%] -translate-x-1/2 justify-center sm:top-[5.55rem] sm:w-[120%] lg:top-[5.8rem] lg:w-[122%]">
-                    <div className="w-full">
-                      <PortfolioGlow />
-                    </div>
+        <div
+          className="flex snap-x snap-mandatory gap-5 overflow-x-auto px-1 pb-5 sm:gap-8"
+          tabIndex={0}
+          role="region"
+          aria-label="Published books"
+        >
+          {portfolioItems.map((item) => (
+            <article
+              key={item.title}
+              className="relative flex w-[180px] shrink-0 snap-start flex-col items-center text-center sm:w-[215px] lg:w-[250px]"
+            >
+              <div className="relative mb-10 w-full pt-3 sm:mb-11 sm:pt-4 lg:mb-12">
+                <div className="pointer-events-none absolute left-1/2 top-[5.25rem] flex w-[118%] -translate-x-1/2 justify-center sm:top-[5.55rem] sm:w-[120%] lg:top-[5.8rem] lg:w-[122%]">
+                  <div className="w-full">
+                    <PortfolioGlow />
                   </div>
-
-                  {item.imageSrc ? (
-                    <div className="relative z-10 mx-auto aspect-[2/3] w-[98%]">
-                      <Image
-                        src={item.imageSrc}
-                        alt={item.title}
-                        fill
-                        sizes="(max-width: 639px) 170px, (max-width: 1023px) 200px, 253px"
-                        className="rounded-[4px] object-contain"
-                      />
-                    </div>
-                  ) : (
-                    <div className="relative z-10 mx-auto aspect-[327/490] w-[98%] rounded-[4px] bg-[#f3ede7]" />
-                  )}
                 </div>
 
-                <h3 className="mt-5 text-2xl font-semibold leading-[1.12] tracking-[-0.035em] text-[#282828]">
-  {truncateText(item.title, 15)}
-</h3>
-                <p className="mt-2 text-base leading-none tracking-[-0.02em] text-[#444444] sm:text-lg">
-  {truncateText(item.author, 30)}
-</p>
+                {item.imageSrc ? (
+                  <div className="relative z-10 mx-auto aspect-[2/3] w-[98%]">
+                    <Image
+                      src={item.imageSrc}
+                      alt={item.title}
+                      fill
+                      sizes="(max-width: 639px) 170px, (max-width: 1023px) 200px, 253px"
+                      className="rounded-[4px] object-contain"
+                    />
+                  </div>
+                ) : (
+                  <div className="relative z-10 mx-auto aspect-[327/490] w-[98%] rounded-[4px] bg-[#f3ede7]" />
+                )}
+              </div>
 
-                {/* <Link
-                  href={item.amazonHref}
-                  className="mt-6 inline-flex items-center justify-center rounded-[8px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-4 py-[8px] text-base font-light leading-none text-white shadow-[0_8px_18px_rgba(255,91,1,0.24)] transition hover:brightness-[1.03] sm:text-lg"
-                >
-                  Buy on Amazon
-                  <span className="ml-1.5 text-sm leading-none">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="23"
-                      height="23"
-                      viewBox="0 0 23 23"
-                      fill="none"
-                    >
-                      <path
-                        d="M3.58556 19.6981C3.58555 19.6981 3.58556 19.6981 3.58556 19.6981C4.73519 21.0833 6.87487 21.0833 11.1542 21.0833H11.8454C16.1247 21.0833 18.2644 21.0833 19.414 19.6981M3.58556 19.6981C2.43592 18.3129 2.83023 16.2098 3.61887 12.0038C4.17971 9.01266 4.46013 7.5171 5.52474 6.63355M19.414 19.6981C19.414 19.6981 19.414 19.6981 19.414 19.6981C20.5637 18.3129 20.1693 16.2098 19.3807 12.0038C18.8199 9.01266 18.5394 7.5171 17.4748 6.63355M17.4748 6.63355C17.4748 6.63355 17.4748 6.63355 17.4748 6.63355C16.4102 5.75 14.8886 5.75 11.8454 5.75H11.1542C8.11097 5.75 6.58935 5.75 5.52474 6.63355C5.52474 6.63355 5.52474 6.63355 5.52474 6.63355"
-                        stroke="white"
-                        strokeWidth="1.4375"
-                      />
-                      <path
-                        d="M8.625 5.74984V4.7915C8.625 3.20369 9.91218 1.9165 11.5 1.9165C13.0878 1.9165 14.375 3.20369 14.375 4.7915V5.74984"
-                        stroke="white"
-                        strokeWidth="1.4375"
-                        strokeLinecap="round"
-                      />
-                    </svg>
-                  </span>
-                </Link> */}
-              </article>
-            ))}
-          </div>
+              <h3 className="mt-4 w-full break-words text-lg font-semibold leading-snug text-[#282828] sm:text-xl">
+                {item.title}
+              </h3>
+              <p className="mt-2 w-full break-words text-base leading-snug text-[#444444]">
+                {item.author}
+              </p>
+            </article>
+          ))}
         </div>
       </div>
-
-      <style jsx>{`
-        .portfolio-carousel-track {
-          --portfolio-card-width: 170px;
-          --portfolio-gap: 2.5rem;
-          gap: var(--portfolio-gap);
-          animation: portfolio-marquee var(--portfolio-duration) linear infinite;
-        }
-
-        @media (min-width: 640px) {
-          .portfolio-carousel-track {
-            --portfolio-card-width: 200px;
-            --portfolio-gap: 4rem;
-          }
-        }
-
-        @media (min-width: 1024px) {
-          .portfolio-carousel-track {
-            --portfolio-card-width: 258px;
-            --portfolio-gap: 6rem;
-          }
-        }
-
-        @keyframes portfolio-marquee {
-          from {
-            transform: translateX(0);
-          }
-
-          to {
-            transform: translateX(
-              calc(
-                -1 * var(--portfolio-item-count) *
-                  (var(--portfolio-card-width) + var(--portfolio-gap))
-              )
-            );
-          }
-        }
-      `}</style>
     </section>
   );
 };

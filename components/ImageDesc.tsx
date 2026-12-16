@@ -99,8 +99,8 @@ const ImageDesc = ({
   return (
     <section className="bg-white px-4 pt-10 sm:px-6 lg:px-8 lg:pt-24">
       <motion.div
-        className={`mx-auto flex w-full max-w-[1540px] flex-col gap-8 lg:items-stretch lg:gap-8 xl:gap-10 ${
-          reverse ? "lg:flex-row-reverse" : "lg:flex-row"
+        className={`mx-auto grid w-full max-w-[1540px] items-center gap-8 xl:gap-10 ${
+          reverse ? "lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]" : "lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]"
         }`}
         variants={sectionVariants}
         initial="hidden"
@@ -109,7 +109,7 @@ const ImageDesc = ({
       >
         <motion.div
           variants={contentVariants}
-          className="w-full min-w-0 lg:basis-[60%] lg:pt-6 lg:max-w-[60%] xl:pt-8"
+          className={`min-w-0 ${reverse ? "lg:col-start-2 lg:row-start-1" : ""}`}
         >
           {badgeText ? (
             <motion.div
@@ -183,7 +183,7 @@ const ImageDesc = ({
 
         <motion.div
           variants={imageWrapVariants}
-          className="relative flex w-full max-w-none lg:basis-[40%] lg:max-w-[40%] lg:shrink-0 lg:self-stretch"
+          className={`relative min-w-0 ${reverse ? "lg:col-start-1 lg:row-start-1" : ""}`}
         >
           <motion.div
             whileHover={{
@@ -191,11 +191,11 @@ const ImageDesc = ({
               boxShadow: "0 16px 38px rgba(50,29,11,0.12)",
               transition: { duration: 0.24, ease: "easeOut" },
             }}
-            className="relative w-full overflow-hidden rounded-[16px] bg-[linear-gradient(180deg,#f2e8df_0%,#e9ddd2_100%)] shadow-[0_10px_28px_rgba(50,29,11,0.08)] aspect-[0.84] lg:h-full lg:min-h-full lg:aspect-auto"
+            className="relative w-full overflow-hidden rounded-[16px] bg-[linear-gradient(180deg,#f2e8df_0%,#e9ddd2_100%)] shadow-[0_10px_28px_rgba(50,29,11,0.08)] aspect-[4/3] lg:aspect-[0.84]"
           >
             {imageSrc ? (
               <motion.div
-                initial={{ scale: 1.06, opacity: 0 }}
+                initial={{ opacity: 0 }}
                 whileInView={{ scale: 1, opacity: 1 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.92, ease: imageDescEase, delay: 0.1 }}
@@ -207,7 +207,7 @@ const ImageDesc = ({
                   fill
                   loading="eager"
                   sizes="(min-width: 1024px) 40vw, 100vw"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-contain"
                 />
               </motion.div>
             ) : (

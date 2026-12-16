@@ -21,12 +21,18 @@ export type WhoWeServeProps = {
   title: string;
   description: string;
   footnote?: React.ReactNode;
-  stats: WhoWeServeStat[];
   genres: string[];
   buttonLabel?: string;
   buttonLable?: string;
   buttonHref?: string;
 };
+
+const WHO_WE_SERVE_STATS: WhoWeServeStat[] = [
+  { value: "4+", label: "Years of experience", highlighted: true },
+  { value: "130+", label: "Professional ghostwriters" },
+  { value: "98%", label: "Happy Clients" },
+  { value: "500+", label: "Books Published", highlighted: true },
+];
 
 const serveEase = [0.22, 1, 0.36, 1] as const;
 
@@ -177,7 +183,6 @@ const WhoWeServe = ({
   title = defaultWhoWeServeData.title,
   description = defaultWhoWeServeData.description,
   footnote,
-  stats = defaultWhoWeServeData.stats,
   genres = defaultWhoWeServeData.genres,
   buttonLabel,
   buttonLable,
@@ -199,20 +204,20 @@ const WhoWeServe = ({
           variants={statsGridVariants}
           className="grid grid-cols-2 gap-3 sm:gap-5"
         >
-          {stats.map((stat) => (
+          {WHO_WE_SERVE_STATS.map((stat) => (
             <motion.article
-  key={stat.label}
-  variants={statCardVariants}
-  whileHover={{
-    y: -4,
-    transition: { duration: 0.22, ease: "easeOut" },
-  }}
-  className={`min-w-0 rounded-[16px] border px-3 py-5 shadow-[0_8px_24px_rgba(44,44,44,0.08)] sm:rounded-[22px] sm:px-7 sm:py-8 ${
-    stat.highlighted
-      ? "border-[#F3E4D7] bg-[linear-gradient(180deg,#FFF9F5_0%,#FFF2E8_100%)]"
-      : "border-[#EEE8E1] bg-white"
-  }`}
->
+              key={stat.label}
+              variants={statCardVariants}
+              whileHover={{
+                y: -4,
+                transition: { duration: 0.22, ease: "easeOut" },
+              }}
+              className={`min-w-0 rounded-[16px] border px-3 py-5 shadow-[0_8px_24px_rgba(44,44,44,0.08)] sm:rounded-[22px] sm:px-7 sm:py-8 ${
+                stat.highlighted
+                  ? "border-[#F3E4D7] bg-[linear-gradient(180deg,#FFF9F5_0%,#FFF2E8_100%)]"
+                  : "border-[#EEE8E1] bg-white"
+              }`}
+            >
               <AnimatedStatValue value={stat.value} />
               <p className="mt-4 text-sm leading-[1.5] text-[#7D7D7D] sm:text-base">
                 {stat.label}

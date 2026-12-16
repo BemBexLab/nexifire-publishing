@@ -40,7 +40,7 @@ export type FooterProps = Partial<FooterData>;
 const defaultFooterData: FooterData = {
   title: "NEXIFIRE PUBLISHING",
   description:
-    "NexiFire Publishing is a full-service self-publishing company helping authors take their books from manuscript to marketplace. From editing, design, and publishing to global distribution and marketing, we handle it all under one roof while protecting your voice, creative control, rights, and 100% of your royalties.",
+    "NexiFire Publishing provides professional book publishing services to aspiring and established authors across the United States. From manuscript development and editing to cover design, publishing, and global distribution, our team helps bring your story to readers while protecting your creative control, copyright ownership, and author royalties.",
   ctaLabel: "Publish Your Book",
   ctaHref: "/contact",
   quickLinks: [
@@ -221,7 +221,7 @@ const FooterCTA = (props: FooterProps) => {
         variants={footerVariants}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.16 }}
+        viewport={{ once: true, amount: "some" }}
       >
         <div className="grid w-full grid-cols-1 gap-12 lg:gap-14 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] xl:items-start xl:gap-20 2xl:gap-28">
           <motion.div

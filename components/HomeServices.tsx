@@ -174,105 +174,105 @@ const services = [
     iconSrc: "/image 2.webp",
     title: "Manuscript Development & Ghostwriting Support",
     description:
-      "Not sure your manuscript is ready, or still working from an idea instead of a draft? Our writers and story editors help shape, structure, or even ghostwrite your book so it's ready for the next stage.",
+      "Have a story in mind but aren't sure how to finish it? Our professional ghostwriters help develop your ideas, strengthen your manuscript, and preserve the voice that makes your story yours.",
   },
   {
     iconSrc: "/image 2 (1).webp",
     title: "Professional Editing & Proofreading",
     description:
-      "Every manuscript goes through developmental editing, line editing, and a final proofread by editors who work in your genre, so your book reads clean, tight, and professional before it ever reaches a reader.",
+      "Our self publishing editing services help improve your manuscript's clarity, structure, grammar, and readability. From developmental editing to final proofreading, we refine your writing without losing your individual style.",
   },
   {
     iconSrc: "/image 2 (2).webp",
-    title: "Interior Formatting for Print, Hardcover & Ebook",
+    title: "Interior Formatting for Print, Hardcover & eBook",
     description:
-      "We format your interior to meet Amazon KDP and IngramSpark specs across every edition, so your book looks properly published whether someone's holding it or reading it on a Kindle.",
+      "We prepare your manuscript for digital and print publication with carefully designed layouts, consistent typography, and formatting aligned with your selected publishing platform's requirements.",
   },
   {
     iconSrc: "/image 2 (3).webp",
     title: "Custom Book Cover Design & Illustration",
     description:
-      "Your cover gets one shot to stop a scroll or catch an eye on a shelf. We design covers (and full interior illustrations for children's books) built to actually sell, not just look nice.",
+      "Give readers a reason to pick up your book. Our designers create custom book covers and illustrations that reflect your story, complement your genre, and appeal to your intended audience.",
   },
   {
     iconSrc: "/image 2 (4).webp",
     title: "ISBN Assignment & U.S. Copyright Office Registration",
     description:
-      "We register your ISBN and file your copyright with the U.S. Copyright Office, so your book is legally protected and properly credited to you from day one.",
+      "We assist with ISBN assignment, barcode generation, and U.S. copyright registration, helping you understand the requirements for identifying your book and protecting your intellectual property.",
   },
   {
     iconSrc: "/image 2 (5).webp",
-    title: "Print-on-Demand, Hardcover, Paperback & Ebook Production",
+    title: "Print-on-Demand, Hardcover, Paperback & eBook Production",
     description:
-      "Whatever format your readers prefer, we produce it, print-on-demand, hardcover, paperback, or ebook, so you are never limited to just one edition.",
+      "Publish your book in the formats your readers prefer. Our print-on-demand and eBook publishing solutions support paperback, hardcover, and digital editions without requiring large upfront print orders.",
   },
   {
     iconSrc: "/image 2 (6).webp",
     title: "Audiobook Narration & Production",
     description:
-      "We match you with a professional narrator or coach you through narrating it yourself, then handle recording, editing, and mastering to Audible (ACX) standards.",
+      "Give your story another way to reach readers. We coordinate professional narration, audio editing, and mastering to prepare your audiobook for selected digital distribution platforms.",
   },
   {
     iconSrc: "/image 2 (7).webp",
     title: "Book Translation Into Multiple Languages",
     description:
-      "Want your book read outside English-speaking markets? Our translators adapt your book into other languages while keeping your voice and message intact.",
+      "Reach readers beyond English-speaking markets. Our book translation services help adapt your manuscript into additional languages while respecting its original meaning, tone, and cultural context.",
   },
 
   {
     iconSrc: "/image 2.webp",
     title:
-      "Digital Distribution to Amazon, Audible, Apple Books & 40+ Platforms",
+      "Digital Distribution to Amazon, Audible, Apple Books & More",
     description:
-      "We publish your book across every major platform readers actually use, simultaneously, so it's available worldwide from day one instead of trickling out over months.",
+      "Our self published book distribution services help make your book available through Amazon, Apple Books, Kobo, Barnes & Noble, Audible, and other eligible retail and distribution channels.",
   },
   {
     iconSrc: "/image 2 (1).webp",
     title: "Retail & Bookstore Book Placement",
     description:
-      "We pursue opportunities to get your book onto physical bookstore shelves, not just an online listing, so browsing readers can discover it too.",
+      "Take your book beyond online marketplaces. We help authors explore retail distribution and physical bookstore placement opportunities, subject to retailer requirements and acceptance.",
   },
   {
     iconSrc: "/image 2 (2).webp",
     title: "Book Signing Event Coordination",
     description:
-      "We help plan and coordinate signing events, handling venue outreach and logistics so you can focus on meeting your readers, not managing the details.",
+      "Connect with readers in person. Our team assists with book signing arrangements, venue outreach, event planning, and promotional materials based on your publishing and marketing goals.",
   },
   {
     iconSrc: "/image 2 (3).webp",
     title: "Book Fair & Exhibition Placement",
     description:
-      "We identify and secure spots at relevant book fairs and exhibitions, putting your title in front of industry contacts and readers actively looking for new books.",
+      "Introduce your work to new audiences through relevant book fairs and literary exhibitions. We help identify suitable events and coordinate participation based on availability and eligibility.",
   },
   {
     iconSrc: "/image 2 (4).webp",
     title: "Amazon A+ Content Optimization",
     description:
-      "We build out enhanced Amazon product content, better images, layout, and copy, designed to turn browsers into buyers once they land on your book's page.",
+      "Make your Amazon book listing more engaging with professionally designed A+ Content, compelling visuals, and informative descriptions that help potential readers understand what makes your book worth exploring.",
   },
   {
     iconSrc: "/image 2 (5).webp",
     title: "Social Media Marketing, Reels & Video Content",
     description:
-      "We create social content and promotional video built specifically to sell books, not just generate likes, so your launch keeps momentum well past week one.",
+      "Our self publishing marketing services help authors build awareness through targeted social media content, promotional videos, reels, and reader engagement strategies tailored to their books.",
   },
   {
     iconSrc: "/image 2 (6).webp",
     title: "Author Website Design & Setup",
     description:
-      "We build you a professional author website that showcases your book, your bio, and your future titles, your home base beyond any single retailer.",
+      "Give your writing a professional home online. We create author websites that showcase your books, introduce your story, connect readers with your work, and support your long-term author brand.",
   },
   {
     iconSrc: "/image 2 (7).webp",
     title: "Times Square Display",
     description:
-      "Get your book featured on a digital billboard in Times Square, real-world visibility most authors never get access to.",
+      "Explore opportunities to showcase your book through digital billboard advertising in Times Square, helping you create a memorable promotional moment for your author brand.",
   },
   {
     iconSrc: "/image 2 (7).webp",
     title: "Amazon Paid Ads",
     description:
-      "We run targeted Amazon PPC campaigns to put your book in front of buyers actively searching your category.",
+      "Reach readers actively searching for books like yours. Our team develops and manages Amazon advertising campaigns based on your genre, target audience, marketing objectives, and advertising budget.",
   },
 ];
 
@@ -299,7 +299,7 @@ const HomeServices = () => {
           variants={sectionVariants}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, amount: 0.15 }}
+          viewport={{ once: true, amount: "some" }}
           className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col px-4 pb-10 pt-10 sm:px-6 sm:pb-14 md:px-10 md:pt-16 lg:px-16 lg:pb-24 lg:pt-20"
         >
           <motion.div
@@ -328,20 +328,20 @@ const HomeServices = () => {
               variants={headingRevealVariants}
               className="mt-4 max-w-[350px] text-[#777777] sm:max-w-full sm:text-lg"
             >
-              Everything a self-publishing company should offer
+              Everything independent authors and self-publishers need to write, publish, distribute, and promote their books, supported by one dedicated publishing team.
             </motion.p>
           </motion.div>
 
           <motion.div
             variants={servicesGridVariants}
-            className="services-scroll-view mt-8 flex w-full max-w-none snap-x snap-mandatory gap-3 self-center overflow-x-auto overflow-y-hidden px-1 pb-3 sm:mt-10 sm:grid sm:max-w-[760px] sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 md:max-w-[920px] lg:max-w-[1860px] lg:grid-cols-4 lg:gap-5"
+            className="services-scroll-view mt-8 flex w-full max-w-none snap-x snap-mandatory scroll-px-1 gap-3 self-center overflow-x-auto px-1 py-3 sm:mt-10 sm:grid sm:max-w-[760px] sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 md:max-w-[920px] lg:max-w-[1860px] lg:grid-cols-4 lg:gap-5"
           >
             {services.map((service, index) => (
               <motion.article
                 key={service.title}
                 custom={index}
                 variants={serviceCardVariants}
-                className="flex h-[238px] w-[78vw] min-w-[250px] max-w-[272px] snap-start flex-none flex-col rounded-[18px] border border-white/65 bg-white/52 p-4 shadow-[0_10px_26px_rgba(120,92,70,0.08)] backdrop-blur-[4px] first:ml-3 last:mr-3 sm:h-full sm:w-full sm:min-w-0 sm:max-w-none sm:flex-auto sm:p-6 sm:first:ml-0 sm:last:mr-0"
+                className="flex w-full min-w-0 snap-start flex-none flex-col rounded-[18px] border border-white/65 bg-white/52 p-4 shadow-[0_10px_26px_rgba(120,92,70,0.08)] backdrop-blur-[4px] sm:h-full sm:w-full sm:min-w-0 sm:max-w-none sm:flex-auto sm:p-6"
                 whileHover={{
                   y: -8,
                   scale: 1.015,
@@ -371,7 +371,7 @@ const HomeServices = () => {
                   </motion.h3>
                   <motion.p
                     variants={serviceCardTextVariants}
-                    className="services-description-scroll mt-2 flex-1 text-sm leading-[1.55] text-[#444444]"
+                    className="mt-2 text-sm leading-[1.55] text-[#444444]"
                   >
                     {service.description}
                   </motion.p>
@@ -407,19 +407,14 @@ const HomeServices = () => {
                     variants={headingRevealVariants}
                     className="text-[1.8rem] font-light uppercase leading-[1.03] tracking-wide sm:text-[2.2rem] lg:text-[2.8rem]"
                   >
-                    Skip the Wait. Skip the Rejection.
+                    Your Story Doesn't Need a Publisher's Permission
                   </motion.h3>
 
                   <motion.p
                     variants={headingRevealVariants}
                     className="mt-4 text-sm leading-[1.55] text-white sm:mt-5 sm:text-base"
                   >
-                    Traditional publishing can take years, rejects most
-                    manuscripts, and leaves you with a small royalty share and
-                    little control. Self-publishing gives you speed, ownership,
-                    and a book available as a paperback, ebook, audiobook, and
-                    translated edition, reaching more readers than a single
-                    format ever could.
+                    Traditional publishing can involve lengthy submission processes, editorial restrictions, and contractual royalty arrangements. Self-publishing gives you greater freedom over your book, its release, and its future. <br /> At NexiFire Publishing, we help you explore the best self publishing options for your manuscript, with professional production, flexible distribution, and the freedom to publish on your own terms.
                   </motion.p>
 
                   <motion.a
@@ -451,14 +446,6 @@ const HomeServices = () => {
             scrollbar-color: rgba(178, 64, 2, 0.72) rgba(178, 64, 2, 0.14);
           }
 
-          .services-description-scroll {
-            max-height: 92px;
-            overflow-y: auto;
-            padding-right: 0.35rem;
-            touch-action: pan-y;
-            scrollbar-width: thin;
-            scrollbar-color: rgba(178, 64, 2, 0.68) rgba(178, 64, 2, 0.12);
-          }
 
           .services-scroll-view::-webkit-scrollbar {
             height: 5px;
@@ -474,19 +461,8 @@ const HomeServices = () => {
             border-radius: 999px;
           }
 
-          .services-description-scroll::-webkit-scrollbar {
-            width: 4px;
-          }
 
-          .services-description-scroll::-webkit-scrollbar-track {
-            background: rgba(178, 64, 2, 0.12);
-            border-radius: 999px;
-          }
 
-          .services-description-scroll::-webkit-scrollbar-thumb {
-            background: rgba(178, 64, 2, 0.68);
-            border-radius: 999px;
-          }
         }
       `}</style>
     </>

@@ -10,27 +10,27 @@ const cornerAccentPath =
 
 const beliefs = [
   {
-    title: "Author First",
+    title: "Authors Always Come First",
     description:
-      "Your story, your voice, and your goals stay at the center of every decision we make. We're here to execute your vision, not replace it with ours.",
+      "Your story, voice, and creative ambitions guide every decision we make. Our role is to support your vision, not replace it.",
     iconSrc: "/image 2 vector.webp",
   },
   {
-    title: "Excellence in Publishing",
+    title: "Commitment to Publishing Excellence",
     description:
-      "A great book is the result of real collaboration between an author and a team that knows the craft, not a rushed, templated process.",
+      "From manuscript development to final production, we focus on thoughtful craftsmanship, professional quality, and attention to detail.",
     iconSrc: "/image 2 (1) vector.webp",
   },
   {
-    title: "Creative Collaboration",
+    title: "Creativity Through Collaboration",
     description:
-      "We work with you at every stage, not around you. You approve the direction before we run with it.",
+      "The strongest books emerge from meaningful collaboration. We value your feedback and keep you involved throughout the publishing process.",
     iconSrc: "/image 2 (2) vector.webp",
   },
   {
-    title: "Long-Term Author Success",
+    title: "Long-Term Author Growth",
     description:
-      "We're not interested in publishing one book and disappearing. We want to help authors build publishing careers, one book at a time.",
+      "Publishing is more than releasing a book. We help authors build their identity, strengthen their visibility, and plan for future publishing opportunities.",
     iconSrc: "/image 2 (3) vector.webp",
   },
 ];
@@ -173,13 +173,13 @@ const OurBelieves = () => {
             }}
             variants={itemVariants}
           >
-            <TextFluxUnveil text="Our Believes" />
+            <TextFluxUnveil text="What Drives Us" />
           </motion.div>
           <motion.h2
             className="project-h2 mt-6 leading-none"
             variants={itemVariants}
           >
-            What We Believe
+            THE PRINCIPLES BEHIND EVERY BOOK WE PUBLISH
           </motion.h2>
         </motion.div>
 

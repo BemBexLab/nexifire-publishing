@@ -16,25 +16,30 @@ const page = () => {
     <section className="overflow-hidden bg-white">
       <PageStructuredData path="/pricing-packages" />
       <PageHero
-        eyebrow=""
-        title={`Pricing & Packages`}
-        description=""
-        buttonLabel="Publish Your Book"
+        eyebrow="PRICING & PACKAGES"
+        title="YOUR BOOK. YOUR GOALS. YOUR PUBLISHING PACKAGE."
+        description="Professional publishing should be accessible, transparent, and built around what your book actually needs. Explore NexiFire Publishing's flexible self-publishing packages, designed to support authors at every stage of their publishing journey."
+        buttonLabel="Get My Personalized Quote"
       />
       <PricingPackages
-      title="Flexible Publishing Plans Built Around Your Needs"
-      description={<div className="space-y-3">
-          <p className="">Every book is different, which is why NexiFire Publishing offers customized solutions based on your manuscript, publishing goals, and marketing requirements.</p>
-
-          <p className="">Pricing may vary depending on your book’s genre, word count, page count, project complexity, and the specific publishing, marketing, or ghostwriting services you require.</p>
-
-          <p className="">For a personalized estimate, select <b>Custom Quote</b> to speak with a NexiFire Publishing expert about your project.</p>
-        </div>}
+        eyebrow="Flexible Publishing Solutions"
+        title="FIND THE RIGHT PUBLISHING PLAN FOR YOUR STORY"
+        description={
+          <div className="space-y-3">
+            <p>
+              No two manuscripts are alike, and neither are their publishing needs. At NexiFire Publishing, our book publishing packages are tailored to your manuscript’s stage, genre, preferred formats, distribution goals, and budget.
+            </p>
+            <p>
+              Whether you need publishing assistance, international distribution, or complete support transforming ideas into a finished book, we offer suitable solutions. Pricing depends on manuscript length, complexity, and selected services.
+            </p>
+            <p>Request a personalized quote today.</p>
+          </div>
+        }
         packages={[
           {
             name: "SILVER",
             description:
-              "Ideal for authors looking for professional Amazon publishing support.",
+              "Ideal for authors with a completed manuscript who need professional editorial, design, and publishing assistance to introduce their books to readers through Amazon.",
             included: [
               [
                 "Amazon Author Central setup",
@@ -47,7 +52,6 @@ const page = () => {
                 "Paperback & hardcover publishing",
               ],
               [
-                
                 "Print-on-Demand setup",
                 "Professional author bio creation",
                 "Publishing & marketing consultation",
@@ -55,14 +59,14 @@ const page = () => {
                 "100% copyright ownership",
                 "100% author rights",
                 "ISBN & barcode assistance",
-                "eBook, Paperback & Hardcover formats"
+                "eBook, Paperback & Hardcover formats",
               ],
             ],
           },
           {
             name: "GOLD",
             description:
-              "Ideal for authors seeking wider distribution and greater global reach.",
+              "Designed for authors seeking broader market exposure, comprehensive manuscript preparation, and global book distribution across multiple publishing channels.",
             included: [
               [
                 "Author profile setup across major publishing platforms",
@@ -82,14 +86,14 @@ const page = () => {
                 "100% ownership of your work",
                 "100% copyright rights",
                 "ISBN & barcode assistance",
-                "eBook, Paperback & Hardcover formats"
+                "eBook, Paperback & Hardcover formats",
               ],
             ],
           },
           {
-            name: "Platinum",
+            name: "PLATINUM",
             description:
-              "Ideal for authors who need professional assistance turning their ideas or unfinished manuscript into a complete book.",
+              "Created for authors with a story, personal experiences, professional knowledge, or an unfinished manuscript who need comprehensive ghostwriting and publishing services to turn their vision into a professionally published book.",
             included: [
               [
                 "One-on-one author interviews",
@@ -112,7 +116,7 @@ const page = () => {
                 "Access to the NexiFire Author Portal",
                 "100% ownership of your manuscript",
                 "100% copyright rights",
-                "ISBN & barcode assistance"
+                "ISBN & barcode assistance",
               ],
             ],
           },

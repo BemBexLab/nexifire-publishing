@@ -3,7 +3,6 @@ import { PageStructuredData } from "@/components/StructuredData";
 import PageHero from "@/components/PageHero";
 import PublishYourBook from "@/components/PublishYourBook";
 import { createPageMetadata } from "@/lib/seo";
-import React from "react";
 
 export const metadata = createPageMetadata({
   title: "Publishing Insights for Authors",
@@ -12,21 +11,35 @@ export const metadata = createPageMetadata({
   path: "/blogs",
 });
 
-const page = () => {
+export default function BlogsPage() {
   return (
     <section className="overflow-hidden bg-white">
       <PageStructuredData path="/blogs" />
       <PageHero
-        eyebrow="NexiFire Publishing Blog"
-        title={`Insights, Tips &\nResources For Authors`}
-        description="Explore expert publishing advice, writing strategies, marketing tips, and industry insights designed to help authors navigate every stage of their publishing journey."
-        buttonLabel="Start Your Publishing Journey"
+        eyebrow="BLOG"
+        title="NexiFire Publishing Blog"
+        description={
+          <div className="space-y-3">
+            <p className="font-semibold uppercase">
+              INSIGHTS THAT HELP AUTHORS WRITE, PUBLISH, AND GROW
+            </p>
+            <p>
+              Every successful publishing journey begins with knowledge. Explore writing advice, editorial insights, self-publishing resources, marketing strategies, and industry guidance from NexiFire Publishing, helping authors make informed decisions throughout every stage of their publishing journey.
+            </p>
+          </div>
+        }
+        buttonLabel="Explore Author Resources"
+        buttonHref="#blog-resources"
       />
       <BlogGrid />
-      <PublishYourBook eyebrow="Publish With NexiFire" />
+      <PublishYourBook
+        eyebrow="Publish With NexiFire"
+        title="TURN WHAT YOU KNOW INTO THE BOOK YOU'VE ALWAYS WANTED TO WRITE"
+        description="Reading about publishing is a great first step, but taking action brings your story closer to readers. NexiFire Publishing offers manuscript development, editing, cover design, publishing, and promotion expertise."
+        buttonLabel="Start Your Publishing Journey"
+        buttonHref="/contact"
+      />
       <div className="h-20" />
     </section>
   );
-};
-
-export default page;
+}

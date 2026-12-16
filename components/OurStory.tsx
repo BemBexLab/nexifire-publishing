@@ -165,7 +165,7 @@ const OurStory = () => {
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.14 }}
+        viewport={{ once: true, amount: "some" }}
       >
         <div className="grid items-center gap-12 lg:grid-cols-[1.02fr_1fr] lg:gap-14">
           <motion.div className="max-w-[710px]" variants={contentVariants}>
@@ -183,23 +183,23 @@ const OurStory = () => {
               className="project-h2 block w-full max-w-full text-left leading-[1.05]"
               variants={itemVariants}
             >
-              Publishing Shouldn't Feel Like a Maze
+              GREAT STORIES DESERVE A SIMPLER PATH TO PUBLICATION
             </motion.h2>
             <motion.div
               className="mt-8 space-y-4 text-base leading-[1.75] text-[#8A8A8A] sm:text-lg"
               variants={contentVariants}
             >
               <motion.p variants={itemVariants}>
-                Most authors don't quit because their book isn't good enough. They quit because the process between "finished manuscript" and "published book" feels impossible to navigate alone: editing, formatting, ISBN registration, cover design, distribution, marketing, each one its own learning curve, each one a place to get stuck.
+                Writing a book takes imagination, courage, and commitment. Publishing it shouldn't mean navigating a complicated process on your own. At NexiFire Publishing, we understand the challenges authors face after putting their ideas on paper. Finding the right editor, choosing a book cover, understanding formatting requirements, arranging distribution, and developing a marketing strategy can quickly become overwhelming.
               </motion.p>
               <motion.p variants={itemVariants}>
-                NexiFire Publishing exists because we watched too many good books never make it to readers, not for lack of talent, but for lack of a team that could carry the technical weight of publishing so the author didn't have to.
+                Our approach is built around making these stages more accessible. As a professional publishing company, we bring writers, editors, designers, publishing specialists, and marketing professionals together to provide coordinated support throughout your journey.
               </motion.p>
               <motion.p variants={itemVariants}>
-                We built NexiFire to be the full-service book publishing company we wished existed when we started: one team, one point of contact, every stage of the journey covered, from a rough first draft to a book selling on Amazon and beyond.
+                From developing your first chapter to preparing your book for Amazon and other selected publishing platforms, our team works alongside you to turn creative ideas into professionally presented books.
               </motion.p>
               <motion.p variants={itemVariants}>
-                Whether you're publishing your first book or your fifth, our job is the same: take the parts of publishing that usually trip people up, and handle them properly, so you can stay focused on the book itself.
+                Whether you're a first-time author, an independent writer, or an established author preparing your next release, our purpose remains the same: to help you publish with confidence while protecting the individuality of your story.
               </motion.p>
             </motion.div>
             <motion.div
@@ -208,25 +208,25 @@ const OurStory = () => {
               whileTap={{ scale: 0.98 }}
             >
               <Link
-              href="#"
-              className="mt-8 inline-flex min-h-[52px] items-center gap-1 rounded-[10px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-5 text-sm font-light text-white shadow-[0_10px_24px_rgba(178,64,2,0.28)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(178,64,2,0.34)] sm:px-6 sm:text-base"
-            >
-              <span>Learn More</span>
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
+                href="/publishing-services/book-publishing"
+                className="mt-8 inline-flex min-h-[52px] items-center gap-1 rounded-[10px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-5 text-sm font-light text-white shadow-[0_10px_24px_rgba(178,64,2,0.28)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_30px_rgba(178,64,2,0.34)] sm:px-6 sm:text-base"
               >
-                <path
-                  d="M6 18L18 6M18 15V6H9"
-                  stroke="white"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
+                <span>Explore Our Publishing Services</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M6 18L18 6M18 15V6H9"
+                    stroke="white"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               </Link>
             </motion.div>
           </motion.div>
@@ -298,7 +298,7 @@ const OurStory = () => {
               className="mt-4 max-w-[520px] text-base leading-[1.7] text-[#909090] sm:text-lg"
               variants={itemVariants}
             >
-              To give authors the tools, expertise, and support they need to publish genuinely excellent books, and get those books in front of the readers who are waiting for them.
+              To make professional book publishing more accessible by providing authors with the creative expertise, practical guidance, and personalized support they need to share their stories while retaining ownership and creative independence.
             </motion.p>
           </motion.article>
 
@@ -318,7 +318,7 @@ const OurStory = () => {
               className="mt-4 max-w-[520px] text-base leading-[1.7] text-[#909090] sm:text-lg"
               variants={itemVariants}
             >
-              To be the most reliable self-publishing company for authors across the USA, known not for being the biggest, but for being the most honest and the most thorough.
+              To become a trusted name in independent publishing, recognized for our commitment to editorial quality, creative collaboration, transparent communication, and the long-term growth of the authors we serve.
             </motion.p>
           </motion.article>
         </motion.div>

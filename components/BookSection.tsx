@@ -136,21 +136,28 @@ export default function BooksSection() {
               variants={textRevealVariants}
               className="project-h2 inline-block leading-[1.02]"
             >
-              Complete Publishing Services
+              Complete Publishing Services for Independent Authors
             </motion.h2>
 
             <motion.p
               variants={textRevealVariants}
               className="body-copy mt-4 w-full text-base leading-[1.65] text-[#777777] sm:mt-5 sm:text-lg lg:max-w-[38rem]"
             >
-              Most self-publishing companies hand you a formatted file and call it done. NexiFire is different. We build our process around a simple idea: A self-published book should look, read, and feel every bit as professional as a traditionally published title, and have a real strategy for reaching readers.
+              Publishing a book shouldn't mean figuring out everything on your own. At NexiFire Publishing, we bring professional editors, writers, designers, publishing specialists, and marketing professionals together to help you turn your manuscript into a book you're proud to share.
             </motion.p>
 
             <motion.p
               variants={textRevealVariants}
               className="body-copy mt-4 w-full text-base leading-[1.65] text-[#777777] sm:mt-5 sm:text-lg lg:max-w-[38rem]"
             >
-              Whether you are a first-time author with a manuscript on your laptop or an experienced writer looking for a better self-publishing package than your last one, our team manages the entire journey, book publishing services for authors who want it done properly, from manuscript to marketplace to the reader's hands.
+              As a full-service self publishing company serving authors across the USA, we work with first-time authors and experienced writers who want professional publishing without surrendering their creative independence.
+            </motion.p>
+
+            <motion.p
+              variants={textRevealVariants}
+              className="body-copy mt-4 w-full text-base leading-[1.65] text-[#777777] sm:mt-5 sm:text-lg lg:max-w-[38rem]"
+            >
+              From your first draft to your book's release, our team manages the technical and creative details so you can focus on what matters most: your story.
             </motion.p>
 
             <motion.a

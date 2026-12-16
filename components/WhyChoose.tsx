@@ -5,7 +5,7 @@ import React from "react";
 import TextFluxUnveil from "./TextFluxUnveil";
 
 export type WhyChooseReason = {
-  title: string;
+  title?: string;
   description: string;
 };
 
@@ -210,16 +210,18 @@ const WhyChoose = ({
                 </div>
 
                 <div>
-                  <motion.h3
-                    variants={revealItemVariants}
-                    className="text-lg font-medium leading-tight text-[#313131] sm:text-xl"
-                  >
-                    {reason.title}
-                  </motion.h3>
+                  {reason.title ? (
+                    <motion.h3
+                      variants={revealItemVariants}
+                      className="text-lg font-medium leading-tight text-[#313131] sm:text-xl"
+                    >
+                      {reason.title}
+                    </motion.h3>
+                  ) : null}
 
                   <motion.p
                     variants={revealItemVariants}
-                    className="mt-2 text-sm leading-[1.6] text-[#666666] sm:text-base"
+                    className={`${reason.title ? "mt-2 " : ""}text-sm leading-[1.6] text-[#666666] sm:text-base`}
                   >
                     {reason.description}
                   </motion.p>

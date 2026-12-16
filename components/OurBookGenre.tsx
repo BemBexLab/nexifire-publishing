@@ -133,19 +133,19 @@ const OurBookGenre = ({ badgeText, title, genres }: OurBookGenreProps) => {
           variants={containerVariants}
           className="flex w-full max-w-[1080px] flex-col gap-4 sm:gap-5 2xl:max-w-[848px]"
         >
-          <div className="genre-scroll-view -mx-4 flex gap-3 overflow-x-auto overflow-y-hidden px-4 pb-2 sm:hidden">
+          <div className="flex snap-x snap-mandatory gap-3 overflow-x-auto px-1 pb-3 sm:hidden">
             {genres.map((genre) => (
               <motion.div
                 key={genre.title}
                 variants={itemVariants}
-                className="w-[78vw] min-w-[250px] max-w-[280px] shrink-0 snap-start first:ml-0"
+                className="w-full min-w-0 shrink-0 snap-start"
               >
                 <div className="relative flex min-h-[140px] flex-col items-center justify-center overflow-hidden rounded-[18px] px-5 py-6 text-center">
                   <Image
                     src="/Frame 2147225705.webp"
                     alt=""
                     fill
-                    sizes="(max-width: 639px) 78vw, 0px"
+                    sizes="(max-width: 639px) 100vw, 0px"
                     className="absolute inset-0 h-full w-full object-fill"
                   />
                   <Image
@@ -206,19 +206,6 @@ const OurBookGenre = ({ badgeText, title, genres }: OurBookGenreProps) => {
         </motion.div>
       </motion.div>
 
-      <style jsx global>{`
-        .genre-scroll-view {
-          scroll-snap-type: x mandatory;
-          -webkit-overflow-scrolling: touch;
-          scrollbar-width: none;
-          -ms-overflow-style: none;
-          touch-action: pan-x;
-        }
-
-        .genre-scroll-view::-webkit-scrollbar {
-          display: none;
-        }
-      `}</style>
     </section>
   );
 };

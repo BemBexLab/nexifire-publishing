@@ -279,7 +279,7 @@ const WhoWeAre = () => {
         variants={containerVariants}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: "some" }}
         className="relative z-10 mx-auto flex w-full max-w-[1380px] flex-col"
       >
         <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-10 xl:gap-16">
@@ -287,7 +287,7 @@ const WhoWeAre = () => {
             variants={textClusterVariants}
             className="flex w-full max-w-[680px] flex-col items-start text-left lg:max-w-[560px] lg:flex-[1] xl:max-w-[620px] xl:flex-[1.05]"
           >
-            {/* <motion.div
+            <motion.div
               variants={textRevealVariants}
               className="mb-3 flex w-fit items-center justify-center rounded-[8px] px-4 py-2 text-center text-sm text-black sm:px-5 sm:text-base"
               style={{
@@ -295,8 +295,8 @@ const WhoWeAre = () => {
                   "linear-gradient(90deg, rgba(178, 64, 2, 0.13) 0%, rgba(178, 64, 2, 0.00) 79.96%)",
               }}
             >
-              <TextFluxUnveil text="Who We Are" />
-            </motion.div> */}
+              <TextFluxUnveil text="Why Choose Us" />
+            </motion.div>
 
             <motion.h2
               variants={textRevealVariants}
@@ -307,22 +307,25 @@ const WhoWeAre = () => {
 
             <motion.div
               variants={textRevealVariants}
-              className="mt-5 h-[200px] w-full max-w-none space-y-3 overflow-y-auto pr-3 text-md leading-[1.65] text-[#777777] [scrollbar-color:rgba(178,64,2,0.45)_transparent] [scrollbar-width:thin] [&::-webkit-scrollbar]:w-1 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[rgba(178,64,2,0.45)] sm:text-lg"
+              className="mt-5 w-full space-y-4 text-base leading-[1.65] text-[#777777] sm:text-lg"
             >
-              <div><h3 className="text-black font-semibold">You Keep 100% of Your Rights and Royalties</h3>
-              <p>We never take a commission, a royalty percentage, or any ownership stake in your book. Every dollar it earns anywhere belongs to you.</p></div>
+              <div><h3 className="text-black font-semibold">You Keep 100% of Your Rights and Author Royalties</h3>
+              <p>Your book belongs to you. We don't take an ownership stake or deduct a share of your author royalties. You retain your copyright and receive the royalties payable through your selected publishing platforms.</p></div>
 
-              <div><h3 className="text-black font-semibold">One Team, Every Format, Start to Finish</h3>
-              <p>One project team manages your book across every format and every touchpoint with readers, so nothing falls through the cracks between departments.</p></div>
+              <div><h3 className="text-black font-semibold">One Dedicated Team, From Start to Finish</h3>
+              <p>Instead of managing separate freelancers and service providers, work with one publishing team that coordinates your editing, design, production, distribution, and book marketing requirements.</p></div>
 
-              <div><h3 className="text-black font-semibold">Affordable Packages Built for First-Time Authors</h3>
-              <p>Flat, upfront pricing on editing, formatting, and cover design, no hidden add-ons, ever.</p></div>
+              <div><h3 className="text-black font-semibold">Professional Publishing Without Unnecessary Costs</h3>
+              <p>If you're exploring cheap self publishing options, cost shouldn't come at the expense of quality. Our flexible publishing packages help you invest in the services your book actually needs.</p></div>
 
-              <div><h3 className="text-black font-semibold">Real Distribution, Not Just an Upload</h3>
-              <p>We optimize your metadata and Amazon A+ Content, and pursue bookstore, fair, and exhibition placement, so you&apos;re discoverable online and off.</p></div>
+              <div><h3 className="text-black font-semibold">Transparent Pricing and Clear Communication</h3>
+              <p>Know what you're paying for before your project begins. We explain your publishing options, service inclusions, and project milestones so you can make informed decisions.</p></div>
 
-              <div><h3 className="text-black font-semibold">Marketing That Doesn&apos;t Stop at Launch Day</h3>
-              <p>Social content, promotional video, Amazon optimization, and signing events keep your book selling well past launch week.</p></div>
+              <div><h3 className="text-black font-semibold">Publishing Support Beyond Your Book Launch</h3>
+              <p>Getting published is an important milestone, but reaching readers is what comes next. Our author services include marketing, promotional content, and strategies to support your book's long-term visibility.</p></div>
+
+              <div><h3 className="text-black font-semibold">Your Book, Your Creative Decisions</h3>
+              <p>From cover concepts to manuscript revisions, your feedback matters. We work collaboratively throughout the book publishing process so the finished book reflects your vision.</p></div>
             </motion.div>
           </motion.div>
 

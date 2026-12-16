@@ -99,6 +99,18 @@ export default function NavBar() {
   }, [pathname]);
 
   useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 1280px)");
+    const closeOnDesktop = () => {
+      if (desktop.matches) {
+        setMobileOpen(false);
+        setMobileServicesOpen(false);
+      }
+    };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
+
+  useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
@@ -122,7 +134,7 @@ export default function NavBar() {
 
   return (
     <nav className="fixed inset-x-0 top-0 z-[100] w-full px-3 sm:px-4 lg:px-5">
-      <div className="mx-auto w-full max-w-[1540px] relative rounded-b-[20px] border border-white/20 bg-white/65 shadow-[0_10px_22px_rgba(15,23,42,0.03),inset_0_1px_0_rgba(255,255,255,0.38),inset_0_-1px_0_rgba(255,255,255,0.04)] backdrop-blur-[2px] backdrop-saturate-[1.08] sm:rounded-b-[22px] xl:rounded-b-[24px]">
+      <div className="mx-auto w-full max-w-[1540px] relative rounded-b-[20px] border border-white/20 bg-white/95 shadow-[0_10px_22px_rgba(15,23,42,0.03),inset_0_1px_0_rgba(255,255,255,0.38),inset_0_-1px_0_rgba(255,255,255,0.04)] backdrop-blur-[2px] backdrop-saturate-[1.08] sm:rounded-b-[22px] xl:rounded-b-[24px]">
         <div className="relative flex items-center justify-between gap-2 px-3 py-3 sm:px-4 md:px-5 lg:px-6 xl:px-8 2xl:px-10">
           <Link href="/" className="flex shrink-0 items-center">
             <Image
@@ -136,7 +148,7 @@ export default function NavBar() {
           </Link>
 
           {/* Desktop nav links - shown from lg (laptop) up, tighter at lg, roomier at xl/2xl */}
-          <ul className="hidden min-w-0 flex-1 items-center justify-center gap-4 lg:flex xl:gap-6 2xl:gap-10">
+          <ul className="hidden min-w-0 flex-1 items-center justify-center gap-4 xl:flex xl:gap-6 2xl:gap-10">
             {navLinks.map((link) => {
               if (link.hasDropdown) {
                 return (
@@ -202,7 +214,7 @@ export default function NavBar() {
           {/* Right desktop button - appears alongside the desktop nav, from lg (laptop) up */}
           <Link
             href="/contact"
-            className="hidden shrink-0 items-center justify-center gap-2 rounded-lg border border-[#B24002] bg-transparent px-3 py-[7px] text-[13px] font-medium text-[#B24002] transition-all duration-200 hover:bg-[#B24002] hover:text-white hover:shadow-[0_10px_24px_rgba(178,64,2,0.24)] lg:inline-flex lg:px-4 lg:py-2 lg:text-sm xl:px-5 xl:py-[9px] xl:text-base"
+            className="hidden shrink-0 items-center justify-center gap-2 rounded-lg border border-[#B24002] bg-transparent px-3 py-[7px] text-[13px] font-medium text-[#B24002] transition-all duration-200 hover:bg-[#B24002] hover:text-white hover:shadow-[0_10px_24px_rgba(178,64,2,0.24)] xl:inline-flex xl:px-5 xl:py-[9px] xl:text-base"
           >
             Request a Call
             <RequestCallIcon className="hover:text-white" />
@@ -211,7 +223,7 @@ export default function NavBar() {
           {/* Mobile / tablet Hamburger - covers everything below lg (laptop) */}
           <button
             type="button"
-            className="flex shrink-0 flex-col gap-[5px] p-2 lg:hidden"
+            className="flex shrink-0 flex-col gap-[5px] p-2 xl:hidden"
             onClick={() => setMobileOpen((open) => !open)}
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav-menu"
@@ -242,7 +254,7 @@ export default function NavBar() {
               <motion.button
                 type="button"
                 aria-label="Close navigation menu"
-                className="fixed inset-0 z-[105] bg-[#21150f]/35 backdrop-blur-[2px] lg:hidden"
+                className="fixed inset-0 z-[105] bg-[#21150f]/35 backdrop-blur-[2px] xl:hidden"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
@@ -254,7 +266,7 @@ export default function NavBar() {
                 role="dialog"
                 aria-modal="true"
                 aria-label="Mobile navigation"
-                className="fixed left-[-0.8125rem] right-[-0.8125rem] top-0 z-[110] flex h-[100dvh] w-auto flex-col overflow-y-auto border-l border-[#f1ddd1] bg-[linear-gradient(160deg,#fffdfb_0%,#fff8f3_56%,#fff1e8_100%)] px-5 pb-6 pt-5 shadow-none lg:hidden sm:left-[-1.0625rem] sm:right-[-1.0625rem] sm:px-7"
+                className="fixed left-[-0.8125rem] right-[-0.8125rem] top-0 z-[110] flex h-[100dvh] w-auto flex-col overflow-y-auto border-l border-[#f1ddd1] bg-[linear-gradient(160deg,#fffdfb_0%,#fff8f3_56%,#fff1e8_100%)] px-5 pb-6 pt-5 shadow-none xl:hidden sm:left-[-1.0625rem] sm:right-[-1.0625rem] sm:px-7"
                 initial={{ x: "100%" }}
                 animate={{ x: 0 }}
                 exit={{ x: "100%" }}

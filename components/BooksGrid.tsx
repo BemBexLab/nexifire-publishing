@@ -389,13 +389,6 @@ const ctaVariants: Variants = {
   },
 };
 
-// Add this helper function right before the BooksGrid component
-const truncateText = (text: string, maxLength: number) => {
-  if (!text) return "";
-  if (text.length <= maxLength) return text;
-  return text.slice(0, maxLength).trim() + "...";
-};
-
 const BooksGrid = () => {
   const initialVisibleCount = 12;
   const loadMoreCount = 8;
@@ -424,24 +417,27 @@ const BooksGrid = () => {
             }}
             variants={textVariants}
           >
-            <TextFluxUnveil text="View Our Books" />
+            <TextFluxUnveil text="Explore Our Collection" />
           </motion.div>
 
           <motion.h2
             className="project-h2 mt-5 leading-[1.05]"
             variants={textVariants}
           >
-            Books Published Through NexiFire Publishing
+            EVERY BOOK TELLS A STORY. HERE ARE SOME WE'VE HELPED BRING TO LIFE.
           </motion.h2>
 
-          <motion.p
-            className="mx-auto mt-4 max-w-[890px] text-base leading-[1.65] text-[#777777] sm:text-lg"
+          <motion.div
+            className="mx-auto mt-4 max-w-[890px] space-y-3 text-base leading-[1.65] text-[#777777] sm:text-lg"
             variants={textVariants}
           >
-            Our portfolio spans fiction, romance, thriller, fantasy, memoirs,
-            biographies, business books, self-help, children's books,
-            educational titles, cookbooks, poetry, and more.
-          </motion.p>
+            <p>
+              From compelling fiction and deeply personal memoirs to inspiring nonfiction and imaginative children's literature, our portfolio reflects the diverse voices and creative visions of the authors we support.
+            </p>
+            <p>
+              Discover how our full-service book publishing solutions help transform manuscripts into professionally presented books.
+            </p>
+          </motion.div>
         </motion.div>
 
         <motion.div
@@ -487,18 +483,18 @@ const BooksGrid = () => {
               </motion.div>
 
               <motion.h3
-                className="text-lg font-medium leading-[1.25] tracking-[-0.03em] text-[#272727] sm:text-xl"
+                className="break-words text-lg font-medium leading-[1.25] tracking-[-0.03em] text-[#272727] sm:text-xl"
                 variants={textVariants}
                 title={book.title}
               >
-                {truncateText(book.title, 20)}
+                {book.title}
               </motion.h3>
               <motion.p
-                className="mt-2 text-sm leading-none text-[#444444] sm:text-base"
+                className="mt-2 break-words text-sm leading-snug text-[#444444] sm:text-base"
                 variants={textVariants}
                 title={book.author}
               >
-                {truncateText(book.author, 20)}
+                {book.author}
               </motion.p>
 
               {/* <motion.div
@@ -540,7 +536,7 @@ const BooksGrid = () => {
                 : "bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] text-white shadow-[0_8px_18px_rgba(255,91,1,0.24)] hover:brightness-[1.03]"
             }`}
           >
-            Load More <FaArrowDown />
+            Load More Books <FaArrowDown />
           </motion.button>
         </motion.div>
       </motion.div>

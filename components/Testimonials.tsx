@@ -3,12 +3,15 @@
 import { motion, type Variants } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import TextFluxUnveil from "./TextFluxUnveil";
+import styles from "./Testimonials.module.css";
+import { FiArrowUpRight } from "react-icons/fi";
 
 export type TestimonialItem = {
   quote: string;
   name: string;
+  role?: string;
   avatarSrc: string;
   featured?: boolean;
   showAvatar?: boolean;
@@ -18,51 +21,12 @@ export type TestimonialsProps = {
   badgeText?: string;
   title: string;
   description: string;
-  buttonLabel: string;
-  buttonHref: string;
+  buttonLabel?: string;
+  buttonHref?: string;
   testimonials: TestimonialItem[];
+  layout?: "layered";
 };
 
-const testimonialSlots = [
-  {
-    key: "left",
-    zIndex: 10,
-    lg: {
-      x: 0,
-      y: -38,
-    },
-    xl: {
-      x: 5,
-      y: -65,
-    },
-  },
-  {
-    key: "right",
-    zIndex: 30,
-    lg: {
-      x: 302,
-      y: 0,
-    },
-    xl: {
-      x: 400,
-      y: 0,
-    },
-  },
-  {
-    key: "bottom",
-    zIndex: 20,
-    lg: {
-      x: 175,
-      y: 196,
-    },
-    xl: {
-      x: 235,
-      y: 218,
-    },
-  },
-];
-
-const rotationStep = 1;
 const introEase = [0.22, 1, 0.36, 1] as const;
 
 const introContainerVariants: Variants = {
@@ -91,21 +55,21 @@ const introItemVariants: Variants = {
 
 const TestimonialCard = ({
   item,
-  className,
+  scrollable = false,
 }: {
   item: TestimonialItem;
-  className?: string;
+  scrollable?: boolean;
 }) => {
   return (
     <article
-      className={`grid h-full grid-rows-[auto_1fr_auto] gap-y-6 rounded-[16px] px-9 py-8 shadow-[0_18px_34px_rgba(61,38,17,0.09)] lg:gap-y-5 xl:gap-y-6 ${
+      className={`${styles.card} grid h-full grid-rows-[auto_1fr_auto] min-w-0 gap-y-5 rounded-[16px] p-5 sm:p-7 shadow-[0_18px_34px_rgba(61,38,17,0.09)] lg:gap-y-5 xl:gap-y-6 ${
         item.featured
           ? "bg-[linear-gradient(180deg,#C44C00_0%,#BC4C03_100%)] text-white"
           : "bg-[#f8f3ef] text-[#57514d]"
-      } ${className ?? ""}`}
+      }`}
     >
       <div
-        className={`text-6xl font-semibold leading-none lg:text-5xl xl:text-6xl ${
+        className={`${styles.quoteMark} text-6xl font-semibold leading-none lg:text-5xl xl:text-6xl ${
           item.featured ? "text-white" : "text-[#FF5B01]"
         }`}
       >
@@ -128,14 +92,15 @@ const TestimonialCard = ({
       </div>
 
       <p
-        className={`testimonial-scroll max-h-[220px] overflow-y-auto pr-1 text-base leading-[1.65] sm:max-h-[240px] sm:text-lg lg:max-h-[116px] lg:text-sm lg:leading-[1.45] xl:max-h-[132px] xl:text-base ${
+        tabIndex={scrollable ? 0 : undefined}
+        className={`${styles.quote} break-words text-base leading-relaxed ${
           item.featured ? "text-white" : "text-[#5b5551]"
         }`}
       >
         {item.quote}
       </p>
 
-      <div className="flex items-center gap-3.5 lg:gap-2.5">
+      <div className={`${styles.author} flex items-center gap-3.5 lg:gap-2.5`}>
         {item.showAvatar === false ? null : (
           <Image
             src={item.avatarSrc}
@@ -145,12 +110,23 @@ const TestimonialCard = ({
             className="h-11 w-11 rounded-full object-cover lg:h-10 lg:w-10"
           />
         )}
-        <div
-          className={`text-lg leading-none lg:text-base ${
-            item.featured ? "text-[#FFFFFF]" : "text-[#444444]"
-          }`}
-        >
-          {item.name}
+        <div className="min-w-0">
+          <div
+            className={`text-lg leading-tight lg:text-base ${
+              item.featured ? "text-[#FFFFFF]" : "text-[#444444]"
+            }`}
+          >
+            {item.name}
+          </div>
+          {item.role ? (
+            <div
+              className={`mt-1 text-xs leading-snug ${
+                item.featured ? "text-white/80" : "text-[#6F6863]"
+              }`}
+            >
+              {item.role}
+            </div>
+          ) : null}
         </div>
       </div>
     </article>
@@ -164,193 +140,82 @@ const Testimonials = ({
   buttonLabel,
   buttonHref,
   testimonials,
+  layout,
 }: TestimonialsProps) => {
-  const [rotationIndex, setRotationIndex] = useState(0);
-  const [mobileIndex, setMobileIndex] = useState(0);
-  const testimonialCount = testimonials.length;
-  const hasTestimonials = testimonialCount > 0;
-  const hasMultipleTestimonials = testimonialCount > 1;
-
-  useEffect(() => {
-    if (!hasMultipleTestimonials) {
-      return;
-    }
-
-    const intervalId = window.setInterval(() => {
-      setRotationIndex((current) => (current + rotationStep) % testimonialCount);
-      setMobileIndex((current) => (current + 1) % testimonialCount);
-    }, 3200);
-
-    return () => window.clearInterval(intervalId);
-  }, [hasMultipleTestimonials, testimonialCount]);
-
-  const mobileTestimonial = hasTestimonials
-    ? testimonials[mobileIndex % testimonialCount]
-    : null;
+  const [activeIndex, setActiveIndex] = useState(0);
+  const count = testimonials.length;
+  const activeItem = testimonials[activeIndex % count];
+  const layered = layout === "layered" && count === 3 && testimonials[2].featured;
 
   return (
-    <>
-      <section id="testimonials" className="overflow-hidden bg-white">
-        <div className="relative w-full 2xl:h-[700px]">
-          <div
-            className="relative w-full bg-cover bg-center bg-no-repeat px-5 py-5 sm:px-6 sm:py-6 lg:px-8 lg:py-8 2xl:absolute 2xl:inset-x-0 2xl:top-[120px] 2xl:h-[470px] 2xl:px-0 2xl:py-0"
-            style={{ backgroundImage: "url('/Frame 2147225735.webp')" }}
-          >
-            <div className="relative z-10 mx-auto flex h-full w-full max-w-[1540px] flex-col gap-7 md:gap-8 xl:flex-row xl:items-start xl:justify-between xl:gap-10 2xl:items-center 2xl:px-10">
-              <motion.div
-                className="relative z-20 flex flex-col justify-center xl:h-full xl:w-[min(46vw,620px)] xl:max-w-[620px] 2xl:w-[min(44vw,680px)] 2xl:max-w-[680px]"
-                variants={introContainerVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, amount: 0.45 }}
-              >
-                {badgeText ? (
-                  <motion.div
-                    variants={introItemVariants}
-                    className="mb-3 flex w-fit items-center justify-center rounded-[8px] px-4 py-2 text-center text-sm text-black sm:px-5 sm:text-base"
-                    style={{
-                      background:
-                        "linear-gradient(90deg, rgba(178, 64, 2, 0.13) 0%, rgba(178, 64, 2, 0.00) 79.96%)",
-                    }}
-                  >
-                    <TextFluxUnveil text={badgeText} />
-                  </motion.div>
-                ) : null}
+    <section
+      id="testimonials"
+      className={`${styles.section} ${layered ? styles.layered : ""} px-4 py-10 sm:px-6 lg:px-10 lg:py-16`}
+    >
+      <div className={`mx-auto max-w-[1380px] ${styles.frame}`}>
+        <motion.div
+          className={`mb-8 max-w-[780px] ${styles.intro}`}
+          variants={introContainerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: "some" }}
+        >
+          {badgeText && (
+            <motion.div variants={introItemVariants} className={`mb-3 w-fit rounded-[8px] bg-[#b2400214] px-4 py-2 text-sm text-black sm:px-5 sm:text-base ${styles.badge}`}>
+              <TextFluxUnveil text={badgeText} />
+            </motion.div>
+          )}
+          <motion.h2 variants={introItemVariants} className={`project-h2 block w-full max-w-full text-left ${styles.title}`}>
+            {title}
+          </motion.h2>
+          {description && (
+            <motion.p variants={introItemVariants} className="mt-4 text-base leading-relaxed text-[#444444] sm:text-lg">
+              {description}
+            </motion.p>
+          )}
+          {buttonLabel && buttonHref && (
+            <motion.div variants={introItemVariants}>
+              <Link href={buttonHref} className="mt-5 inline-flex items-center gap-2 rounded-[8px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-4 py-2 text-base text-white transition hover:brightness-[1.03]">
+                {buttonLabel} <span aria-hidden="true"><FiArrowUpRight size={25} /></span>
+              </Link>
+            </motion.div>
+          )}
+        </motion.div>
 
-                <motion.h2
-                  variants={introItemVariants}
-                  className="project-h2 block w-full max-w-full text-left"
-                >
-                  {title}
-                </motion.h2>
-
-                <motion.p
-                  variants={introItemVariants}
-                  className="mt-4 block w-full max-w-[620px] text-base leading-6 text-[#444444] sm:text-lg lg:max-w-[600px] 2xl:max-w-[560px]"
-                >
-                  {description}
-                </motion.p>
-
-                <motion.div variants={introItemVariants}>
-                  <Link
-                    href={buttonHref}
-                    className="mt-5 inline-flex w-fit items-center justify-center rounded-[8px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-4 py-[8px] text-base font-light leading-none text-white shadow-[0_8px_18px_rgba(255,91,1,0.24)] transition hover:brightness-[1.03] lg:mt-6 sm:text-lg"
-                  >
-                    {buttonLabel}
-                    <span className="ml-1.5 text-sm leading-none">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M6 18L18 6M18 15V6H9" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-                      </svg>
-                    </span>
-                  </Link>
-                </motion.div>
-              </motion.div>
-
-              <div className="mt-2 w-full xl:hidden">
-                <div className="relative mx-auto min-h-[360px] w-full max-w-[560px] sm:min-h-[390px] lg:min-h-[420px] lg:max-w-[640px]">
-                  {mobileTestimonial ? (
-                    <motion.div
-                      key={mobileTestimonial.name}
-                      initial={{ opacity: 0, y: 18, scale: 0.98 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      transition={{
-                        duration: 0.55,
-                        ease: [0.22, 1, 0.36, 1],
-                      }}
-                      className="absolute inset-0"
-                    >
-                      <TestimonialCard
-                        item={mobileTestimonial}
-                        className="w-full px-9 py-7 sm:px-10 sm:py-8"
-                      />
-                    </motion.div>
-                  ) : null}
-                </div>
-              </div>
-
-              <div className="relative hidden min-h-[520px] w-full max-w-[760px] shrink-0 xl:block 2xl:max-w-[760px]">
-                {hasTestimonials
-                  ? testimonialSlots.map((slot, index) => {
-                      const item =
-                        testimonials[(index + rotationIndex) % testimonialCount];
-
-                      return (
-                        <motion.div
-                          key={`${item.name}-lg`}
-                          initial={false}
-                          animate={{
-                            x: slot.lg.x,
-                            y: slot.lg.y,
-                          }}
-                          transition={{
-                            duration: 0.85,
-                            ease: [0.22, 1, 0.36, 1],
-                          }}
-                          style={{ zIndex: slot.zIndex }}
-                          className="absolute left-0 top-0 2xl:hidden"
-                        >
-                          <TestimonialCard
-                            item={item}
-                            className="min-h-[280px] w-[320px] px-7 py-8"
-                          />
-                        </motion.div>
-                      );
-                    })
-                  : null}
-
-                {hasTestimonials
-                  ? testimonialSlots.map((slot, index) => {
-                      const item =
-                        testimonials[(index + rotationIndex) % testimonialCount];
-
-                      return (
-                        <motion.div
-                          key={`${item.name}-xl`}
-                          initial={false}
-                          animate={{
-                            x: slot.xl.x,
-                            y: slot.xl.y,
-                          }}
-                          transition={{
-                            duration: 0.85,
-                            ease: [0.22, 1, 0.36, 1],
-                          }}
-                          style={{ zIndex: slot.zIndex }}
-                          className="absolute left-0 top-0 hidden 2xl:block"
-                        >
-                          <TestimonialCard
-                            item={item}
-                            className="min-h-[305px] w-[360px] px-7 py-10"
-                          />
-                        </motion.div>
-                      );
-                    })
-                  : null}
-              </div>
+        {activeItem && (
+          <div className="mx-auto max-w-xl md:hidden">
+            <div aria-live="polite">
+              <TestimonialCard item={activeItem} />
             </div>
+            {count > 1 && (
+              <div className="mt-4 flex items-center justify-center gap-4">
+                <button type="button" aria-label="Previous testimonial"
+                  onClick={() => setActiveIndex((current) => (current - 1 + count) % count)}
+                  className="grid size-11 place-items-center rounded-full bg-white text-xl text-[#B24002] shadow-sm hover:bg-[#f6eee8]">
+                  <span aria-hidden="true">‹</span>
+                </button>
+                <span className="text-sm text-[#4f4f4f]">{(activeIndex % count) + 1} / {count}</span>
+                <button type="button" aria-label="Next testimonial"
+                  onClick={() => setActiveIndex((current) => (current + 1) % count)}
+                  className="grid size-11 place-items-center rounded-full bg-white text-xl text-[#B24002] shadow-sm hover:bg-[#f6eee8]">
+                  <span aria-hidden="true">›</span>
+                </button>
+              </div>
+            )}
           </div>
+        )}
+
+        <div className={`hidden gap-5 md:grid md:grid-cols-2 lg:grid-cols-3 ${styles.cards}`}>
+          {testimonials.map((item, index) => (
+            <TestimonialCard
+              key={`${item.name}-${index}`}
+              item={item}
+              scrollable={layered}
+            />
+          ))}
         </div>
-      </section>
-      <style jsx global>{`
-        .testimonial-scroll {
-          scrollbar-width: thin;
-          scrollbar-color: rgba(178, 64, 2, 0.45) transparent;
-        }
-
-        .testimonial-scroll::-webkit-scrollbar {
-          width: 4px;
-        }
-
-        .testimonial-scroll::-webkit-scrollbar-track {
-          background: transparent;
-        }
-
-        .testimonial-scroll::-webkit-scrollbar-thumb {
-          border-radius: 999px;
-          background: rgba(178, 64, 2, 0.45);
-        }
-      `}</style>
-    </>
+      </div>
+    </section>
   );
 };
 

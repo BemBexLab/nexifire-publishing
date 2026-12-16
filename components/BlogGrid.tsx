@@ -10,7 +10,7 @@ const sortedBlogPosts = [...blogPosts].sort((a, b) =>
 
 const BlogGrid = () => {
   return (
-    <section className="bg-white px-4 py-10 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section id="blog-resources" className="scroll-mt-24 bg-white px-4 py-10 sm:px-6 sm:py-16 lg:px-8 lg:py-20 xl:scroll-mt-32">
       <div className="mx-auto max-w-[1000px]">
         <h2 className="project-h2 block w-full max-w-full text-center">
           Our Latest Blogs

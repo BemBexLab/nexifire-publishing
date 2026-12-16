@@ -280,7 +280,19 @@ const infoCardVariants: Variants = {
   },
 };
 
-const GetInTouchContactV2 = () => {
+type GetInTouchContactV2Props = {
+  badgeText: string;
+  title: string;
+  description: string;
+  socialMediaTitle: string;
+};
+
+const GetInTouchContactV2 = ({
+  badgeText,
+  title,
+  description,
+  socialMediaTitle,
+}: GetInTouchContactV2Props) => {
   const { handleSubmit, isSubmitting, submitMessage, submitStatus } =
     useContactForm("Contact page v2");
 
@@ -303,21 +315,21 @@ const GetInTouchContactV2 = () => {
               }}
               variants={itemVariants}
             >
-              <TextFluxUnveil text="Get In Touch" />
+              <TextFluxUnveil text={badgeText} />
             </motion.div>
 
             <motion.h2
               className="project-h2 max-w-[670px]"
               variants={itemVariants}
             >
-              Ready to Publish Your Book?
+              {title}
             </motion.h2>
 
             <motion.p
               className="mt-5 max-w-[570px] text-base leading-[1.75] text-[#888888] sm:text-lg"
               variants={itemVariants}
             >
-              Whether you're starting with just an idea or you've already got a completed manuscript, our publishing specialists are here to help. Reach out to NexiFire Publishing today and take the first step toward becoming a published author.
+              {description}
             </motion.p>
             <motion.div
               className="mt-5 h-px max-w-6/7 border border-1"
@@ -329,7 +341,7 @@ const GetInTouchContactV2 = () => {
                 className="text-lg font-semibold text-[#C95A10]"
                 variants={itemVariants}
               >
-                Social Media
+                {socialMediaTitle}
               </motion.h3>
               <motion.div
                 className="mt-4 flex items-center gap-3"
