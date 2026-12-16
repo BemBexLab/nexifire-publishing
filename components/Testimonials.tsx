@@ -1,9 +1,9 @@
 "use client";
 
-import { motion, type Variants } from "motion/react";
+import { motion, type Variants, useReducedMotion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import TextFluxUnveil from "./TextFluxUnveil";
 import styles from "./Testimonials.module.css";
 import { FiArrowUpRight } from "react-icons/fi";
@@ -24,7 +24,6 @@ export type TestimonialsProps = {
   buttonLabel?: string;
   buttonHref?: string;
   testimonials: TestimonialItem[];
-  layout?: "layered";
 };
 
 const introEase = [0.22, 1, 0.36, 1] as const;
@@ -55,22 +54,34 @@ const introItemVariants: Variants = {
 
 const TestimonialCard = ({
   item,
+  highlighted,
   scrollable = false,
+  animatePosition = false,
 }: {
   item: TestimonialItem;
+  highlighted?: boolean;
   scrollable?: boolean;
+  animatePosition?: boolean;
 }) => {
+  const isHighlighted = highlighted ?? Boolean(item.featured);
+
   return (
-    <article
-      className={`${styles.card} grid h-full grid-rows-[auto_1fr_auto] min-w-0 gap-y-5 rounded-[16px] p-5 sm:p-7 shadow-[0_18px_34px_rgba(61,38,17,0.09)] lg:gap-y-5 xl:gap-y-6 ${
-        item.featured
+    <motion.article
+      layout={animatePosition ? "position" : undefined}
+      transition={
+        animatePosition
+          ? { layout: { duration: 0.95, ease: introEase } }
+          : undefined
+      }
+      className={`${styles.card} ${isHighlighted ? styles.featured : ""} grid h-full grid-rows-[auto_1fr_auto] min-w-0 gap-y-5 rounded-[16px] p-5 sm:p-7 shadow-[0_18px_34px_rgba(61,38,17,0.09)] lg:gap-y-5 xl:gap-y-6 ${
+        isHighlighted
           ? "bg-[linear-gradient(180deg,#C44C00_0%,#BC4C03_100%)] text-white"
           : "bg-[#f8f3ef] text-[#57514d]"
       }`}
     >
       <div
         className={`${styles.quoteMark} text-6xl font-semibold leading-none lg:text-5xl xl:text-6xl ${
-          item.featured ? "text-white" : "text-[#FF5B01]"
+          isHighlighted ? "text-white" : "text-[#FF5B01]"
         }`}
       >
         <svg
@@ -82,11 +93,11 @@ const TestimonialCard = ({
         >
           <path
             d="M0 48.8709V31.0226C0 22.8067 2.41667 16.0073 7.25 10.6245C12.2767 5.24165 19.5267 1.70032 29 0.000488281V7.43728C23.2 8.57051 19.0433 10.6953 16.53 13.8117C14.0167 16.7864 12.5667 20.6819 12.18 25.4981H23.2V48.8709H0Z"
-            fill={item.featured ? "white" : "#FF5B01"}
+            fill={isHighlighted ? "white" : "#FF5B01"}
           />
           <path
             d="M29 48.8709V31.0226C29 22.8067 31.4167 16.0073 36.25 10.6245C41.2767 5.24165 48.5267 1.70032 58 0.000488281V7.43728C52.2 8.57051 48.0433 10.6953 45.53 13.8117C43.0167 16.7864 41.5667 20.6819 41.18 25.4981H52.2V48.8709H29Z"
-            fill={item.featured ? "white" : "#FF5B01"}
+            fill={isHighlighted ? "white" : "#FF5B01"}
           />
         </svg>
       </div>
@@ -94,7 +105,7 @@ const TestimonialCard = ({
       <p
         tabIndex={scrollable ? 0 : undefined}
         className={`${styles.quote} break-words text-base leading-relaxed ${
-          item.featured ? "text-white" : "text-[#5b5551]"
+          isHighlighted ? "text-white" : "text-[#5b5551]"
         }`}
       >
         {item.quote}
@@ -113,7 +124,7 @@ const TestimonialCard = ({
         <div className="min-w-0">
           <div
             className={`text-lg leading-tight lg:text-base ${
-              item.featured ? "text-[#FFFFFF]" : "text-[#444444]"
+              isHighlighted ? "text-[#FFFFFF]" : "text-[#444444]"
             }`}
           >
             {item.name}
@@ -121,7 +132,7 @@ const TestimonialCard = ({
           {item.role ? (
             <div
               className={`mt-1 text-xs leading-snug ${
-                item.featured ? "text-white/80" : "text-[#6F6863]"
+                isHighlighted ? "text-white/80" : "text-[#6F6863]"
               }`}
             >
               {item.role}
@@ -129,7 +140,7 @@ const TestimonialCard = ({
           ) : null}
         </div>
       </div>
-    </article>
+    </motion.article>
   );
 };
 
@@ -140,12 +151,49 @@ const Testimonials = ({
   buttonLabel,
   buttonHref,
   testimonials,
-  layout,
 }: TestimonialsProps) => {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [rotationStep, setRotationStep] = useState(0);
+  const [rotationPaused, setRotationPaused] = useState(false);
+  const prefersReducedMotion = useReducedMotion();
   const count = testimonials.length;
   const activeItem = testimonials[activeIndex % count];
-  const layered = layout === "layered" && count === 3 && testimonials[2].featured;
+  const layered = count >= 3;
+  const dataFeaturedIndex = testimonials.findIndex((item) => item.featured);
+  const featuredIndex =
+    dataFeaturedIndex >= 0 ? dataFeaturedIndex : Math.min(2, count - 1);
+  const otherTestimonials = testimonials
+    .map((item, index) => ({ item, index }))
+    .filter(({ index }) => index !== featuredIndex);
+
+  useEffect(() => {
+    if (!layered || prefersReducedMotion || rotationPaused) return;
+
+    const intervalId = window.setInterval(() => {
+      setRotationStep((currentStep) => currentStep + 1);
+    }, 5000);
+
+    return () => window.clearInterval(intervalId);
+  }, [layered, prefersReducedMotion, rotationPaused]);
+
+  const otherCount = otherTestimonials.length;
+  const pairStart = otherCount
+    ? (Math.floor(rotationStep / 3) * 2) % otherCount
+    : 0;
+  const visibleTestimonials = layered
+    ? [
+        otherTestimonials[pairStart],
+        otherTestimonials[(pairStart + 1) % otherCount],
+        { item: testimonials[featuredIndex], index: featuredIndex },
+      ]
+        .filter(
+          (entry): entry is { item: TestimonialItem; index: number } =>
+            entry !== undefined && entry.item !== undefined,
+        )
+        .map((entry, index, entries) =>
+          entries[(index + (rotationStep % entries.length)) % entries.length],
+        )
+    : testimonials.map((item, index) => ({ item, index }));
 
   return (
     <section
@@ -185,7 +233,12 @@ const Testimonials = ({
         {activeItem && (
           <div className="mx-auto max-w-xl md:hidden">
             <div aria-live="polite">
-              <TestimonialCard item={activeItem} />
+              <TestimonialCard
+                item={activeItem}
+                highlighted={
+                  layered ? activeIndex === featuredIndex : activeItem.featured
+                }
+              />
             </div>
             {count > 1 && (
               <div className="mt-4 flex items-center justify-center gap-4">
@@ -205,12 +258,20 @@ const Testimonials = ({
           </div>
         )}
 
-        <div className={`hidden gap-5 md:grid md:grid-cols-2 lg:grid-cols-3 ${styles.cards}`}>
-          {testimonials.map((item, index) => (
+        <div
+          className={`hidden gap-5 md:grid md:grid-cols-2 lg:grid-cols-3 ${styles.cards}`}
+          onMouseEnter={() => setRotationPaused(true)}
+          onMouseLeave={() => setRotationPaused(false)}
+          onFocusCapture={() => setRotationPaused(true)}
+          onBlurCapture={() => setRotationPaused(false)}
+        >
+          {visibleTestimonials.map(({ item, index }) => (
             <TestimonialCard
-              key={`${item.name}-${index}`}
+              key={item.name}
               item={item}
+              highlighted={layered ? index === featuredIndex : item.featured}
               scrollable={layered}
+              animatePosition={layered}
             />
           ))}
         </div>

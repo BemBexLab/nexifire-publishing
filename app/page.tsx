@@ -134,7 +134,6 @@ export default function Home() {
       {/* <Portfolio /> */}
       <div className="h-10"></div>
       <Testimonials
-        layout="layered"
         badgeText="Author Stories"
         title="Real Stories. Meaningful Experiences."
         description=""
