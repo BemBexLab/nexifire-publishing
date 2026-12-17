@@ -141,7 +141,7 @@ const WhatsIncluded = ({
           <div className="mt-4">
             <motion.div
               variants={revealItemVariants}
-              className="max-w-[700px] text-base font-light leading-[1.5] text-[#444444] sm:text-lg"
+              className="max-w-[700px] text-base font-light leading-[1.5] text-[#777777] sm:text-lg"
             >
               {description}
             </motion.div>

@@ -282,10 +282,10 @@ const WhoWeAre = () => {
         viewport={{ once: true, amount: "some" }}
         className="relative z-10 mx-auto flex w-full max-w-[1380px] flex-col"
       >
-        <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-10 xl:gap-16">
+        <div className="flex min-w-0 flex-col gap-8 sm:gap-10 xl:flex-row xl:items-center xl:gap-12 2xl:gap-16">
           <motion.div
             variants={textClusterVariants}
-            className="flex w-full max-w-[680px] flex-col items-start text-left lg:max-w-[560px] lg:flex-[1] xl:max-w-[620px] xl:flex-[1.05]"
+            className="flex min-w-0 w-full max-w-[680px] flex-col items-start text-left xl:max-w-[620px] xl:flex-[1.05]"
           >
             <motion.div
               variants={textRevealVariants}
@@ -331,7 +331,7 @@ const WhoWeAre = () => {
 
           <motion.div
             variants={imageClusterVariants}
-            className="relative mx-auto flex w-full max-w-[560px] items-center justify-center sm:max-w-[680px] lg:mx-0 lg:max-w-[620px] lg:flex-[0.95] xl:max-w-[700px]"
+            className="relative mx-auto flex min-w-0 w-full max-w-[560px] items-center justify-center sm:max-w-[680px] xl:mx-0 xl:max-w-[700px] xl:flex-[0.95]"
           >
             <div className="relative flex w-full items-center justify-center overflow-visible">
               <motion.svg
@@ -369,7 +369,7 @@ const WhoWeAre = () => {
                   alt=""
                   width={700}
                   height={420}
-                  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 80vw, (max-width: 1279px) 46vw, 700px"
+                  sizes="(max-width: 639px) 90vw, 660px"
                   className="relative z-10 h-auto w-full object-contain"
                 />
               </motion.div>
@@ -379,7 +379,7 @@ const WhoWeAre = () => {
 
         <motion.div
           variants={statsContainerVariants}
-          className="mt-10 grid grid-cols-2 gap-y-6 border-t border-[#f2ece8] pt-8 text-center sm:grid-cols-4 sm:gap-x-4 lg:mt-12 lg:gap-x-6"
+          className="mt-10 grid grid-cols-2 gap-y-6 border-t border-[#f2ece8] pt-8 text-center sm:gap-x-4 lg:mt-12 lg:grid-cols-4 lg:gap-x-6"
         >
           {stats.map((stat, index) => (
             <motion.div
@@ -402,7 +402,7 @@ const WhoWeAre = () => {
                 {stat.label}
               </div>
               {index < stats.length - 1 ? (
-                <div className="pointer-events-none absolute right-0 top-1/2 hidden h-[52px] w-px -translate-y-1/2 bg-[#f1ebe7] sm:block" />
+                <div className="pointer-events-none absolute right-0 top-1/2 hidden h-[52px] w-px -translate-y-1/2 bg-[#f1ebe7] lg:block" />
               ) : null}
             </motion.div>
           ))}

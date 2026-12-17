@@ -132,7 +132,8 @@ const ImageDesc = ({
 
           <motion.div
             variants={listVariants}
-            className="mt-8 w-full space-y-3 text-base leading-[1.55] text-[#7E7E7E] sm:text-lg sm:leading-[1.6]"
+            className="mt-8 w-full space-y-3 text-base leading-[1.55] sm:text-lg sm:leading-[1.6]"
+            style={{ color: "#333333" }}
           >
             {paragraphs.map((paragraph, index) => (
               <motion.div

@@ -197,7 +197,8 @@ const IncludedItem = ({ text }: { text: string }) => {
   return (
     <motion.li
       variants={revealItemVariants}
-      className="flex items-start gap-3 text-[15px] leading-[1.5] text-[#8A8A8A] sm:text-base"
+      className="flex items-start gap-3 text-[15px] leading-[1.5] sm:text-base"
+      style={{ color: "#333333" }}
     >
       <span className="mt-0.5 inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full border border-[#E45C11] text-[#E45C11]">
         <svg

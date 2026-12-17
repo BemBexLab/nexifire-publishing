@@ -266,7 +266,7 @@ const GetInTouchContact = ({
               {title}
             </h2>
 
-            <div className="mx-auto mt-4 max-w-[34rem] text-center text-base font-normal leading-[1.6] text-[#777777] sm:text-lg xl:mx-0 xl:max-w-[840px] xl:text-left xl:leading-[1.35]">
+            <div className="mx-auto mt-4 max-w-[34rem] text-center text-base font-normal leading-[1.6] sm:text-lg xl:mx-0 xl:max-w-[840px] xl:text-left xl:leading-[1.35]" style={{ color: "#333333" }}>
               {description}
             </div>
           </div>
@@ -313,7 +313,8 @@ const GetInTouchContact = ({
 
           <motion.div
             variants={revealItemVariants}
-            className="mx-auto mt-4 max-w-[34rem] text-center text-base font-normal leading-[1.6] text-[#777777] sm:text-lg xl:mx-0 xl:max-w-[840px] xl:text-left xl:leading-[1.35]"
+            className="mx-auto mt-4 max-w-[34rem] text-center text-base font-normal leading-[1.6] sm:text-lg xl:mx-0 xl:max-w-[840px] xl:text-left xl:leading-[1.35]"
+            style={{ color: "#333333" }}
           >
             {description}
           </motion.div>
@@ -326,8 +327,8 @@ const GetInTouchContact = ({
             {contactItems.map((item) => {
               const isAddressItem = item.kind === "location";
               const contentClassName = isAddressItem
-                ? "text-base font-normal tracking-[-0.01em] text-[#777777] sm:text-lg"
-                : "text-base font-normal text-[#777777] transition-colors hover:text-[#B24002] sm:text-lg";
+                ? "text-base font-normal tracking-[-0.01em] text-[#333333] sm:text-lg"
+                : "text-base font-normal text-[#333333] transition-colors hover:text-[#B24002] sm:text-lg";
 
               return (
                 <motion.div
@@ -584,8 +585,8 @@ const GetInTouchContact = ({
   {contactItems.map((item) => {
     const isAddressItem = item.kind === "location";
     const contentClassName = isAddressItem
-      ? "text-sm font-normal tracking-[-0.01em] text-[#777777] sm:text-base"
-      : "text-sm font-normal text-[#777777] transition-colors hover:text-[#B24002] sm:text-base";
+      ? "text-sm font-normal tracking-[-0.01em] text-[#333333] sm:text-base"
+      : "text-sm font-normal text-[#333333] transition-colors hover:text-[#B24002] sm:text-base";
 
     return (
       <motion.div

@@ -40,21 +40,22 @@ const page = () => {
         }
         buttonLabel="Get a Free Publishing Consultation"
       />
+      <div className="py-10"></div>
       <Introduction
         eyebrow="What's Included"
         title="Complete Book Publishing Services, From Manuscript to Marketplace"
         description={
           <>
-            <p className="my-5 text-base font-light leading-[1.45] text-[#444444] sm:text-lg">
+            <p className="my-5 text-base font-light leading-[1.45] sm:text-lg" style={{ color: "#333333" }}>
               Publishing a book should be an exciting milestone, not an overwhelming process. At NexiFire Publishing, our book publishing services bring together everything authors need to transform their manuscripts into professionally published books.
             </p>
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Writing, Editing & Design: From professional ghostwriting and developmental editing to proofreading, custom cover design, book formatting, and eBook conversion, we prepare your manuscript for digital and print publication. Our team also assists with ISBN assignment, barcode generation, and copyright registration based on your publishing requirements.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45]" style={{ color: "#333333" }}>Writing, Editing & Design: From professional ghostwriting and developmental editing to proofreading, custom cover design, book formatting, and eBook conversion, we prepare your manuscript for digital and print publication. Our team also assists with ISBN assignment, barcode generation, and copyright registration based on your publishing requirements.</p>
 
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Publishing & Distribution: Our full-service book publishing solutions help authors reach readers through Amazon KDP, Apple Books, Kobo, Google Play Books, Barnes & Noble, and eligible library networks. With print-on-demand and global distribution, your book can be made available in eBook, paperback, and hardcover formats across multiple markets.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45]" style={{ color: "#333333" }}>Publishing & Distribution: Our full-service book publishing solutions help authors reach readers through Amazon KDP, Apple Books, Kobo, Google Play Books, Barnes & Noble, and eligible library networks. With print-on-demand and global distribution, your book can be made available in eBook, paperback, and hardcover formats across multiple markets.</p>
             
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">Marketing & Author Growth: Beyond publication, our book publishing and marketing solutions can include metadata optimization, Amazon A+ Content, social media marketing, promotional videos, and author website development to strengthen your book's discoverability.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45]" style={{ color: "#333333" }}>Marketing & Author Growth: Beyond publication, our book publishing and marketing solutions can include metadata optimization, Amazon A+ Content, social media marketing, promotional videos, and author website development to strengthen your book's discoverability.</p>
             
-            <p className="my-5 text-base font-light sm:text-lg leading-[1.45] text-[#444444]">From your first draft to your published book, one dedicated team supports your journey while respecting your creative vision and ownership.</p>
+            <p className="my-5 text-base font-light sm:text-lg leading-[1.45]" style={{ color: "#333333" }}>From your first draft to your published book, one dedicated team supports your journey while respecting your creative vision and ownership.</p>
           </>
         }
         imageSrc="/0eee94f7-4643-4e46-8b95-cc9232497a79 1.webp"

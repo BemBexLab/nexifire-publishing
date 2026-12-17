@@ -170,9 +170,8 @@ const FAQs = ({
                     className="flex w-full items-center justify-between gap-4 px-5 py-[13px] text-left sm:px-6"
                   >
                     <span
-                      className={`pr-4 text-sm leading-[1.45] sm:text-base ${
-                        isOpen ? "text-[#B24002]" : "text-[#777777]"
-                      }`}
+                      className="pr-4 text-sm leading-[1.45] sm:text-base"
+                      style={{ color: isOpen ? "#B24002" : "#3f3f3f" }}
                     >
                       {faq.question}
                     </span>

@@ -27,8 +27,8 @@ body {
 }
 
 /* Keep the two primary heading levels ordered throughout the project. */
-h1,
-h1[class] {
+h1:not(.home-hero-title),
+h1[class]:not(.home-hero-title) {
   font-size: clamp(2rem, 7vw, 4rem) !important;
 }
 
@@ -42,8 +42,15 @@ h2 {
   word-spacing: 10px;
 }
 
+/* Keep paragraph size and weight consistent across components and routes. */
 p {
+  font-size: 1rem !important;
+  font-weight: 400 !important;
   word-spacing: 5px;
+}
+
+p:not([class*="text-white"]):not([class*="text-[#FFFFFF]"]):not([class*="text-[#B24002]"]):not([class*="text-[#b24002]"]):not([class*="text-[#ef6d31]"]):not([class*="text-[#FF5B01]"]) {
+  color: #3f3f3f;
 }
 
 .body-copy {

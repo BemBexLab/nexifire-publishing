@@ -6,7 +6,6 @@ import React from "react";
 import TextFluxUnveil from "./TextFluxUnveil";
 import { motion, Variants } from "motion/react";
 import { MdOutlineArrowOutward } from "react-icons/md";
-import styles from "./HomeHero.module.css";
 
 const heroTitle = "Professional Self Publishing Services. Your Book. Your Rights. Your Success.";
 const heroDescription =
@@ -16,22 +15,47 @@ const heroBooks = [
   {
     src: "/hero-books/fresh-paths.webp",
     alt: "FreshPathsUnfolding",
+    width: 188,
+    className:
+      "w-[18.2%] min-w-[70px] max-w-[104px] sm:w-[19%] sm:min-w-0 sm:max-w-[196px] md:w-[19%] md:min-w-0 md:max-w-[240px] lg:w-[20%] lg:min-w-0 lg:max-w-[300px] xl:w-[20%] xl:max-w-[390px]",
+    offsetClass:
+      "mb-[-2px] sm:mb-[-8px] md:mb-[-10px] lg:mb-[-10px] xl:mb-[-18px] 2xl:mb-[-12px]",
   },
   {
     src: "/hero-books/unfolding-integration.webp",
     alt: "The Book of Unfolding Integration",
+    width: 208,
+    className:
+      "w-[18.2%] min-w-[70px] max-w-[104px] sm:w-[19%] sm:min-w-0 sm:max-w-[196px] md:w-[19%] md:min-w-0 md:max-w-[240px] lg:w-[20%] lg:min-w-0 lg:max-w-[300px] xl:w-[20%] xl:max-w-[390px]",
+    offsetClass:
+      "mb-[8px] sm:mb-[24px] md:mb-[34px] lg:mb-[36px] xl:mb-[22px] 2xl:mb-[50px]",
   },
   {
     src: "/hero-books/the-labyrinth.webp",
     alt: "The Labyrinth",
+    width: 220,
+    className:
+      "w-[18.2%] min-w-[70px] max-w-[104px] sm:w-[19%] sm:min-w-0 sm:max-w-[196px] md:w-[19%] md:min-w-0 md:max-w-[240px] lg:w-[20%] lg:min-w-0 lg:max-w-[300px] xl:w-[20%] xl:max-w-[390px]",
+    offsetClass:
+      "mb-[16px] sm:mb-[42px] md:mb-[66px] lg:mb-[74px] xl:mb-[46px] 2xl:mb-[100px]",
   },
   {
     src: "/hero-books/bees-colony.webp",
     alt: "The Bee's Colony",
+    width: 208,
+    className:
+      "w-[18.2%] min-w-[70px] max-w-[104px] sm:w-[19%] sm:min-w-0 sm:max-w-[196px] md:w-[19%] md:min-w-0 md:max-w-[240px] lg:w-[20%] lg:min-w-0 lg:max-w-[300px] xl:w-[20%] xl:max-w-[390px]",
+    offsetClass:
+      "mb-[8px] sm:mb-[24px] md:mb-[34px] lg:mb-[36px] xl:mb-[22px] 2xl:mb-[50px]",
   },
   {
     src: "/hero-books/lottery-killer.webp",
     alt: "The Lottery Killer",
+    width: 188,
+    className:
+      "w-[18.2%] min-w-[70px] max-w-[104px] sm:w-[19%] sm:min-w-0 sm:max-w-[196px] md:w-[19%] md:min-w-0 md:max-w-[240px] lg:w-[20%] lg:min-w-0 lg:max-w-[300px] xl:w-[20%] xl:max-w-[390px]",
+    offsetClass:
+      "mb-[-2px] sm:mb-[-8px] md:mb-[-10px] lg:mb-[-10px] xl:mb-[-18px] 2xl:mb-[-12px]",
   },
 ];
 
@@ -192,149 +216,340 @@ const heroBooksFanVariants: Variants = {
   },
 };
 
-const AnimatedText = ({ text }: { text: string }) => (
-  <motion.span variants={heroTextLineVariants}>
-    {text.split(" ").map((word, index) => (
-      <React.Fragment key={index}>
-        {index > 0 && " "}
-        <motion.span className={styles.word} variants={heroWordRevealVariants} data-hero-word>
-          {word}
-        </motion.span>
-      </React.Fragment>
-    ))}
-  </motion.span>
-);
+const AnimatedText = ({
+  text,
+  className = "",
+}: {
+  text: string;
+  className?: string;
+}) => {
+  const words = text.split(" ");
 
-const HeroButtons = () => (
-  <motion.div variants={heroItemVariants} className={styles.actions}>
-    <a href="/contact" className={styles.primary}>
-      Get My Free Publishing Consultation
-      <MdOutlineArrowOutward aria-hidden="true" />
-    </a>
-    <a href="/pricing-packages" className={styles.secondary}>
-      Explore Our Publishing Packages
-      <MdOutlineArrowOutward aria-hidden="true" />
-    </a>
-  </motion.div>
-);
+  return (
+    <motion.span
+      variants={heroTextLineVariants}
+      className={`flex w-full flex-wrap justify-center gap-x-[0.25em] ${className}`}
+    >
+      {words.map((word, index) => (
+        <React.Fragment key={`${word}-${index}`}>
+          <motion.span
+            variants={heroWordRevealVariants}
+            className="inline-block"
+            data-hero-word="true"
+          >
+            {word}
+          </motion.span>
+          {index < words.length - 1 ? " " : ""}
+        </React.Fragment>
+      ))}
+    </motion.span>
+  );
+};
 
-const LogoMarquee = () => (
-  <div className={styles.logoStrip} aria-label="Featured partner logos">
-    <div className={styles.logoWindow}>
-      <div className={styles.logoTrack}>
-        {[0, 1].map((group) => (
-          <div className={styles.logoGroup} key={group} aria-hidden={group === 1}>
-            {heroLogos.map((logo) => (
-              <div className={styles.logo} key={logo.src}>
-                <Image src={logo.src} alt={logo.alt} width={132} height={44} />
-              </div>
-            ))}
+
+const HeroButtons = () => {
+  return (
+    <motion.div
+      variants={heroItemVariants}
+      className="mt-4 flex w-full max-w-[900px] flex-row flex-nowrap items-stretch justify-center gap-2 px-2 sm:mt-5 sm:gap-4 sm:px-0"
+    >
+      <a
+        href="/contact"
+        className="inline-flex min-h-[48px] min-w-0 flex-1 items-center justify-center whitespace-nowrap rounded-[7px] bg-[linear-gradient(90deg,#B24002_0%,#FF5B01_100%)] px-1.5 py-2 text-center text-[0.46rem] font-extralight leading-tight text-[#FFFFFF] shadow-[0_8px_20px_rgba(178,64,2,0.22)] transition hover:brightness-[0.98] max-[359px]:text-[0.42rem] min-[400px]:px-2 min-[400px]:text-[0.55rem] min-[480px]:text-[0.68rem] sm:px-3 sm:py-3 sm:text-[0.82rem] md:min-w-[220px] md:px-4 md:text-base lg:px-6 lg:text-lg"
+      >
+        <span className="shrink-0 whitespace-nowrap">Get My Free Publishing Consultation</span>
+        <span className="ml-0.5 shrink-0 text-[0.65rem] leading-none sm:ml-2 sm:text-lg lg:text-xl">
+          <MdOutlineArrowOutward />
+        </span>
+      </a>
+
+      <a
+        href="/pricing-packages"
+        className="inline-flex min-h-[48px] min-w-0 flex-1 items-center justify-center whitespace-nowrap rounded-[7px] border border-[#9F9F9F] bg-white/55 px-1.5 py-2 text-center text-[0.46rem] font-light leading-tight text-[#4B4B4B] shadow-[0_4px_14px_rgba(0,0,0,0.04)] backdrop-blur-[2px] transition hover:bg-white max-[359px]:text-[0.42rem] min-[400px]:px-2 min-[400px]:text-[0.55rem] min-[480px]:text-[0.68rem] sm:px-3 sm:py-3 sm:text-[0.82rem] md:min-w-[260px] md:px-4 md:text-base lg:px-6 lg:text-lg"
+      >
+        <span className="shrink-0 whitespace-nowrap">Explore Our Publishing Packages</span>
+        <span className="ml-0.5 shrink-0 text-[0.65rem] leading-none sm:ml-2 sm:text-lg lg:text-xl">
+          <MdOutlineArrowOutward />
+        </span>
+      </a>
+    </motion.div>
+  );
+};
+
+
+const LogoMarquee = ({
+  className = "",
+  imageClassName = "",
+  cardClassName = "",
+}: {
+  className?: string;
+  imageClassName?: string;
+  cardClassName?: string;
+}) => {
+  const marqueeLogos = [...heroLogos, ...heroLogos];
+
+  return (
+    <div
+      className={`pointer-events-none absolute overflow-hidden ${className}`}
+      aria-label="Featured partner logos"
+    >
+      <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.98)_0%,rgba(255,255,255,0)_10%,rgba(255,255,255,0)_90%,rgba(255,255,255,0.98)_100%)]" />
+      <div className="hero-logo-marquee relative flex w-max items-center gap-4 sm:gap-5 lg:gap-7">
+        {marqueeLogos.map((logo, index) => (
+          <div
+            key={`${logo.src}-${index}`}
+            className={`flex h-[42px] min-w-[86px] items-center justify-center px-2.5 sm:h-[68px] sm:min-w-[136px] sm:px-4 lg:h-[84px] lg:min-w-[148px] lg:px-5 2xl:min-w-[168px] ${cardClassName}`}
+          >
+            <Image
+              src={logo.src}
+              alt={logo.alt}
+              width={132}
+              height={44}
+              sizes="132px"
+              className={`h-[40px] sm:h-auto w-full object-contain opacity-80 grayscale transition ${imageClassName}`}
+            />
           </div>
         ))}
       </div>
     </div>
-  </div>
-);
+  );
+};
 
-export default function HomeHero() {
-  const headingRef = React.useRef<HTMLHeadingElement>(null);
-  const [underlineWidth, setUnderlineWidth] = React.useState<number>();
-
-  React.useLayoutEffect(() => {
-    const heading = headingRef.current;
-    if (!heading) return;
-
-    const measureLastLine = () => {
-      const words = Array.from(heading.querySelectorAll<HTMLElement>("[data-hero-word]"));
-      if (!words.length) return;
-
-      const lastLineTop = Math.max(...words.map((word) => word.offsetTop));
-      const lastLineWords = words.filter((word) => word.offsetTop === lastLineTop);
-      const left = Math.min(...lastLineWords.map((word) => word.offsetLeft));
-      const right = Math.max(...lastLineWords.map((word) => word.offsetLeft + word.offsetWidth));
-      setUnderlineWidth(Math.round((right - left) * 0.72));
-    };
-
-    measureLastLine();
-    const observer = new ResizeObserver(measureLastLine);
-    observer.observe(heading);
-
-    return () => observer.disconnect();
-  }, []);
-
+const MobileBooksCarousel = () => {
   return (
-    <section className={styles.hero}>
-      <HeroAccent className={styles.leftAccent} />
-      <HeroAccent className={styles.rightAccent} />
-
-      <motion.div
-        className={styles.intro}
-        variants={heroContainerVariants}
-        initial="hidden"
-        animate="visible"
-      >
-        <motion.div className={styles.badge} variants={heroTextRevealVariants}>
-          <TextFluxUnveil text="NEXIFIRE PUBLISHING" />
-        </motion.div>
-
-        <motion.div className={styles.headline} variants={heroTextRevealVariants}>
-          <div className={styles.portrait} aria-hidden="true">
-            <Image
-              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80"
-              alt=""
-              width={84}
-              height={84}
-            />
-            <HeroHeadingMark className={styles.arrow} />
-          </div>
-          <h1 ref={headingRef} className={styles.title}>
-            <AnimatedText text={heroTitle} />
-            <Image
-              src={heroEllipse}
-              alt=""
-              preload
-              className={styles.underline}
-              style={underlineWidth ? { width: underlineWidth } : undefined}
-            />
-          </h1>
-        </motion.div>
-
-        <motion.p className={styles.description} variants={heroTextRevealVariants}>
-          {heroDescription}
-        </motion.p>
-
-        <HeroButtons />
-      </motion.div>
-
-      <div className={styles.stage}>
-        <motion.div
-          className={styles.books}
-          aria-label="Featured books"
-          variants={heroBooksFanContainerVariants}
-          initial="hidden"
-          animate="visible"
-        >
-          {heroBooks.map((book, index) => (
-            <motion.div
-              key={book.src}
-              custom={index}
-              variants={heroBooksFanVariants}
-              className={styles.book}
-            >
+    <div
+      className="relative z-10 mt-[calc(1.75rem_-_3svh)] w-full translate-y-[3svh] sm:hidden"
+      aria-label="Featured books"
+    >
+      <div className="flex w-full items-end justify-center px-2">
+        {heroBooks.slice(1, 4).map((book, index) => (
+          <div
+            key={book.src}
+            className={`
+              relative flex-none
+              ${index === 0 ? "-mr-3 translate-y-[18px]" : ""}
+              ${index === 1 ? "z-10 -mx-3 -translate-y-[8px]" : ""}
+              ${index === 2 ? "-ml-3 translate-y-[18px]" : ""}
+            `}
+          >
+            <div className="relative aspect-[355/504] w-[36vw] min-w-[100px] max-w-[165px] overflow-hidden">
               <Image
                 src={book.src}
                 alt={book.alt}
-                width={700}
-                height={1019}
-                sizes="(max-width: 639px) 29vw, 17vw"
-                loading={index === 2 ? "eager" : "lazy"}
-                fetchPriority={index === 2 ? "high" : undefined}
+                fill
+                sizes="(max-width: 639px) 36vw, 0px"
+                loading={book.alt === "The Labyrinth" ? "eager" : "lazy"}
+                fetchPriority={book.alt === "The Labyrinth" ? "high" : "auto"}
+                className="object-cover"
               />
-            </motion.div>
-          ))}
-        </motion.div>
-        <LogoMarquee />
+            </div>
+          </div>
+        ))}
       </div>
-    </section>
+    </div>
   );
-}
+};
+
+const DesktopHero = () => {
+  const headingRef = React.useRef<HTMLHeadingElement>(null);
+  const [lastLineWidth, setLastLineWidth] = React.useState<number | null>(null);
+
+  React.useLayoutEffect(() => {
+    const heading = headingRef.current;
+
+    if (!heading) {
+      return;
+    }
+
+    const measureLastLine = () => {
+      const words = Array.from(
+        heading.querySelectorAll<HTMLElement>("[data-hero-word]")
+      );
+
+      if (words.length === 0) {
+        return;
+      }
+
+      // offsetTop is used to identify lines because the reveal animation
+      // temporarily translates each word vertically.
+      const lastLineTop = Math.max(...words.map((word) => word.offsetTop));
+      const lastLineWords = words.filter(
+        (word) => word.offsetTop === lastLineTop
+      );
+      const lineLeft = Math.min(
+        ...lastLineWords.map((word) => word.offsetLeft)
+      );
+      const lineRight = Math.max(
+        ...lastLineWords.map((word) => word.offsetLeft + word.offsetWidth)
+      );
+
+      setLastLineWidth(Math.round(lineRight - lineLeft));
+    };
+
+    measureLastLine();
+
+    const resizeObserver = new ResizeObserver(measureLastLine);
+    resizeObserver.observe(heading);
+
+    const fontReady = document.fonts?.ready.then(measureLastLine);
+
+    return () => {
+      resizeObserver.disconnect();
+      void fontReady;
+    };
+  }, []);
+
+  return (
+    <div className="relative">
+      <LogoMarquee
+        className="bottom-0 left-0 z-0 w-full max-w-none"
+        cardClassName="rounded-[12px] sm:rounded-none sm:border-0 sm:bg-transparent sm:shadow-none sm:backdrop-blur-0"
+      />
+
+      <section className="relative overflow-hidden bg-[url('/Rectangle%201.webp')] bg-cover bg-center bg-no-repeat px-2 pt-24 text-[#1f1f1f] sm:px-5 sm:pt-24 md:px-10 md:pt-28 lg:px-6 lg:pt-28 xl:px-6 xl:pt-28 2xl:px-8 2xl:pt-28 [clip-path:polygon(0%_0%,100%_0%,100%_100%,82%_100%,76%_calc(100%_-_48px),24%_calc(100%_-_48px),18%_100%,0%_100%)] sm:[clip-path:polygon(0%_0%,100%_0%,100%_100%,82%_100%,76%_calc(100%_-_76px),24%_calc(100%_-_76px),18%_100%,0%_100%)] lg:[clip-path:polygon(0%_0%,100%_0%,100%_100%,82%_100%,76%_calc(100%_-_92px),24%_calc(100%_-_92px),18%_100%,0%_100%)]">
+        <HeroAccent className="pointer-events-none absolute left-[-10%] top-[22%] z-10 h-[78px] w-[78px] -rotate-90 opacity-90 sm:left-[2%] sm:h-[124px] sm:w-[124px] 2xl:h-[176px] 2xl:w-[176px]" />
+        <HeroAccent className="pointer-events-none absolute right-[-8%] top-[14%] z-10 h-[84px] w-[84px] opacity-90 sm:right-[2%] sm:top-[12%] sm:h-[124px] sm:w-[124px] 2xl:h-[176px] 2xl:w-[176px]" />
+
+        <div className="relative z-30 mx-auto flex w-full flex-col">
+          <motion.div
+            className="relative z-30 mx-auto flex w-full flex-col items-center px-1 pt-4 text-center text-black sm:px-3 sm:pt-6 md:pt-8 lg:pt-8 xl:px-4 xl:pt-8 2xl:pt-8"
+            variants={heroContainerVariants}
+            initial="hidden"
+            animate="visible"
+          >
+            <motion.div
+              variants={heroTextRevealVariants}
+              className="mx-auto flex w-fit items-center justify-center rounded-[8px] px-3 py-2 text-center text-sm sm:px-4 sm:py-2.5 sm:text-base xl:px-5 xl:py-3 xl:text-lg 2xl:text-xl"
+              style={{
+                background:
+                  "linear-gradient(90deg, rgba(178, 64, 2, 0.13) 0%, rgba(178, 64, 2, 0.00) 79.96%)",
+              }}
+            >
+              <TextFluxUnveil text="NEXIFIRE PUBLISHING" />
+            </motion.div>
+
+            <motion.h1
+              ref={headingRef}
+              variants={heroTextRevealVariants}
+              className="home-hero-title relative isolate mx-auto mt-4 w-full max-w-[980px] px-3 text-center text-[length:clamp(1.45rem,5.2vw,4.1rem)] font-medium uppercase leading-[1.02] tracking-[-0.05em] text-black sm:mt-5 sm:max-w-[1260px] sm:px-0 sm:tracking-[-0.04em] xl:max-w-[1460px] 2xl:max-w-[1600px]"
+            >
+              <Image
+                src={heroEllipse}
+                alt=""
+                width={861}
+                height={94}
+                preload
+                placeholder="blur"
+                className="pointer-events-none absolute bottom-0 left-1/2 -z-10 h-auto w-[220px] max-w-none -translate-x-1/2 rotate-2 sm:w-[320px] md:w-[360px] xl:w-[420px] 2xl:w-[500px]"
+                style={lastLineWidth ? { width: `${lastLineWidth}px` } : undefined}
+                aria-hidden="true"
+              />
+              <motion.span
+                variants={heroItemVariants}
+                className="relative block w-full max-w-[1040px] px-3 sm:max-w-[1260px] sm:px-0 xl:max-w-[1380px] xl:pl-[13rem] xl:pr-12 2xl:max-w-[1520px] 2xl:pl-[15rem] 2xl:pr-16"
+              >
+                <Image
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80"
+                  alt=""
+                  width={84}
+                  height={84}
+                  sizes="(min-width: 1536px) 66px, 58px"
+                  className="pointer-events-none absolute left-0 top-[1.1em] z-20 hidden h-[68px] w-[68px] rounded-full border-4 border-white/80 object-cover shadow-[0_10px_24px_rgba(0,0,0,0.14)] xl:left-3 xl:block 2xl:left-4 2xl:h-[76px] 2xl:w-[76px]"
+                />
+                <HeroHeadingMark className="pointer-events-none absolute left-[5.8rem] top-[1em] z-10 hidden h-auto w-[6.4rem] -rotate-16 xl:block 2xl:left-[6.6rem] 2xl:top-[1.1em] 2xl:w-[7.25rem]" />
+                <AnimatedText
+                  text={heroTitle}
+                  className="relative z-30 max-w-[1040px] text-center xl:max-w-[1380px] 2xl:max-w-[1520px]"
+                />
+              </motion.span>
+            </motion.h1>
+
+            <motion.p
+              variants={heroTextRevealVariants}
+              className="body-copy mx-auto mt-4 w-full max-w-[1050px] px-4 text-center text-[0.95rem] leading-[1.55] text-[#777777] sm:px-0 sm:text-base xl:text-lg"
+            >
+              <AnimatedText text={heroDescription} />
+            </motion.p>
+
+            <HeroButtons />
+          </motion.div>
+        </div>
+
+        <MobileBooksCarousel />
+
+        <motion.div
+          variants={heroBooksFanContainerVariants}
+          initial="hidden"
+          animate="visible"
+          className="pointer-events-none relative z-10 mt-[calc(2rem_-_3svh)] hidden w-full sm:flex"
+        >
+          <div className="flex w-full translate-y-[3svh] items-end justify-center gap-[3px] px-2 sm:gap-0 sm:px-3 xl:px-4 2xl:px-10">
+            {heroBooks.map((book, index) => (
+              <motion.div
+                key={book.src}
+                custom={index}
+                variants={heroBooksFanVariants}
+                className={`${book.className} ${book.offsetClass}`}
+              >
+                <Image
+                  src={book.src}
+                  alt={book.alt}
+                  width={book.width}
+                  height={Math.round((book.width * 504) / 355)}
+                  sizes="(min-width: 640px) 20vw, 0px"
+                  loading={book.alt === "The Labyrinth" ? "eager" : "lazy"}
+                  fetchPriority={book.alt === "The Labyrinth" ? "high" : "auto"}
+                  className="h-auto w-full drop-shadow-[0_20px_36px_rgba(0,0,0,0.22)]"
+                />
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+
+      </section>
+    </div>
+  );
+};
+
+const HomeHero = () => {
+  return (
+    <>
+      <DesktopHero />
+      <style jsx global>{`
+        @keyframes hero-logo-marquee {
+          from {
+            transform: translate3d(0, 0, 0);
+          }
+          to {
+            transform: translate3d(-50%, 0, 0);
+          }
+        }
+
+        .hero-logo-marquee {
+          animation: hero-logo-marquee 42s linear infinite;
+          will-change: transform;
+        }
+
+        .no-scrollbar {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+          -webkit-overflow-scrolling: touch;
+          touch-action: pan-x;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+          width: 0;
+          height: 0;
+          display: none;
+        }
+
+        @media (max-width: 639px) {
+          .hero-logo-marquee {
+          }
+        }
+      `}</style>
+    </>
+  );
+};
+
+export default HomeHero;

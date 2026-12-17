@@ -60,6 +60,7 @@ export default async function PublishingServicePage({
     <section className="overflow-hidden bg-white">
       <PageStructuredData path={`/publishing-services/${slug}`} />
       <PageHero {...pageData.hero} />
+      <div className="py-10"></div>
       <Introduction {...pageData.introduction} />
       <div className="bg-[#fffaf6] py-10 sm:py-16 md:py-20 lg:py-24">
         <OurProcess {...pageData.process} />

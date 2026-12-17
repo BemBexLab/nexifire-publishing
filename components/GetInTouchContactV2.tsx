@@ -326,8 +326,9 @@ const GetInTouchContactV2 = ({
             </motion.h2>
 
             <motion.p
-              className="mt-5 max-w-[570px] text-base leading-[1.75] text-[#888888] sm:text-lg"
+              className="mt-5 max-w-[570px] text-base leading-[1.75] sm:text-lg"
               variants={itemVariants}
+              style={{ color: "#333333" }}
             >
               {description}
             </motion.p>
@@ -527,8 +528,9 @@ const GetInTouchContactV2 = ({
                   className="flex w-full items-center justify-center text-center"
                 >
                   <motion.p
-                    className="mx-auto w-full max-w-[280px] text-center text-lg leading-[1.45] tracking-[-0.02em] text-[#8B8B8B] sm:text-xl"
+                    className="mx-auto w-full max-w-[280px] text-center text-lg leading-[1.45] tracking-[-0.02em] sm:text-xl"
                     variants={itemVariants}
+                    style={{ color: "#333333" }}
                   >
                     {item.label}
                   </motion.p>

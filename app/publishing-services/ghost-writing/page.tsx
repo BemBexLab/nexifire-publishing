@@ -41,6 +41,7 @@ const page = () => {
         }
         buttonLabel="Get a Free Ghostwriting Consultation"
       />
+      <div className="py-10"></div>
       <Introduction
         eyebrow="What is ghostwriting?"
         title="What Does Ghostwriting a Book Involve?"
