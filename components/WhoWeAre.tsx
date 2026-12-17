@@ -207,7 +207,7 @@ const AnimatedStatValue = ({ value }: { value: string }) => {
 
 const WhoWeAre = () => {
   return (
-    <section className="relative overflow-hidden bg-white px-4 pt-4 pb-10 sm:px-6 sm:pt-6 sm:pb-14 md:px-10 md:pt-8 md:pb-16 lg:px-16 lg:pt-10 lg:pb-18">
+    <section className="relative overflow-clip bg-white px-4 pt-4 pb-10 sm:px-6 sm:pt-6 sm:pb-14 md:px-10 md:pt-8 md:pb-16 lg:px-16 lg:pt-10 lg:pb-18">
       <motion.div
         variants={backdropVariants}
         initial="hidden"
@@ -282,7 +282,7 @@ const WhoWeAre = () => {
         viewport={{ once: true, amount: "some" }}
         className="relative z-10 mx-auto flex w-full max-w-[1380px] flex-col"
       >
-        <div className="flex min-w-0 flex-col gap-8 sm:gap-10 xl:flex-row xl:items-center xl:gap-12 2xl:gap-16">
+        <div className="flex min-w-0 flex-col gap-8 sm:gap-10 xl:flex-row xl:items-start xl:gap-12 2xl:gap-16">
           <motion.div
             variants={textClusterVariants}
             className="flex min-w-0 w-full max-w-[680px] flex-col items-start text-left xl:max-w-[620px] xl:flex-[1.05]"
@@ -331,7 +331,7 @@ const WhoWeAre = () => {
 
           <motion.div
             variants={imageClusterVariants}
-            className="relative mx-auto flex min-w-0 w-full max-w-[560px] items-center justify-center sm:max-w-[680px] xl:mx-0 xl:max-w-[700px] xl:flex-[0.95]"
+            className="relative mx-auto flex min-w-0 w-full max-w-[560px] items-center justify-center sm:max-w-[680px] xl:sticky xl:top-24 xl:mx-0 xl:max-w-[700px] xl:flex-[0.95] xl:self-start"
           >
             <div className="relative flex w-full items-center justify-center overflow-visible">
               <motion.svg
