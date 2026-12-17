@@ -165,11 +165,11 @@ const MosiacCards = () => {
 
         <motion.div
           variants={cardsGridVariants}
-          className="mt-12 grid gap-4 lg:grid-cols-2 lg:items-stretch lg:gap-5"
+          className="mt-10 grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 xl:mt-14 xl:grid-cols-12 xl:auto-rows-[minmax(150px,auto)] xl:gap-5"
         >
           <motion.div
             variants={cardsGridVariants}
-            className="flex h-full flex-col gap-4 lg:gap-5"
+            className="contents"
           >
             <motion.div
               variants={cardVariants}
@@ -177,7 +177,7 @@ const MosiacCards = () => {
                 y: -4,
                 transition: { duration: 0.22, ease: "easeOut" },
               }}
-              className={`${cardBaseClassName} flex flex-[0.9] flex-col bg-[#FFF4EC] px-6 py-7 sm:px-7`}
+              className={`${cardBaseClassName} flex h-full min-w-0 flex-col bg-[#FFF4EC] p-6 sm:col-span-2 sm:p-7 xl:col-start-1 xl:col-span-7 xl:row-start-1 xl:row-span-2 xl:p-8`}
             >
               <motion.h3
                 variants={revealItemVariants}
@@ -187,7 +187,7 @@ const MosiacCards = () => {
               </motion.h3>
               <motion.ul
                 variants={listVariants}
-                className="mt-4 grid gap-x-6 gap-y-2.5 sm:grid-cols-2"
+                className="mt-6 grid gap-x-8 gap-y-4 sm:grid-cols-2"
               >
                 {ghostwritingServiceItems.map((item) => (
                   <CheckItem key={item}>{item}</CheckItem>
@@ -201,7 +201,7 @@ const MosiacCards = () => {
                 y: -4,
                 transition: { duration: 0.22, ease: "easeOut" },
               }}
-              className={`${cardBaseClassName} flex flex-[1.2] flex-col bg-white px-6 py-7 sm:px-7`}
+              className={`${cardBaseClassName} flex h-full min-w-0 flex-col bg-[#FFF9F5] p-6 sm:col-span-1 sm:p-7 xl:col-start-8 xl:col-span-5 xl:row-start-1 xl:p-8`}
             >
               <motion.h3
                 variants={revealItemVariants}
@@ -211,7 +211,7 @@ const MosiacCards = () => {
               </motion.h3>
               <motion.ul
                 variants={listVariants}
-                className="mt-4 grid gap-x-6 gap-y-2.5 sm:grid-cols-2"
+                className="mt-6 grid gap-x-6 gap-y-3 2xl:grid-cols-2"
               >
                 {includedItems.map((item) => (
                   <CheckItem key={item}>{item}</CheckItem>
@@ -225,17 +225,17 @@ const MosiacCards = () => {
                 y: -4,
                 transition: { duration: 0.22, ease: "easeOut" },
               }}
-              className={`${cardBaseClassName} flex flex-1 flex-col bg-[#FFF4EC] px-6 py-7 sm:px-7`}
+              className={`${cardBaseClassName} flex h-full min-w-0 flex-col justify-between bg-[#2F2925] p-6 sm:col-span-1 sm:p-7 xl:col-start-8 xl:col-span-5 xl:row-start-2 xl:p-8`}
             >
               <motion.h3
                 variants={revealItemVariants}
-                className="text-lg font-semibold leading-tight text-[#2E2E2E] sm:text-xl"
+                className="text-lg font-semibold leading-tight text-white sm:text-xl"
               >
                 Your Story. Your Voice. Your Ownership.
               </motion.h3>
               <motion.p
                 variants={revealItemVariants}
-                className="mt-4 text-base leading-[1.6] text-[#444444] sm:text-md"
+                className="mt-4 text-base leading-[1.6] text-white/85 sm:text-md"
               >
                 Your ideas deserve to be protected. Every project begins with a signed confidentiality agreement, ensuring your manuscript remains private. Our professional ghostwriters bring your vision to life while you retain full ownership, copyright, and creative control. Your story, your legacy, your name on the cover.
               </motion.p>
@@ -244,7 +244,7 @@ const MosiacCards = () => {
 
           <motion.div
             variants={cardsGridVariants}
-            className="flex h-full flex-col gap-4 lg:gap-5 lg:pt-[2px]"
+            className="contents"
           >
             <motion.div
               variants={cardVariants}
@@ -252,7 +252,7 @@ const MosiacCards = () => {
                 y: -4,
                 transition: { duration: 0.22, ease: "easeOut" },
               }}
-              className={`${cardBaseClassName} flex flex-[1.15] flex-col bg-white px-6 py-7 sm:px-7`}
+              className={`${cardBaseClassName} flex h-full min-w-0 flex-col bg-white p-6 sm:col-span-1 sm:p-7 xl:col-start-1 xl:col-span-5 xl:row-start-3 xl:p-8`}
             >
               <motion.h3
                 variants={revealItemVariants}
@@ -274,7 +274,7 @@ const MosiacCards = () => {
                 y: -4,
                 transition: { duration: 0.22, ease: "easeOut" },
               }}
-              className={`${cardBaseClassName} flex flex-[0.75] flex-col bg-[#FFF4EC] px-6 py-7 sm:px-7`}
+              className={`${cardBaseClassName} flex h-full min-w-0 flex-col bg-[#FFF4EC] p-6 sm:col-span-1 sm:p-7 xl:col-start-6 xl:col-span-7 xl:row-start-3 xl:p-8`}
             >
               <motion.h3
                 variants={revealItemVariants}
@@ -284,7 +284,7 @@ const MosiacCards = () => {
               </motion.h3>
               <motion.p
                 variants={revealItemVariants}
-                className="mt-4 max-w-[500px] text-base leading-[1.6] text-[#444444] sm:text-md"
+                className="mt-4 max-w-[760px] text-base leading-[1.6] text-[#444444] sm:text-md"
               >
                 If you have ever wondered, “How do I hire a writer for my book?”, NexiFire Publishing can help you take the first step. Our experienced ghostwriters help authors organize years of knowledge, develop creative ideas, overcome writing challenges, and transform unfinished drafts into professionally structured manuscripts. Through personalized collaboration, we help you bring your book to life while preserving your unique perspective and creative ownership.
               </motion.p>
